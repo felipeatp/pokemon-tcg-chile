@@ -24,7 +24,7 @@ Con CardPulse (141 tiendas): CC es el más barato en 36 de 85 (42%), sobreprecio
 | 6 | Stash | 55 | 21 | 38% | 1.08 |
 | 7 | DeckSwap | 70 | 20 | 29% | 1.14 |
 | 8 | Updown | 43 | 17 | 40% | 1.11 |
-| 9 | The Way | 51 | 16 | 31% | 1.11 |
+| 9 | The Way | 52 | 17 | 33% | 1.11 |
 | 10 | Drawn | 59 | 14 | 24% | 1.09 |
 | 11 | Sidedeck | 31 | 13 | 42% | 1.06 |
 | 12 | Terra TCG | 43 | 13 | 30% | 1.13 |

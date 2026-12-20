@@ -5,7 +5,7 @@
   "stores_in_stock": 57,
   "rows_sealed": 5238,
   "direct_rows_total": 11633,
-  "products_with_stock": 946,
+  "products_with_stock": 945,
   "products_multi": 323,
   "cc": {
    "cc_n": 71,
@@ -111,11 +111,11 @@
   },
   {
    "name": "The Way",
-   "wins": 16,
-   "stock": 51,
-   "rate": 31.372549019607842,
-   "median": 1.111145415251621,
-   "top3": 39
+   "wins": 17,
+   "stock": 52,
+   "rate": 32.69230769230769,
+   "median": 1.1111303208707455,
+   "top3": 40
   },
   {
    "name": "Drawn",
