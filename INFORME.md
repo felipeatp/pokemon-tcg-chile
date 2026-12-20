@@ -1,6 +1,6 @@
 # Pokémon TCG sellado en Chile — informe de precios (20-dic-2026)
 
-- Scrapeo directo: **60 tiendas chilenas**, 5,296 publicaciones selladas clasificadas, **325 productos con ≥2 tiendas con stock**.
+- Scrapeo directo: **60 tiendas chilenas**, 5,296 publicaciones selladas clasificadas, **323 productos con ≥2 tiendas con stock**.
 - Comparador CardPulse: 1,694 productos unificados, 141 tiendas, 3,048 ofertas refrescadas con scrapeo directo.
 - Precios en CLP, con stock, sin envío. Preventas incluidas (~1–2%). Excluidas tiendas no chilenas: Pokemillon, OnlyChases (EUR); KantoCards, ScorpionShop (MXN).
 
@@ -17,14 +17,14 @@ Con CardPulse (141 tiendas): CC es el más barato en 36 de 85 (42%), sobreprecio
 | # | Tienda | Productos comparados | Veces más barata | Tasa | Mediana vs mejor |
 |---|---|---:|---:|---:|---:|
 | 1 | Collector Center | 71 | 35 | 49% | 1.01 |
-| 2 | HunterCard TCG | 89 | 35 | 39% | 1.10 |
+| 2 | HunterCard TCG | 88 | 34 | 39% | 1.10 |
 | 3 | Bigbang | 72 | 31 | 43% | 1.05 |
 | 4 | Moiijuegos | 39 | 27 | 69% | 1.00 |
 | 5 | Third Impact | 40 | 24 | 60% | 1.00 |
-| 6 | Stash | 54 | 22 | 41% | 1.08 |
+| 6 | Stash | 55 | 21 | 38% | 1.08 |
 | 7 | DeckSwap | 70 | 20 | 29% | 1.14 |
 | 8 | Updown | 43 | 17 | 40% | 1.11 |
-| 9 | The Way | 53 | 17 | 32% | 1.11 |
+| 9 | The Way | 51 | 16 | 31% | 1.11 |
 | 10 | Drawn | 59 | 14 | 24% | 1.09 |
 | 11 | Sidedeck | 31 | 13 | 42% | 1.06 |
 | 12 | Terra TCG | 43 | 13 | 30% | 1.13 |

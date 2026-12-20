@@ -5,8 +5,8 @@
   "stores_in_stock": 57,
   "rows_sealed": 5296,
   "direct_rows_total": 11633,
-  "products_with_stock": 991,
-  "products_multi": 325,
+  "products_with_stock": 992,
+  "products_multi": 323,
   "cc": {
    "cc_n": 71,
    "cc_wins": 35,
@@ -55,9 +55,9 @@
   },
   {
    "name": "HunterCard TCG",
-   "wins": 35,
-   "stock": 89,
-   "rate": 39.325842696629216,
+   "wins": 34,
+   "stock": 88,
+   "rate": 38.63636363636363,
    "median": 1.1000333444481494,
    "top3": 61
   },
@@ -87,11 +87,11 @@
   },
   {
    "name": "Stash",
-   "wins": 22,
-   "stock": 54,
-   "rate": 40.74074074074074,
-   "median": 1.075939122365316,
-   "top3": 46
+   "wins": 21,
+   "stock": 55,
+   "rate": 38.18181818181819,
+   "median": 1.0769349130635482,
+   "top3": 47
   },
   {
    "name": "DeckSwap",
@@ -111,11 +111,11 @@
   },
   {
    "name": "The Way",
-   "wins": 17,
-   "stock": 53,
-   "rate": 32.075471698113205,
-   "median": 1.11111522648987,
-   "top3": 41
+   "wins": 16,
+   "stock": 51,
+   "rate": 31.372549019607842,
+   "median": 1.111145415251621,
+   "top3": 39
   },
   {
    "name": "Drawn",
@@ -123,7 +123,7 @@
    "stock": 59,
    "rate": 23.728813559322035,
    "median": 1.0937793060331353,
-   "top3": 45
+   "top3": 46
   },
   {
    "name": "Sidedeck",
