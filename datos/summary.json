@@ -3,10 +3,10 @@
  "direct": {
   "stores_catalog": 60,
   "stores_in_stock": 57,
-  "rows_sealed": 5238,
+  "rows_sealed": 5272,
   "direct_rows_total": 11633,
-  "products_with_stock": 945,
-  "products_multi": 323,
+  "products_with_stock": 968,
+  "products_multi": 325,
   "cc": {
    "cc_n": 71,
    "cc_wins": 35,
@@ -24,8 +24,8 @@
  "cardpulse": {
   "products": 1694,
   "offers": 6759,
-  "refreshed_offers": 3042,
-  "changed_price": 462,
+  "refreshed_offers": 3041,
+  "changed_price": 461,
   "changed_stock": 153,
   "stores": 141,
   "products_with_stock": 1379,
@@ -79,11 +79,11 @@
   },
   {
    "name": "Third Impact",
-   "wins": 24,
-   "stock": 40,
-   "rate": 60.0,
+   "wins": 25,
+   "stock": 41,
+   "rate": 60.97560975609756,
    "median": 1.0,
-   "top3": 37
+   "top3": 38
   },
   {
    "name": "Stash",
@@ -152,10 +152,10 @@
   {
    "name": "TCG Family",
    "wins": 11,
-   "stock": 68,
-   "rate": 16.176470588235293,
+   "stock": 69,
+   "rate": 15.942028985507244,
    "median": 1.2000800053336889,
-   "top3": 28
+   "top3": 29
   },
   {
    "name": "Geekers",
