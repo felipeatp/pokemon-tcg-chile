@@ -1,7 +1,7 @@
 # Pokémon TCG sellado en Chile — informe de precios (20-dic-2026)
 
 - Scrapeo directo: **60 tiendas chilenas**, 5,299 publicaciones selladas clasificadas, **366 productos con ≥2 tiendas con stock**.
-- Comparador CardPulse: 1,694 productos unificados, 141 tiendas, 2,693 ofertas refrescadas con scrapeo directo.
+- Comparador CardPulse: 1,694 productos unificados, 141 tiendas, 2,834 ofertas refrescadas con scrapeo directo.
 - Precios en CLP, con stock, sin envío. Preventas incluidas (~1–2%). Excluidas tiendas no chilenas: Pokemillon, OnlyChases (EUR); KantoCards, ScorpionShop (MXN).
 
 ## Respuesta corta
@@ -10,7 +10,7 @@
 
 Comprar los 71 productos comparables de CC en CC cuesta $4.302.300; comprándolos cada uno en la tienda más barata cuesta $3.793.011: **ahorro $509.289 (11,8%)**.
 
-Con CardPulse (141 tiendas): CC es el más barato en 41 de 85 (48%), sobreprecio promedio 8,2% y ahorro comprando en el más barato 10,1%.
+Con CardPulse (141 tiendas): CC es el más barato en 38 de 85 (45%), sobreprecio promedio 9,1% y ahorro comprando en el más barato 12,1%.
 
 ## Tiendas que más veces tienen el precio más bajo (scrapeo directo)
 
@@ -36,21 +36,21 @@ Con CardPulse (141 tiendas): CC es el más barato en 41 de 85 (48%), sobreprecio
 
 | # | Tienda | Productos comparados | Veces más barata | Tasa |
 |---|---|---:|---:|---:|
-| 1 | TCG Match Sellados | 93 | 46 | 49% |
-| 2 | Collector Center | 85 | 41 | 48% |
-| 3 | Third Impact | 97 | 26 | 27% |
+| 1 | Moiijuegos | 83 | 49 | 59% |
+| 2 | TCG Match Sellados | 93 | 42 | 45% |
+| 3 | Collector Center | 85 | 38 | 45% |
 | 4 | El Panteón | 57 | 25 | 44% |
 | 5 | Bigbang | 63 | 25 | 40% |
-| 6 | Moiijuegos | 83 | 20 | 24% |
-| 7 | Deck Kingdom | 38 | 17 | 45% |
-| 8 | Drawn | 54 | 14 | 26% |
-| 9 | HunterCard TCG | 63 | 14 | 22% |
-| 10 | The Way | 46 | 12 | 26% |
-| 11 | Terra TCG | 46 | 10 | 22% |
-| 12 | Updown | 53 | 10 | 19% |
-| 13 | DeckSwap | 64 | 10 | 16% |
-| 14 | Aogeekstore | 28 | 9 | 32% |
-| 15 | Geekers | 30 | 9 | 30% |
+| 6 | Third Impact | 97 | 24 | 25% |
+| 7 | Drawn | 54 | 14 | 26% |
+| 8 | HunterCard TCG | 63 | 13 | 21% |
+| 9 | The Way | 46 | 12 | 26% |
+| 10 | Terra TCG | 46 | 10 | 22% |
+| 11 | Updown | 53 | 10 | 19% |
+| 12 | Aogeekstore | 28 | 9 | 32% |
+| 13 | Deck Kingdom | 38 | 9 | 24% |
+| 14 | Charizstore | 68 | 9 | 13% |
+| 15 | Filecity | 12 | 8 | 67% |
 
 ## Collector Center: por tipo de producto (scrapeo directo)
 
