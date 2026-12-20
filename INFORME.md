@@ -1,7 +1,7 @@
 # Pokémon TCG sellado en Chile — informe de precios (20-dic-2026)
 
-- Scrapeo directo: **60 tiendas chilenas**, 5,296 publicaciones selladas clasificadas, **323 productos con ≥2 tiendas con stock**.
-- Comparador CardPulse: 1,694 productos unificados, 141 tiendas, 3,048 ofertas refrescadas con scrapeo directo.
+- Scrapeo directo: **60 tiendas chilenas**, 5,258 publicaciones selladas clasificadas, **323 productos con ≥2 tiendas con stock**.
+- Comparador CardPulse: 1,694 productos unificados, 141 tiendas, 3,042 ofertas refrescadas con scrapeo directo.
 - Precios en CLP, con stock, sin envío. Preventas incluidas (~1–2%). Excluidas tiendas no chilenas: Pokemillon, OnlyChases (EUR); KantoCards, ScorpionShop (MXN).
 
 ## Respuesta corta
@@ -122,5 +122,5 @@ Con CardPulse (141 tiendas): CC es el más barato en 36 de 85 (42%), sobreprecio
 ## Metodología
 
 - Scrapeo directo de todas las páginas de catálogo de cada tienda (WooCommerce Store API, Shopify products.json, HTML/JSON-LD), con clasificación por reglas de tipo/set/idioma y agrupación canónica; solo comparaciones con ≥2 tiendas con stock.
-- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,048 ofertas cotejadas, 462 precios y 153 estados de stock corregidos con el dato directo.
+- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,042 ofertas cotejadas, 462 precios y 153 estados de stock corregidos con el dato directo.
 - Verificación en vivo (2026-12-20): se revisaron los 1,766 links únicos del informe; 231 estaban sin stock y se corrigieron, 2 estaban muertos y se eliminaron, y 365 URLs de tiendas Bsale se reescribieron a la ficha real del producto. 5,296 publicaciones verificadas en vivo.

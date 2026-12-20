@@ -3,9 +3,9 @@
  "direct": {
   "stores_catalog": 60,
   "stores_in_stock": 57,
-  "rows_sealed": 5296,
+  "rows_sealed": 5258,
   "direct_rows_total": 11633,
-  "products_with_stock": 992,
+  "products_with_stock": 966,
   "products_multi": 323,
   "cc": {
    "cc_n": 71,
@@ -24,7 +24,7 @@
  "cardpulse": {
   "products": 1694,
   "offers": 6759,
-  "refreshed_offers": 3048,
+  "refreshed_offers": 3042,
   "changed_price": 462,
   "changed_stock": 153,
   "stores": 141,
