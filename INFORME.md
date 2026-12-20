@@ -1,6 +1,6 @@
 # Pokémon TCG sellado en Chile — informe de precios (20-dic-2026)
 
-- Scrapeo directo: **60 tiendas chilenas**, 5,258 publicaciones selladas clasificadas, **323 productos con ≥2 tiendas con stock**.
+- Scrapeo directo: **60 tiendas chilenas**, 5,238 publicaciones selladas clasificadas, **323 productos con ≥2 tiendas con stock**.
 - Comparador CardPulse: 1,694 productos unificados, 141 tiendas, 3,042 ofertas refrescadas con scrapeo directo.
 - Precios en CLP, con stock, sin envío. Preventas incluidas (~1–2%). Excluidas tiendas no chilenas: Pokemillon, OnlyChases (EUR); KantoCards, ScorpionShop (MXN).
 
