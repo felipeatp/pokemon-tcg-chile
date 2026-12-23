@@ -1,35 +1,35 @@
 # Pokémon TCG sellado en Chile — informe de precios (23-dic-2026)
 
-- Scrapeo directo: **60 tiendas chilenas**, 5,265 publicaciones selladas clasificadas, **325 productos con ≥2 tiendas con stock**.
+- Scrapeo directo: **60 tiendas chilenas**, 5,262 publicaciones selladas clasificadas, **323 productos con ≥2 tiendas con stock**.
 - Comparador CardPulse: 1,694 productos unificados, 141 tiendas, 3,035 ofertas refrescadas con scrapeo directo.
 - Precios en CLP, con stock, sin envío. Preventas incluidas (~1–2%). Excluidas tiendas no chilenas: Pokemillon, OnlyChases (EUR); KantoCards, ScorpionShop (MXN).
 
 ## Respuesta corta
 
-**Collector Center no es el más barato de Chile de forma general**, pero sí es competitivo. En los productos comparables donde tiene stock es el más barato (o empata) en **34 de 69** (49%); queda en el top 3 en 59 de 69. En el resto hay otra tienda más barata: sobreprecio mediano 0,7% y promedio 7,2%; en 19 productos está 10%+ arriba y en 7 está 20%+ arriba.
+**Collector Center no es el más barato de Chile de forma general**, pero sí es competitivo. En los productos comparables donde tiene stock es el más barato (o empata) en **34 de 69** (49%); queda en el top 3 en 59 de 69. En el resto hay otra tienda más barata: sobreprecio mediano 0,7% y promedio 7,5%; en 19 productos está 10%+ arriba y en 7 está 20%+ arriba.
 
-Comprar los 69 productos comparables de CC en CC cuesta $3.932.320; comprándolos cada uno en la tienda más barata cuesta $3.531.031: **ahorro $401.289 (10,2%)**.
+Comprar los 69 productos comparables de CC en CC cuesta $3.932.320; comprándolos cada uno en la tienda más barata cuesta $3.515.330: **ahorro $416.990 (10,6%)**.
 
-Con CardPulse (141 tiendas): CC es el más barato en 37 de 85 (44%), sobreprecio promedio 10,7% y ahorro comprando en el más barato 12,2%.
+Con CardPulse (141 tiendas): CC es el más barato en 37 de 85 (44%), sobreprecio promedio 10,7% y ahorro comprando en el más barato 12,0%.
 
 ## Tiendas que más veces tienen el precio más bajo (scrapeo directo)
 
 | # | Tienda | Productos comparados | Veces más barata | Tasa | Mediana vs mejor |
 |---|---|---:|---:|---:|---:|
-| 1 | Collector Center | 69 | 34 | 49% | 1.01 |
-| 2 | HunterCard TCG | 88 | 34 | 39% | 1.11 |
+| 1 | HunterCard TCG | 89 | 35 | 39% | 1.10 |
+| 2 | Collector Center | 69 | 34 | 49% | 1.01 |
 | 3 | Bigbang | 72 | 31 | 43% | 1.05 |
-| 4 | Moiijuegos | 37 | 24 | 65% | 1.00 |
-| 5 | Third Impact | 40 | 24 | 60% | 1.00 |
+| 4 | Third Impact | 40 | 24 | 60% | 1.00 |
+| 5 | Moiijuegos | 36 | 23 | 64% | 1.00 |
 | 6 | Stash | 55 | 22 | 40% | 1.08 |
 | 7 | Updown | 44 | 20 | 45% | 1.07 |
-| 8 | DeckSwap | 69 | 20 | 29% | 1.14 |
+| 8 | DeckSwap | 69 | 19 | 28% | 1.14 |
 | 9 | The Way | 52 | 18 | 35% | 1.11 |
-| 10 | Drawn | 59 | 14 | 24% | 1.11 |
-| 11 | Sidedeck | 31 | 13 | 42% | 1.06 |
-| 12 | Metagaming | 42 | 13 | 31% | 1.12 |
-| 13 | TCG Family | 67 | 11 | 16% | 1.19 |
-| 14 | Terra TCG | 43 | 10 | 23% | 1.13 |
+| 10 | Sidedeck | 31 | 13 | 42% | 1.06 |
+| 11 | Metagaming | 42 | 13 | 31% | 1.12 |
+| 12 | Drawn | 59 | 13 | 22% | 1.11 |
+| 13 | Terra TCG | 43 | 10 | 23% | 1.13 |
+| 14 | TCG Family | 67 | 10 | 15% | 1.19 |
 | 15 | Geekers | 18 | 7 | 39% | 1.07 |
 
 ## Tiendas que más veces tienen el precio más bajo (CardPulse, 141 tiendas)
@@ -42,13 +42,13 @@ Con CardPulse (141 tiendas): CC es el más barato en 37 de 85 (44%), sobreprecio
 | 4 | Third Impact | 94 | 33 | 35% |
 | 5 | El Panteón | 59 | 28 | 47% |
 | 6 | Bigbang | 63 | 26 | 41% |
-| 7 | Drawn | 54 | 14 | 26% |
+| 7 | Drawn | 54 | 15 | 28% |
 | 8 | HunterCard TCG | 63 | 13 | 21% |
 | 9 | Updown | 54 | 12 | 22% |
 | 10 | The Way | 45 | 11 | 24% |
-| 11 | Gomerrycards | 42 | 10 | 24% |
-| 12 | Terra TCG | 46 | 10 | 22% |
-| 13 | DeckSwap | 62 | 10 | 16% |
+| 11 | DeckSwap | 62 | 11 | 18% |
+| 12 | Gomerrycards | 42 | 10 | 24% |
+| 13 | Terra TCG | 46 | 10 | 22% |
 | 14 | Aogeekstore | 28 | 9 | 32% |
 | 15 | Deck Kingdom | 41 | 9 | 22% |
 
@@ -59,8 +59,8 @@ Con CardPulse (141 tiendas): CC es el más barato en 37 de 85 (44%), sobreprecio
 | Collection | 14 | 9 | 0.0% | 7.4% |
 | Elite Trainer Box | 10 | 5 | 0.5% | 3.6% |
 | Booster Bundle | 9 | 6 | 0.0% | 5.9% |
-| Battle Deck | 8 | 4 | 0.5% | 2.2% |
-| Booster Box | 8 | 1 | 13.8% | 16.9% |
+| Battle Deck | 8 | 4 | 1.7% | 2.5% |
+| Booster Box | 8 | 1 | 13.8% | 18.9% |
 | Blister | 7 | 4 | 0.0% | 3.1% |
 | Tin | 5 | 2 | 7.7% | 7.7% |
 | Booster Pack | 3 | 2 | 0.0% | 9.1% |
@@ -72,7 +72,7 @@ Con CardPulse (141 tiendas): CC es el más barato en 37 de 85 (44%), sobreprecio
 
 | Producto | CC | Mejor precio | Mejor tienda | Diferencia |
 |---|---:|---:|---|---:|
-| Delta Reign Booster Box Español (36 Sobres) | $217.990 | $149.990 | DeckSwap | +45% |
+| Delta Reign Booster Box Español (36 Sobres) | $217.990 | $134.990 | HunterCard TCG | +61% |
 | Pokemón TCG Ascended Heroes First Partners Deluxe Pin Collection English | $49.990 | $35.000 | Moiijuegos | +43% |
 | White Flare Booster Bundle Ingles | $54.990 | $39.990 | Metagame | +38% |
 | 30th Celebration Ultra Premium Collection ESPAÑOL (Día o Noche) | $299.990 | $219.990 | The Way | +36% |
@@ -109,7 +109,7 @@ Con CardPulse (141 tiendas): CC es el más barato en 37 de 85 (44%), sobreprecio
 | Pokémon TCG Ascended Heroes Booster Bundle Español | $34.990 | $39.900 | Moiijuegos |
 | Delta Reign Booster Bundle [Inglés] | $31.990 | $31.990 | Collector Center |
 | Pokémon TCG: Mega Greninja ex League Battle Deck Inglés | $29.990 | $35.990 | The Way |
-| Pokémon Team Rocket’s Mewtwo ex League Battle Deck – Inglés | $29.990 | $34.000 | Geekers |
+| Pokémon Team Rocket’s Mewtwo ex League Battle Deck – Inglés | $29.990 | $30.990 | Arcadia Collects |
 | Pokemon TCG Team Rocket’s League Battle Deck – Mewtwo EX Español | $29.990 | $32.000 | TCG Family |
 | Perfect Order Booster Bundle [Inglés] | $28.990 | $29.990 | CardNexus |
 
@@ -122,5 +122,5 @@ Con CardPulse (141 tiendas): CC es el más barato en 37 de 85 (44%), sobreprecio
 ## Metodología
 
 - Scrapeo directo de todas las páginas de catálogo de cada tienda (WooCommerce Store API, Shopify products.json, HTML/JSON-LD), con clasificación por reglas de tipo/set/idioma y agrupación canónica; solo comparaciones con ≥2 tiendas con stock.
-- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,035 ofertas cotejadas, 330 precios y 183 estados de stock corregidos con el dato directo.
+- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,035 ofertas cotejadas, 287 precios y 191 estados de stock corregidos con el dato directo.
 - Verificación en vivo (2026-12-20): se revisaron los 1,766 links únicos del informe; 231 estaban sin stock y se corrigieron, 2 estaban muertos y se eliminaron, y 365 URLs de tiendas Bsale se reescribieron a la ficha real del producto. 5,296 publicaciones verificadas en vivo.
