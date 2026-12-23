@@ -3,53 +3,53 @@
  "direct": {
   "stores_catalog": 60,
   "stores_in_stock": 57,
-  "rows_sealed": 5272,
-  "direct_rows_total": 11633,
+  "rows_sealed": 5265,
+  "direct_rows_total": 11626,
   "products_with_stock": 968,
   "products_multi": 325,
   "cc": {
-   "cc_n": 71,
-   "cc_wins": 35,
+   "cc_n": 69,
+   "cc_wins": 34,
    "cc_top3": 59,
-   "cc_over10": 21,
-   "cc_over20": 9,
-   "cc_mean": 7.638381724579715,
+   "cc_over10": 19,
+   "cc_over20": 7,
+   "cc_mean": 7.2200828291807415,
    "cc_median": 0.6976744186046435,
-   "cc_saving": 494289,
-   "cc_sum": 4302300,
-   "best_sum": 3808011,
-   "pct_saving": 11.488947772121893
+   "cc_saving": 401289,
+   "cc_sum": 3932320,
+   "best_sum": 3531031,
+   "pct_saving": 10.204891768726853
   }
  },
  "cardpulse": {
   "products": 1694,
   "offers": 6759,
-  "refreshed_offers": 3041,
-  "changed_price": 461,
-  "changed_stock": 153,
+  "refreshed_offers": 3035,
+  "changed_price": 330,
+  "changed_stock": 183,
   "stores": 141,
-  "products_with_stock": 1379,
+  "products_with_stock": 1373,
   "products_multi": 428,
   "cc": {
    "cc_n": 85,
-   "cc_wins": 36,
-   "cc_top3": 64,
-   "cc_over10": 28,
-   "cc_over20": 14,
-   "cc_mean": 9.153851344857003,
-   "cc_median": 3.4542314335060498,
-   "cc_saving": 592170,
+   "cc_wins": 37,
+   "cc_top3": 63,
+   "cc_over10": 30,
+   "cc_over20": 16,
+   "cc_mean": 10.718148608419899,
+   "cc_median": 3.771626297577857,
+   "cc_saving": 595970,
    "cc_sum": 4867920,
-   "best_sum": 4275750,
-   "pct_saving": 12.16474387418035
+   "best_sum": 4271950,
+   "pct_saving": 12.242805962300118
   }
  },
  "top_direct": [
   {
    "name": "Collector Center",
-   "wins": 35,
-   "stock": 71,
-   "rate": 49.29577464788733,
+   "wins": 34,
+   "stock": 69,
+   "rate": 49.275362318840585,
    "median": 1.0069767441860464,
    "top3": 59
   },
@@ -58,7 +58,7 @@
    "wins": 34,
    "stock": 88,
    "rate": 38.63636363636363,
-   "median": 1.1000333444481494,
+   "median": 1.1055928115349305,
    "top3": 61
   },
   {
@@ -71,50 +71,50 @@
   },
   {
    "name": "Moiijuegos",
-   "wins": 27,
-   "stock": 39,
-   "rate": 69.23076923076923,
+   "wins": 24,
+   "stock": 37,
+   "rate": 64.86486486486487,
    "median": 1.0,
-   "top3": 35
+   "top3": 32
   },
   {
    "name": "Third Impact",
-   "wins": 25,
-   "stock": 41,
-   "rate": 60.97560975609756,
+   "wins": 24,
+   "stock": 40,
+   "rate": 60.0,
    "median": 1.0,
-   "top3": 38
+   "top3": 36
   },
   {
    "name": "Stash",
-   "wins": 21,
+   "wins": 22,
    "stock": 55,
-   "rate": 38.18181818181819,
-   "median": 1.0769349130635482,
-   "top3": 47
-  },
-  {
-   "name": "DeckSwap",
-   "wins": 20,
-   "stock": 70,
-   "rate": 28.57142857142857,
-   "median": 1.135723980284306,
+   "rate": 40.0,
+   "median": 1.0769526741054252,
    "top3": 49
   },
   {
    "name": "Updown",
-   "wins": 17,
-   "stock": 43,
-   "rate": 39.53488372093023,
-   "median": 1.1111522786217118,
-   "top3": 28
+   "wins": 20,
+   "stock": 44,
+   "rate": 45.45454545454545,
+   "median": 1.065874306292263,
+   "top3": 35
+  },
+  {
+   "name": "DeckSwap",
+   "wins": 20,
+   "stock": 69,
+   "rate": 28.985507246376812,
+   "median": 1.1428673476676905,
+   "top3": 50
   },
   {
    "name": "The Way",
-   "wins": 17,
+   "wins": 18,
    "stock": 52,
-   "rate": 32.69230769230769,
-   "median": 1.1111303208707455,
+   "rate": 34.61538461538461,
+   "median": 1.1072298540476107,
    "top3": 40
   },
   {
@@ -122,8 +122,8 @@
    "wins": 14,
    "stock": 59,
    "rate": 23.728813559322035,
-   "median": 1.0937793060331353,
-   "top3": 46
+   "median": 1.1105555555555555,
+   "top3": 45
   },
   {
    "name": "Sidedeck",
@@ -131,73 +131,73 @@
    "stock": 31,
    "rate": 41.935483870967744,
    "median": 1.0588269898229308,
-   "top3": 25
-  },
-  {
-   "name": "Terra TCG",
-   "wins": 13,
-   "stock": 43,
-   "rate": 30.23255813953488,
-   "median": 1.1333422228148544,
-   "top3": 29
+   "top3": 23
   },
   {
    "name": "Metagaming",
-   "wins": 12,
-   "stock": 41,
-   "rate": 29.268292682926827,
-   "median": 1.1321003963011889,
-   "top3": 31
+   "wins": 13,
+   "stock": 42,
+   "rate": 30.952380952380953,
+   "median": 1.1249083500046262,
+   "top3": 32
   },
   {
    "name": "TCG Family",
    "wins": 11,
-   "stock": 69,
-   "rate": 15.942028985507244,
-   "median": 1.2000800053336889,
+   "stock": 67,
+   "rate": 16.417910447761194,
+   "median": 1.190665184949992,
+   "top3": 29
+  },
+  {
+   "name": "Terra TCG",
+   "wins": 10,
+   "stock": 43,
+   "rate": 23.25581395348837,
+   "median": 1.1333422228148544,
    "top3": 29
   },
   {
    "name": "Geekers",
    "wins": 7,
-   "stock": 19,
-   "rate": 36.84210526315789,
-   "median": 1.0666888962987662,
-   "top3": 13
+   "stock": 18,
+   "rate": 38.88888888888889,
+   "median": 1.0712850789471569,
+   "top3": 12
   }
  ],
  "top_cp": [
   {
    "name": "Moiijuegos",
    "wins": 46,
-   "stock": 83,
-   "rate": 55.42168674698795,
+   "stock": 78,
+   "rate": 58.97435897435898,
    "median": 1.0,
-   "top3": 66
-  },
-  {
-   "name": "Third Impact",
-   "wins": 43,
-   "stock": 97,
-   "rate": 44.329896907216494,
-   "median": 1.0422378658762506,
-   "top3": 72
+   "top3": 63
   },
   {
    "name": "TCG Match Sellados",
-   "wins": 39,
+   "wins": 41,
    "stock": 93,
-   "rate": 41.935483870967744,
-   "median": 1.0571591883395255,
+   "rate": 44.086021505376344,
+   "median": 1.0333333333333334,
    "top3": 84
   },
   {
    "name": "Collector Center",
-   "wins": 36,
+   "wins": 37,
    "stock": 85,
-   "rate": 42.35294117647059,
-   "median": 1.0345423143350605,
-   "top3": 64
+   "rate": 43.529411764705884,
+   "median": 1.0377162629757786,
+   "top3": 63
+  },
+  {
+   "name": "Third Impact",
+   "wins": 33,
+   "stock": 94,
+   "rate": 35.1063829787234,
+   "median": 1.1009548069914863,
+   "top3": 61
   },
   {
    "name": "El Panteón",
@@ -205,29 +205,21 @@
    "stock": 59,
    "rate": 47.45762711864407,
    "median": 1.039068100358423,
-   "top3": 53
+   "top3": 52
   },
   {
    "name": "Bigbang",
-   "wins": 23,
+   "wins": 26,
    "stock": 63,
-   "rate": 36.507936507936506,
+   "rate": 41.269841269841265,
    "median": 1.089090909090909,
    "top3": 40
   },
   {
-   "name": "The Way",
-   "wins": 13,
-   "stock": 46,
-   "rate": 28.26086956521739,
-   "median": 1.1146957211631854,
-   "top3": 29
-  },
-  {
    "name": "Drawn",
-   "wins": 13,
+   "wins": 14,
    "stock": 54,
-   "rate": 24.074074074074073,
+   "rate": 25.925925925925924,
    "median": 1.1416299316999894,
    "top3": 34
   },
@@ -236,8 +228,32 @@
    "wins": 13,
    "stock": 63,
    "rate": 20.634920634920633,
-   "median": 1.1928327645051195,
-   "top3": 34
+   "median": 1.2083420142505938,
+   "top3": 35
+  },
+  {
+   "name": "Updown",
+   "wins": 12,
+   "stock": 54,
+   "rate": 22.22222222222222,
+   "median": 1.1365249594252953,
+   "top3": 26
+  },
+  {
+   "name": "The Way",
+   "wins": 11,
+   "stock": 45,
+   "rate": 24.444444444444443,
+   "median": 1.111145415251621,
+   "top3": 28
+  },
+  {
+   "name": "Gomerrycards",
+   "wins": 10,
+   "stock": 42,
+   "rate": 23.809523809523807,
+   "median": 1.1614522344217404,
+   "top3": 23
   },
   {
    "name": "Terra TCG",
@@ -245,7 +261,15 @@
    "stock": 46,
    "rate": 21.73913043478261,
    "median": 1.1912253051039723,
-   "top3": 24
+   "top3": 21
+  },
+  {
+   "name": "DeckSwap",
+   "wins": 10,
+   "stock": 62,
+   "rate": 16.129032258064516,
+   "median": 1.1540307582260372,
+   "top3": 41
   },
   {
    "name": "Aogeekstore",
@@ -256,34 +280,10 @@
    "top3": 20
   },
   {
-   "name": "Updown",
-   "wins": 9,
-   "stock": 53,
-   "rate": 16.9811320754717,
-   "median": 1.2500595379852346,
-   "top3": 25
-  },
-  {
-   "name": "DeckSwap",
-   "wins": 9,
-   "stock": 62,
-   "rate": 14.516129032258066,
-   "median": 1.1669449081803005,
-   "top3": 39
-  },
-  {
-   "name": "Filecity",
-   "wins": 8,
-   "stock": 12,
-   "rate": 66.66666666666666,
-   "median": 1.0,
-   "top3": 10
-  },
-  {
    "name": "Deck Kingdom",
-   "wins": 8,
+   "wins": 9,
    "stock": 41,
-   "rate": 19.51219512195122,
+   "rate": 21.951219512195124,
    "median": 1.14975,
    "top3": 22
   }
