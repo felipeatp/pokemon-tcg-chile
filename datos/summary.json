@@ -3,10 +3,10 @@
  "direct": {
   "stores_catalog": 60,
   "stores_in_stock": 57,
-  "rows_sealed": 5262,
-  "direct_rows_total": 11623,
-  "products_with_stock": 965,
-  "products_multi": 323,
+  "rows_sealed": 5242,
+  "direct_rows_total": 11600,
+  "products_with_stock": 957,
+  "products_multi": 320,
   "cc": {
    "cc_n": 69,
    "cc_wins": 34,
@@ -26,9 +26,9 @@
   "offers": 6759,
   "refreshed_offers": 3035,
   "changed_price": 287,
-  "changed_stock": 191,
+  "changed_stock": 190,
   "stores": 141,
-  "products_with_stock": 1372,
+  "products_with_stock": 1373,
   "products_multi": 427,
   "cc": {
    "cc_n": 85,
@@ -51,7 +51,7 @@
    "stock": 89,
    "rate": 39.325842696629216,
    "median": 1.1000333444481494,
-   "top3": 62
+   "top3": 63
   },
   {
    "name": "Collector Center",
@@ -111,27 +111,19 @@
   },
   {
    "name": "The Way",
-   "wins": 18,
-   "stock": 52,
-   "rate": 34.61538461538461,
-   "median": 1.1072298540476107,
-   "top3": 40
-  },
-  {
-   "name": "Sidedeck",
-   "wins": 13,
-   "stock": 31,
-   "rate": 41.935483870967744,
-   "median": 1.0588269898229308,
-   "top3": 23
+   "wins": 17,
+   "stock": 51,
+   "rate": 33.33333333333333,
+   "median": 1.11111522648987,
+   "top3": 39
   },
   {
    "name": "Metagaming",
-   "wins": 13,
-   "stock": 42,
-   "rate": 30.952380952380953,
-   "median": 1.1249083500046262,
-   "top3": 32
+   "wins": 14,
+   "stock": 41,
+   "rate": 34.146341463414636,
+   "median": 1.1111522786217118,
+   "top3": 31
   },
   {
    "name": "Drawn",
@@ -140,6 +132,14 @@
    "rate": 22.033898305084744,
    "median": 1.1111193421734944,
    "top3": 45
+  },
+  {
+   "name": "Sidedeck",
+   "wins": 12,
+   "stock": 30,
+   "rate": 40.0,
+   "median": 1.0594194961117054,
+   "top3": 22
   },
   {
    "name": "Terra TCG",

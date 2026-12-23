@@ -1,6 +1,6 @@
 # Pokémon TCG sellado en Chile — informe de precios (23-dic-2026)
 
-- Scrapeo directo: **60 tiendas chilenas**, 5,262 publicaciones selladas clasificadas, **323 productos con ≥2 tiendas con stock**.
+- Scrapeo directo: **60 tiendas chilenas**, 5,242 publicaciones selladas clasificadas, **320 productos con ≥2 tiendas con stock**.
 - Comparador CardPulse: 1,694 productos unificados, 141 tiendas, 3,035 ofertas refrescadas con scrapeo directo.
 - Precios en CLP, con stock, sin envío. Preventas incluidas (~1–2%). Excluidas tiendas no chilenas: Pokemillon, OnlyChases (EUR); KantoCards, ScorpionShop (MXN).
 
@@ -24,10 +24,10 @@ Con CardPulse (141 tiendas): CC es el más barato en 37 de 85 (44%), sobreprecio
 | 6 | Stash | 55 | 22 | 40% | 1.08 |
 | 7 | Updown | 44 | 20 | 45% | 1.07 |
 | 8 | DeckSwap | 69 | 19 | 28% | 1.14 |
-| 9 | The Way | 52 | 18 | 35% | 1.11 |
-| 10 | Sidedeck | 31 | 13 | 42% | 1.06 |
-| 11 | Metagaming | 42 | 13 | 31% | 1.12 |
-| 12 | Drawn | 59 | 13 | 22% | 1.11 |
+| 9 | The Way | 51 | 17 | 33% | 1.11 |
+| 10 | Metagaming | 41 | 14 | 34% | 1.11 |
+| 11 | Drawn | 59 | 13 | 22% | 1.11 |
+| 12 | Sidedeck | 30 | 12 | 40% | 1.06 |
 | 13 | Terra TCG | 43 | 10 | 23% | 1.13 |
 | 14 | TCG Family | 67 | 10 | 15% | 1.19 |
 | 15 | Geekers | 18 | 7 | 39% | 1.07 |
@@ -122,5 +122,5 @@ Con CardPulse (141 tiendas): CC es el más barato en 37 de 85 (44%), sobreprecio
 ## Metodología
 
 - Scrapeo directo de todas las páginas de catálogo de cada tienda (WooCommerce Store API, Shopify products.json, HTML/JSON-LD), con clasificación por reglas de tipo/set/idioma y agrupación canónica; solo comparaciones con ≥2 tiendas con stock.
-- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,035 ofertas cotejadas, 287 precios y 191 estados de stock corregidos con el dato directo.
+- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,035 ofertas cotejadas, 287 precios y 190 estados de stock corregidos con el dato directo.
 - Verificación en vivo (2026-12-20): se revisaron los 1,766 links únicos del informe; 231 estaban sin stock y se corrigieron, 2 estaban muertos y se eliminaron, y 365 URLs de tiendas Bsale se reescribieron a la ficha real del producto. 5,296 publicaciones verificadas en vivo.
