@@ -5,7 +5,7 @@
   "stores_in_stock": 57,
   "rows_sealed": 5808,
   "direct_rows_total": 13152,
-  "products_with_stock": 882,
+  "products_with_stock": 881,
   "products_multi": 321,
   "cc": {
    "cc_n": 80,
@@ -25,11 +25,11 @@
   "products": 1694,
   "offers": 6759,
   "refreshed_offers": 3078,
-  "changed_price": 323,
-  "changed_stock": 272,
+  "changed_price": 325,
+  "changed_stock": 281,
   "stores": 141,
-  "products_with_stock": 1354,
-  "products_multi": 420,
+  "products_with_stock": 1353,
+  "products_multi": 419,
   "cc": {
    "cc_n": 85,
    "cc_wins": 40,
@@ -71,10 +71,10 @@
   },
   {
    "name": "Bigbang",
-   "wins": 26,
+   "wins": 27,
    "stock": 65,
-   "rate": 40.0,
-   "median": 1.0770416024653313,
+   "rate": 41.53846153846154,
+   "median": 1.0489981785063753,
    "top3": 45
   },
   {
@@ -96,10 +96,10 @@
   {
    "name": "Moiijuegos",
    "wins": 17,
-   "stock": 61,
-   "rate": 27.86885245901639,
-   "median": 1.1227806951737935,
-   "top3": 40
+   "stock": 60,
+   "rate": 28.333333333333332,
+   "median": 1.123247950935239,
+   "top3": 39
   },
   {
    "name": "Deck Kingdom",
@@ -131,7 +131,7 @@
    "stock": 75,
    "rate": 17.333333333333336,
    "median": 1.1538076923076923,
-   "top3": 45
+   "top3": 46
   },
   {
    "name": "Metagaming",
@@ -169,9 +169,9 @@
  "top_cp": [
   {
    "name": "TCG Match Sellados",
-   "wins": 49,
+   "wins": 50,
    "stock": 89,
-   "rate": 55.0561797752809,
+   "rate": 56.17977528089888,
    "median": 1.0,
    "top3": 80
   },
@@ -193,19 +193,19 @@
   },
   {
    "name": "Bigbang",
-   "wins": 26,
+   "wins": 27,
    "stock": 62,
-   "rate": 41.935483870967744,
-   "median": 1.0825979546699673,
+   "rate": 43.54838709677419,
+   "median": 1.0752066833823974,
    "top3": 41
   },
   {
    "name": "Moiijuegos",
-   "wins": 25,
-   "stock": 48,
-   "rate": 52.083333333333336,
-   "median": 1.0,
-   "top3": 35
+   "wins": 23,
+   "stock": 46,
+   "rate": 50.0,
+   "median": 1.0085865257595774,
+   "top3": 33
   },
   {
    "name": "Drawn",
@@ -220,8 +220,8 @@
    "wins": 16,
    "stock": 62,
    "rate": 25.806451612903224,
-   "median": 1.1122494184552767,
-   "top3": 42
+   "median": 1.111135807957324,
+   "top3": 43
   },
   {
    "name": "Third Impact",

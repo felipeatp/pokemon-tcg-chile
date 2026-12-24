@@ -1,4 +1,4 @@
-# Pokémon TCG sellado en Chile — informe de precios (23-dic-2026)
+# Pokémon TCG sellado en Chile — informe de precios (24-dic-2026)
 
 - Scrapeo directo: **60 tiendas chilenas**, 5,808 publicaciones selladas clasificadas, **321 productos con ≥2 tiendas con stock**.
 - Comparador CardPulse: 1,694 productos unificados, 141 tiendas, 3,078 ofertas refrescadas con scrapeo directo.
@@ -19,10 +19,10 @@ Con CardPulse (141 tiendas): CC es el más barato en 40 de 85 (47%), sobreprecio
 | 1 | Collector Center | 80 | 36 | 45% | 1.03 |
 | 2 | HunterCard TCG | 104 | 36 | 35% | 1.09 |
 | 3 | Stash | 48 | 29 | 60% | 1.00 |
-| 4 | Bigbang | 65 | 26 | 40% | 1.08 |
+| 4 | Bigbang | 65 | 27 | 42% | 1.05 |
 | 5 | Third Impact | 65 | 24 | 37% | 1.06 |
 | 6 | Drawn | 69 | 22 | 32% | 1.09 |
-| 7 | Moiijuegos | 61 | 17 | 28% | 1.12 |
+| 7 | Moiijuegos | 60 | 17 | 28% | 1.12 |
 | 8 | Deck Kingdom | 44 | 15 | 34% | 1.04 |
 | 9 | Spells TCG | 26 | 13 | 50% | 1.00 |
 | 10 | Sidedeck | 32 | 13 | 41% | 1.07 |
@@ -36,11 +36,11 @@ Con CardPulse (141 tiendas): CC es el más barato en 40 de 85 (47%), sobreprecio
 
 | # | Tienda | Productos comparados | Veces más barata | Tasa |
 |---|---|---:|---:|---:|
-| 1 | TCG Match Sellados | 89 | 49 | 55% |
+| 1 | TCG Match Sellados | 89 | 50 | 56% |
 | 2 | Collector Center | 85 | 40 | 47% |
 | 3 | El Panteón | 55 | 30 | 55% |
-| 4 | Bigbang | 62 | 26 | 42% |
-| 5 | Moiijuegos | 48 | 25 | 52% |
+| 4 | Bigbang | 62 | 27 | 44% |
+| 5 | Moiijuegos | 46 | 23 | 50% |
 | 6 | Drawn | 54 | 16 | 30% |
 | 7 | DeckSwap | 62 | 16 | 26% |
 | 8 | Third Impact | 76 | 15 | 20% |
@@ -123,5 +123,5 @@ Con CardPulse (141 tiendas): CC es el más barato en 40 de 85 (47%), sobreprecio
 ## Metodología
 
 - Scrapeo directo de todas las páginas de catálogo de cada tienda (WooCommerce Store API, Shopify products.json, HTML/JSON-LD), con clasificación por reglas de tipo/set/idioma y agrupación canónica; solo comparaciones con ≥2 tiendas con stock.
-- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,078 ofertas cotejadas, 323 precios y 272 estados de stock corregidos con el dato directo.
+- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,078 ofertas cotejadas, 325 precios y 281 estados de stock corregidos con el dato directo.
 - Verificación en vivo (2026-12-20): se revisaron los 1,766 links únicos del informe; 231 estaban sin stock y se corrigieron, 2 estaban muertos y se eliminaron, y 365 URLs de tiendas Bsale se reescribieron a la ficha real del producto. 5,296 publicaciones verificadas en vivo.
