@@ -1,6 +1,6 @@
-# Pokémon TCG sellado en Chile — qué comprar y a qué precio (24-dic-2026)
+# Pokémon TCG sellado en Chile — qué comprar y a qué precio (25-dic-2026)
 
-881 productos con stock en 57 tiendas. Precios CLP publicados, sin envío.
+879 productos con stock en 57 tiendas. Precios CLP publicados, sin envío.
 
 ## Valor esperado por serie (EV de hits ÷ precio en Chile)
 
@@ -31,7 +31,7 @@
 - **Pokémon Trainer´s Toolkit Inglés (2025)** — $24.990 en Drawn (mediana $36.990, -32%, 11 tiendas)
 - **Cynthia’s Garchomp Ex Premium Collection Español** — $29.990 en Geekers (mediana $43.990, -32%, 9 tiendas)
 
-Tabla completa: 881 productos en informe/productos.html.
+Tabla completa: 879 productos en informe/productos.html.
 
 Fuentes de EV: TCGplayer (tasas de pull), RareTracker (EV por sobre), ThePriceDex/TCGROI (Prismatic Evolutions).
 Se excluye 30th Celebration por su tasa de SIR atípica (1/21).

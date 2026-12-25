@@ -3,22 +3,22 @@
  "direct": {
   "stores_catalog": 60,
   "stores_in_stock": 57,
-  "rows_sealed": 5808,
-  "direct_rows_total": 13152,
-  "products_with_stock": 881,
-  "products_multi": 321,
+  "rows_sealed": 5807,
+  "direct_rows_total": 13151,
+  "products_with_stock": 879,
+  "products_multi": 319,
   "cc": {
    "cc_n": 80,
    "cc_wins": 36,
    "cc_top3": 66,
    "cc_over10": 24,
    "cc_over20": 9,
-   "cc_mean": 8.48635113200457,
+   "cc_mean": 8.467770096816535,
    "cc_median": 3.1232091690544417,
-   "cc_saving": 584000,
+   "cc_saving": 582890,
    "cc_sum": 4796820,
-   "best_sum": 4212820,
-   "pct_saving": 12.174732426899492
+   "best_sum": 4213930,
+   "pct_saving": 12.151592096430551
   }
  },
  "cardpulse": {
@@ -26,9 +26,9 @@
   "offers": 6759,
   "refreshed_offers": 3078,
   "changed_price": 325,
-  "changed_stock": 281,
+  "changed_stock": 294,
   "stores": 141,
-  "products_with_stock": 1353,
+  "products_with_stock": 1351,
   "products_multi": 419,
   "cc": {
    "cc_n": 85,
@@ -71,26 +71,26 @@
   },
   {
    "name": "Bigbang",
-   "wins": 27,
+   "wins": 28,
    "stock": 65,
-   "rate": 41.53846153846154,
+   "rate": 43.07692307692308,
    "median": 1.0489981785063753,
    "top3": 45
   },
   {
    "name": "Third Impact",
-   "wins": 24,
+   "wins": 23,
    "stock": 65,
-   "rate": 36.92307692307693,
-   "median": 1.0594467333725721,
+   "rate": 35.38461538461539,
+   "median": 1.0600706713780919,
    "top3": 43
   },
   {
    "name": "Drawn",
-   "wins": 22,
+   "wins": 23,
    "stock": 69,
-   "rate": 31.88405797101449,
-   "median": 1.0937793060331353,
+   "rate": 33.33333333333333,
+   "median": 1.0909918107370338,
    "top3": 47
   },
   {
@@ -118,20 +118,20 @@
    "top3": 22
   },
   {
-   "name": "Sidedeck",
-   "wins": 13,
-   "stock": 32,
-   "rate": 40.625,
-   "median": 1.0725344428362187,
-   "top3": 24
-  },
-  {
    "name": "DeckSwap",
    "wins": 13,
    "stock": 75,
    "rate": 17.333333333333336,
-   "median": 1.1538076923076923,
+   "median": 1.1515243348081703,
    "top3": 46
+  },
+  {
+   "name": "Sidedeck",
+   "wins": 12,
+   "stock": 31,
+   "rate": 38.70967741935484,
+   "median": 1.08110300081103,
+   "top3": 23
   },
   {
    "name": "Metagaming",
