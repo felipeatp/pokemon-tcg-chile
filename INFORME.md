@@ -1,6 +1,6 @@
 # Pokémon TCG sellado en Chile — qué comprar y a qué precio (26-dic-2026)
 
-870 productos con stock en 57 tiendas. Precios CLP publicados, sin envío.
+865 productos con stock en 57 tiendas. Precios CLP publicados, sin envío.
 
 ## Valor esperado por serie (EV de hits ÷ precio en Chile)
 
@@ -31,7 +31,7 @@
 - **Pokémon Trainer´s Toolkit Inglés (2025)** — $24.990 en Drawn (mediana $35.992, -31%, 11 tiendas)
 - **Pokémon TCG: Mega Moonlit Tin – Inglés** — $25.990 en The Way (mediana $36.990, -30%, 4 tiendas)
 
-Tabla completa: 870 productos en informe/productos.html.
+Tabla completa: 865 productos en informe/productos.html.
 
 Fuentes de EV: TCGplayer (tasas de pull), RareTracker (EV por sobre), ThePriceDex/TCGROI (Prismatic Evolutions).
 Se excluye 30th Celebration por su tasa de SIR atípica (1/21).

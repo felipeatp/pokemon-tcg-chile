@@ -3,10 +3,10 @@
  "direct": {
   "stores_catalog": 60,
   "stores_in_stock": 57,
-  "rows_sealed": 6325,
-  "direct_rows_total": 13679,
-  "products_with_stock": 870,
-  "products_multi": 305,
+  "rows_sealed": 5957,
+  "direct_rows_total": 13301,
+  "products_with_stock": 865,
+  "products_multi": 304,
   "cc": {
    "cc_n": 80,
    "cc_wins": 34,
@@ -47,11 +47,11 @@
  "top_direct": [
   {
    "name": "HunterCard TCG",
-   "wins": 36,
-   "stock": 105,
-   "rate": 34.285714285714285,
-   "median": 1.0910746812386156,
-   "top3": 69
+   "wins": 35,
+   "stock": 104,
+   "rate": 33.65384615384615,
+   "median": 1.0955540128433825,
+   "top3": 68
   },
   {
    "name": "Collector Center",
