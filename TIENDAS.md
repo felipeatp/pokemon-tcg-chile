@@ -1,14 +1,14 @@
 # Pokémon TCG sellado en Chile — informe de precios (26-dic-2026)
 
-- Scrapeo directo: **60 tiendas chilenas**, 5,807 publicaciones selladas clasificadas, **319 productos con ≥2 tiendas con stock**.
-- Comparador CardPulse: 1,694 productos unificados, 141 tiendas, 3,078 ofertas refrescadas con scrapeo directo.
+- Scrapeo directo: **60 tiendas chilenas**, 5,957 publicaciones selladas clasificadas, **305 productos con ≥2 tiendas con stock**.
+- Comparador CardPulse: 1,694 productos unificados, 141 tiendas, 3,077 ofertas refrescadas con scrapeo directo.
 - Precios en CLP, con stock, sin envío. Preventas incluidas (~1–2%). Excluidas tiendas no chilenas: Pokemillon, OnlyChases (EUR); KantoCards, ScorpionShop (MXN).
 
 ## Respuesta corta
 
-**Collector Center no es el más barato de Chile de forma general**, pero sí es competitivo. En los productos comparables donde tiene stock es el más barato (o empata) en **36 de 80** (45%); queda en el top 3 en 66 de 80. En el resto hay otra tienda más barata: sobreprecio mediano 3,1% y promedio 8,5%; en 24 productos está 10%+ arriba y en 9 está 20%+ arriba.
+**Collector Center no es el más barato de Chile de forma general**, pero sí es competitivo. En los productos comparables donde tiene stock es el más barato (o empata) en **34 de 80** (42%); queda en el top 3 en 65 de 80. En el resto hay otra tienda más barata: sobreprecio mediano 3,3% y promedio 8,8%; en 25 productos está 10%+ arriba y en 9 está 20%+ arriba.
 
-Comprar los 80 productos comparables de CC en CC cuesta $4.796.820; comprándolos cada uno en la tienda más barata cuesta $4.213.930: **ahorro $582.890 (12,2%)**.
+Comprar los 80 productos comparables de CC en CC cuesta $4.796.820; comprándolos cada uno en la tienda más barata cuesta $4.209.286: **ahorro $587.534 (12,2%)**.
 
 Con CardPulse (141 tiendas): CC es el más barato en 40 de 85 (47%), sobreprecio promedio 9,3% y ahorro comprando en el más barato 9,7%.
 
@@ -16,21 +16,21 @@ Con CardPulse (141 tiendas): CC es el más barato en 40 de 85 (47%), sobreprecio
 
 | # | Tienda | Productos comparados | Veces más barata | Tasa | Mediana vs mejor |
 |---|---|---:|---:|---:|---:|
-| 1 | Collector Center | 80 | 36 | 45% | 1.03 |
-| 2 | HunterCard TCG | 104 | 36 | 35% | 1.09 |
-| 3 | Stash | 48 | 29 | 60% | 1.00 |
-| 4 | Bigbang | 65 | 28 | 43% | 1.05 |
-| 5 | Third Impact | 65 | 23 | 35% | 1.06 |
-| 6 | Drawn | 69 | 23 | 33% | 1.09 |
-| 7 | Moiijuegos | 60 | 17 | 28% | 1.12 |
-| 8 | Deck Kingdom | 44 | 15 | 34% | 1.04 |
-| 9 | Spells TCG | 26 | 13 | 50% | 1.00 |
-| 10 | DeckSwap | 75 | 13 | 17% | 1.15 |
-| 11 | Sidedeck | 31 | 12 | 39% | 1.08 |
-| 12 | Metagaming | 47 | 12 | 26% | 1.13 |
-| 13 | The Way | 48 | 12 | 25% | 1.11 |
-| 14 | Geekers | 22 | 11 | 50% | 1.00 |
-| 15 | TCG Family | 74 | 9 | 12% | 1.18 |
+| 1 | HunterCard TCG | 105 | 36 | 34% | 1.09 |
+| 2 | Collector Center | 80 | 34 | 42% | 1.03 |
+| 3 | Bigbang | 65 | 27 | 42% | 1.08 |
+| 4 | Third Impact | 66 | 27 | 41% | 1.05 |
+| 5 | Drawn | 69 | 23 | 33% | 1.11 |
+| 6 | Moiijuegos | 61 | 17 | 28% | 1.11 |
+| 7 | Deck Kingdom | 43 | 15 | 35% | 1.04 |
+| 8 | Spells TCG | 22 | 14 | 64% | 1.00 |
+| 9 | Metagaming | 47 | 13 | 28% | 1.12 |
+| 10 | Sidedeck | 31 | 12 | 39% | 1.08 |
+| 11 | The Way | 47 | 12 | 26% | 1.14 |
+| 12 | DeckSwap | 74 | 12 | 16% | 1.16 |
+| 13 | Mesa 1 | 52 | 9 | 17% | 1.19 |
+| 14 | Geekers | 19 | 8 | 42% | 1.07 |
+| 15 | Updown | 55 | 8 | 15% | 1.11 |
 
 ## Tiendas que más veces tienen el precio más bajo (CardPulse, 141 tiendas)
 
@@ -46,11 +46,11 @@ Con CardPulse (141 tiendas): CC es el más barato en 40 de 85 (47%), sobreprecio
 | 8 | Third Impact | 76 | 15 | 20% |
 | 9 | Deck Kingdom | 41 | 13 | 32% |
 | 10 | HunterCard TCG | 63 | 13 | 21% |
-| 11 | The Way | 45 | 12 | 27% |
-| 12 | Updown | 54 | 12 | 22% |
-| 13 | Terra TCG | 46 | 10 | 22% |
-| 14 | Charizstore | 68 | 10 | 15% |
-| 15 | Aogeekstore | 28 | 9 | 32% |
+| 11 | The Way | 44 | 12 | 27% |
+| 12 | Updown | 53 | 12 | 23% |
+| 13 | Charizstore | 68 | 10 | 15% |
+| 14 | Aogeekstore | 28 | 9 | 32% |
+| 15 | Terra TCG | 46 | 9 | 20% |
 
 ## Collector Center: por tipo de producto (scrapeo directo)
 
@@ -58,13 +58,13 @@ Con CardPulse (141 tiendas): CC es el más barato en 40 de 85 (47%), sobreprecio
 |---|---:|---:|---:|---:|
 | Collection | 16 | 9 | 0.0% | 7.6% |
 | Elite Trainer Box | 10 | 5 | 0.5% | 3.5% |
-| Battle Deck | 10 | 5 | 0.1% | 3.2% |
+| Battle Deck | 10 | 5 | 0.1% | 4.2% |
 | Booster Box | 9 | 1 | 14.3% | 18.5% |
 | Tin | 9 | 4 | 3.1% | 8.4% |
-| Booster Bundle | 8 | 5 | 0.0% | 6.7% |
+| Booster Bundle | 8 | 3 | 2.6% | 7.3% |
 | Blister | 7 | 4 | 0.0% | 2.2% |
 | Premium Collection | 4 | 1 | 8.8% | 8.5% |
-| Booster Pack | 3 | 1 | 9.1% | 12.1% |
+| Booster Pack | 3 | 1 | 9.1% | 16.4% |
 | Ultra Premium Collection | 2 | 0 | 44.2% | 44.2% |
 | Super Premium Collection | 1 | 1 | 0.0% | 0.0% |
 | Mini Tin | 1 | 0 | 19.7% | 19.7% |
@@ -76,12 +76,12 @@ Con CardPulse (141 tiendas): CC es el más barato en 40 de 85 (47%), sobreprecio
 | Delta Reign Booster Box Español (36 Sobres) | $217.990 | $134.990 | HunterCard TCG | +61% |
 | 30th Celebration Ultra Premium Collection Noche Umbreon ex Español | $319.990 | $219.990 | Arcadia Collects | +45% |
 | 30th Celebration Ultra Premium Collection Día Espeon ex Español | $299.990 | $209.990 | Arcadia Collects | +43% |
+| Pokémon TCG – Pitch Black Sleeved Booster Pack – Español | $6.990 | $4.990 | Stash | +40% |
 | White Flare Booster Bundle Ingles | $54.990 | $39.990 | Metagame | +38% |
 | Pokéball Tin Q4 2025 – Español | $18.990 | $13.990 | HunterCard TCG | +36% |
 | Delta Reign Booster Box Inglés (36 Sobres) | $229.990 | $169.990 | DeckSwap | +35% |
 | Pokémon TCG: Deck Crafter’s Collection – Ingles | $19.990 | $14.990 | Samuraitcg | +33% |
 | White Flare Binder Collection Ingles | $79.990 | $60.000 | Third Impact | +33% |
-| Pokémon TCG – Pitch Black Sleeved Booster Pack – Español | $6.990 | $5.490 | HunterCard TCG | +27% |
 | 30th Celebration Mini Tin Inglés | $27.990 | $23.390 | Bigbang | +20% |
 | 30th Celebration Elite Trainer Box Inglés | $104.990 | $89.100 | Bigbang | +18% |
 | Slashing Legends – Tin - Español (Koraidon Ex) | $27.990 | $24.000 | Third Impact | +17% |
@@ -91,8 +91,8 @@ Con CardPulse (141 tiendas): CC es el más barato en 40 de 85 (47%), sobreprecio
 | Pokémon TCG: Mega Evolution – Pitch Black Booster Box – Español | $159.990 | $139.990 | HunterCard TCG | +14% |
 | Pokémon TCG: Chaos Rising Booster Box – Español | $159.990 | $139.990 | HunterCard TCG | +14% |
 | 30th Celebration Binder Collection Inglés | $52.490 | $45.990 | Deck Kingdom | +14% |
+| League Battle Deck Mega Lucario ex [Inglés] | $29.990 | $26.392 | Mesa 1 | +14% |
 | 30th Celebration Battle Deck Umbreon ex Inglés | $33.990 | $29.990 | Deck Kingdom | +13% |
-| Pokémon TCG: Perfect Order Booster Box – Inglés | $169.990 | $149.990 | Drawn | +13% |
 
 ## Donde Collector Center sí es la mejor opción (ejemplos)
 
@@ -104,15 +104,15 @@ Con CardPulse (141 tiendas): CC es el más barato en 40 de 85 (47%), sobreprecio
 | Delta Reign Elite Trainer Box [Inglés] | $54.990 | $54.990 | DeckSwap |
 | Chaos Rising Elite Trainer Box [Inglés] | $52.490 | $63.990 | Metagaming |
 | Pokémon TCG: Chaos Rising Elite Trainer Box – Español | $50.490 | $53.900 | Moiijuegos |
-| Pokémon TCG Mega Evolution – Perfect Order – Elite Trainer Box – Inglés | $49.990 | $56.490 | Terra TCG |
+| Pokémon TCG Mega Evolution – Perfect Order – Elite Trainer Box – Inglés | $49.990 | $51.992 | Mesa 1 |
 | Pokemón TCG Ascended Heroes First Partners Deluxe Pin Collection English | $49.990 | $49.990 | Drawn |
 | Pokémon TCG: Black Bolt Binder Collection – Español | $39.990 | $40.000 | Geekers |
 | Pokémon Chaos Rising Mega Greninja ex - Premium Collection - Inglés | $39.990 | $49.990 | Safari Zone |
 | Pokémon TCG Ascended Heroes Booster Bundle Español | $34.990 | $39.900 | Moiijuegos |
-| Delta Reign Booster Bundle [Inglés] | $31.990 | $31.990 | Collector Center |
 | 30th Celebration Battle Deck Umbreon ex Español | $29.990 | $29.990 | DeckSwap |
 | 30th Celebration Battle Deck Espeon ex Español | $29.990 | $29.990 | DeckSwap |
 | Pokémon TCG: Mega Greninja ex League Battle Deck Inglés | $29.990 | $35.990 | The Way |
+| Pokémon Team Rocket’s Mewtwo ex League Battle Deck – Inglés | $29.990 | $30.990 | Arcadia Collects |
 
 ## Archivos
 
@@ -123,5 +123,5 @@ Con CardPulse (141 tiendas): CC es el más barato en 40 de 85 (47%), sobreprecio
 ## Metodología
 
 - Scrapeo directo de todas las páginas de catálogo de cada tienda (WooCommerce Store API, Shopify products.json, HTML/JSON-LD), con clasificación por reglas de tipo/set/idioma y agrupación canónica; solo comparaciones con ≥2 tiendas con stock.
-- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,078 ofertas cotejadas, 325 precios y 294 estados de stock corregidos con el dato directo.
+- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,077 ofertas cotejadas, 310 precios y 301 estados de stock corregidos con el dato directo.
 - Verificación en vivo (2026-12-20): se revisaron los 1,766 links únicos del informe; 231 estaban sin stock y se corrigieron, 2 estaban muertos y se eliminaron, y 365 URLs de tiendas Bsale se reescribieron a la ficha real del producto. 5,296 publicaciones verificadas en vivo.

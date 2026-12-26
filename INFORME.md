@@ -1,6 +1,6 @@
 # Pokémon TCG sellado en Chile — qué comprar y a qué precio (26-dic-2026)
 
-879 productos con stock en 57 tiendas. Precios CLP publicados, sin envío.
+863 productos con stock en 57 tiendas. Precios CLP publicados, sin envío.
 
 ## Valor esperado por serie (EV de hits ÷ precio en Chile)
 
@@ -18,20 +18,20 @@
 
 ## Ofertas destacadas (mejor precio ≥8% bajo la mediana, 3+ tiendas)
 
-- **Destined Rivals Build & Battle Box Display** — $29.990 en Stash (mediana $449.990, -93%, 3 tiendas)
+- **Pokémon TCG: First Partner Illustration Collection Series 3 – Inglés** — $24.990 en Bigbang (mediana $42.990, -42%, 6 tiendas)
 - **Pokemon TCG: Delta Reign Build & Battle – Español [REMATE NAVIDEÑO]** — $17.990 en HunterCard TCG (mediana $29.990, -40%, 9 tiendas)
-- **Pokémon TCG: First Partner Illustration Collection Series 3 – Inglés** — $24.990 en Bigbang (mediana $40.990, -39%, 5 tiendas)
-- **Pokemon TCG First Partner Illustration Collection (Q3 2026) English** — $24.990 en Bigbang (mediana $39.990, -38%, 9 tiendas)
-- **Pokemón TCG Perfect Order 3-Pack Blister Español** — $11.990 en Bigbang (mediana $18.995, -37%, 4 tiendas)
-- **POKEMON TCG – Ascended Heroes – Bundle** — $41.990 en Stash (mediana $64.990, -35%, 3 tiendas)
+- **Pokemón TCG Perfect Order 3-Pack Blister Español** — $11.990 en Bigbang (mediana $19.495, -38%, 4 tiendas)
+- **Pokemon TCG First Partner Illustration Collection (Q3 2026) English** — $24.990 en Bigbang (mediana $39.990, -38%, 10 tiendas)
 - **Pokémon TCG: Chaos Rising 3-pack Blíster – Inglés** — $11.990 en Bigbang (mediana $18.490, -35%, 4 tiendas)
-- **Pokémon TCG Mega Evolution Perfect Order 3 Pack Blister Inglés** — $11.990 en Bigbang (mediana $17.995, -33%, 4 tiendas)
+- **Pokémon TCG Mega Evolution Perfect Order 3 Pack Blister Inglés** — $11.990 en Bigbang (mediana $18.000, -33%, 5 tiendas)
 - **Pokemon Day 2026 Collection [Inglés]** — $19.990 en Collector Center (mediana $29.990, -33%, 6 tiendas)
 - **Pokémon TCG: Destined Rivals Booster Pack – Inglés** — $6.000 en Dyskeu (mediana $8.990, -33%, 5 tiendas)
-- **Pokémon Trainer´s Toolkit Inglés (2025)** — $24.990 en Drawn (mediana $36.990, -32%, 11 tiendas)
-- **Cynthia’s Garchomp Ex Premium Collection Español** — $29.990 en Geekers (mediana $43.990, -32%, 9 tiendas)
+- **Pokémon TCG: Prismatic Evolutions Booster Pack – Inglés** — $9.990 en Sidedeck (mediana $14.490, -31%, 4 tiendas)
+- **Pokémon TCG: First Partner Illustration Collection Series 2 – Español** — $19.990 en HunterCard TCG (mediana $28.990, -31%, 5 tiendas)
+- **Pokémon Trainer´s Toolkit Inglés (2025)** — $24.990 en Drawn (mediana $35.992, -31%, 11 tiendas)
+- **Pokémon TCG: Mega Moonlit Tin – Inglés** — $25.990 en The Way (mediana $36.990, -30%, 4 tiendas)
 
-Tabla completa: 879 productos en informe/productos.html.
+Tabla completa: 863 productos en informe/productos.html.
 
 Fuentes de EV: TCGplayer (tasas de pull), RareTracker (EV por sobre), ThePriceDex/TCGROI (Prismatic Evolutions).
 Se excluye 30th Celebration por su tasa de SIR atípica (1/21).
