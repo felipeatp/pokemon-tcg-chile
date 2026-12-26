@@ -1,4 +1,4 @@
-# Pokémon TCG sellado en Chile — qué comprar y a qué precio (25-dic-2026)
+# Pokémon TCG sellado en Chile — qué comprar y a qué precio (26-dic-2026)
 
 879 productos con stock en 57 tiendas. Precios CLP publicados, sin envío.
 
