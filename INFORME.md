@@ -1,6 +1,21 @@
 # Pokémon TCG sellado en Chile — qué comprar y a qué precio (27-dic-2026)
 
-798 productos con stock en 55 tiendas. Precios CLP publicados, sin envío.
+793 productos con stock en 55 tiendas. Precios CLP publicados, sin envío.
+
+## Ofertas destacadas (mejor precio ≥8% bajo la mediana, 3+ tiendas)
+
+- **Pokémon TCG: First Partner Illustration Collection Series 3 – Inglés** — $24.990 en Bigbang (mediana $42.990, -42%, 6 tiendas)
+- **Pokémon TCG Mega Evolución – Equilibrio Perfecto – Booster Bundle – Español** — $18.990 en Bigbang (mediana $31.995, -41%, 6 tiendas)
+- **Pokemon TCG: Delta Reign Build & Battle – Español [REMATE NAVIDEÑO]** — $17.990 en HunterCard TCG (mediana $29.990, -40%, 10 tiendas)
+- **Pokemón TCG Perfect Order 3-Pack Blister Español** — $11.990 en Bigbang (mediana $19.495, -38%, 4 tiendas)
+- **Pokemon TCG First Partner Illustration Collection (Q3 2026) English** — $24.990 en Updown (mediana $39.990, -38%, 9 tiendas)
+- **Pokémon TCG Mega Evolution – Pitch Black – 3-Pack Blister – Inglés** — $12.990 en Bigbang (mediana $20.445, -36%, 4 tiendas)
+- **League Battle Deck Mega Lucario ex [Inglés]** — $22.990 en Bigbang (mediana $34.990, -34%, 19 tiendas)
+- **Pokemon Day 2026 Collection [Inglés]** — $19.990 en Collector Center (mediana $29.990, -33%, 5 tiendas)
+- **Pokémon TCG: Mega Lucario Ex League Battle Deck – Español** — $22.990 en Bigbang (mediana $33.495, -31%, 12 tiendas)
+- **Pokémon TCG Mega Forces Tin – Mega Darkrai ex Inglés** — $22.990 en Sidedeck (mediana $32.495, -29%, 8 tiendas)
+- **TCG Pitch Black Build & Battle Box English** — $21.990 en Bigbang (mediana $30.990, -29%, 4 tiendas)
+- **Pokemon TCG Trainer’s Toolkit 2025 – Español** — $24.990 en HunterCard TCG (mediana $34.990, -29%, 6 tiendas)
 
 ## Valor esperado por serie (EV de hits ÷ precio en Chile)
 
@@ -35,25 +50,11 @@ MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.017. Sobreprecio = precio m
 | Build & Battle | 30 | +25% | +3% a +34% |
 | Blister | 33 | +19% | +5% a +48% |
 | Display | 5 | +17% | −15% a +72% |
+| Case | 26 | +10% | +1% a +41% |
 
 Mediana de todos los productos con referencia: **+38%** sobre el precio oficial.
 
-## Ofertas destacadas (mejor precio ≥8% bajo la mediana, 3+ tiendas)
-
-- **Pokémon TCG: First Partner Illustration Collection Series 3 – Inglés** — $24.990 en Bigbang (mediana $42.990, -42%, 6 tiendas)
-- **Pokémon TCG Mega Evolución – Equilibrio Perfecto – Booster Bundle – Español** — $18.990 en Bigbang (mediana $31.995, -41%, 6 tiendas)
-- **Pokemon TCG: Delta Reign Build & Battle – Español [REMATE NAVIDEÑO]** — $17.990 en HunterCard TCG (mediana $29.990, -40%, 10 tiendas)
-- **Pokemón TCG Perfect Order 3-Pack Blister Español** — $11.990 en Bigbang (mediana $19.495, -38%, 4 tiendas)
-- **Pokemon TCG First Partner Illustration Collection (Q3 2026) English** — $24.990 en Updown (mediana $39.990, -38%, 9 tiendas)
-- **Pokémon TCG Mega Evolution – Pitch Black – 3-Pack Blister – Inglés** — $12.990 en Bigbang (mediana $20.445, -36%, 4 tiendas)
-- **League Battle Deck Mega Lucario ex [Inglés]** — $22.990 en Bigbang (mediana $34.990, -34%, 19 tiendas)
-- **Pokemon Day 2026 Collection [Inglés]** — $19.990 en Collector Center (mediana $29.990, -33%, 5 tiendas)
-- **Pokémon TCG: Mega Lucario Ex League Battle Deck – Español** — $22.990 en Bigbang (mediana $33.495, -31%, 12 tiendas)
-- **Pokémon TCG: Mega Moonlit Tin – Inglés** — $25.990 en The Way (mediana $36.990, -30%, 4 tiendas)
-- **Pokémon TCG Mega Forces Tin – Mega Darkrai ex Inglés** — $22.990 en Sidedeck (mediana $32.495, -29%, 8 tiendas)
-- **TCG Pitch Black Build & Battle Box English** — $21.990 en Bigbang (mediana $30.990, -29%, 4 tiendas)
-
-Tabla completa: 798 productos en informe/productos.html.
+Tabla completa: 793 productos en informe/productos.html.
 
 Fuentes de EV: TCGplayer (tasas de pull), RareTracker (EV por sobre), ThePriceDex/TCGROI (Prismatic Evolutions).
 Se excluye 30th Celebration por su tasa de SIR atípica (1/21).

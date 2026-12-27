@@ -1,11 +1,11 @@
 {
- "fecha": "2026-12-20",
+ "fecha": "2026-12-27",
  "direct": {
   "stores_catalog": 58,
   "stores_in_stock": 55,
-  "rows_sealed": 5774,
+  "rows_sealed": 5771,
   "direct_rows_total": 12939,
-  "products_with_stock": 798,
+  "products_with_stock": 793,
   "products_multi": 291,
   "cc": {
    "cc_n": 73,
@@ -24,24 +24,24 @@
  "cardpulse": {
   "products": 1694,
   "offers": 6759,
-  "refreshed_offers": 3030,
-  "changed_price": 349,
-  "changed_stock": 391,
+  "refreshed_offers": 3026,
+  "changed_price": 345,
+  "changed_stock": 390,
   "stores": 141,
-  "products_with_stock": 1323,
+  "products_with_stock": 1324,
   "products_multi": 415,
   "cc": {
    "cc_n": 85,
-   "cc_wins": 36,
+   "cc_wins": 37,
    "cc_top3": 64,
-   "cc_over10": 32,
-   "cc_over20": 18,
-   "cc_mean": 11.137864918052065,
-   "cc_median": 6.667111140742721,
-   "cc_saving": 508640,
+   "cc_over10": 30,
+   "cc_over20": 16,
+   "cc_mean": 9.504553355084909,
+   "cc_median": 5.001250312578143,
+   "cc_saving": 503860,
    "cc_sum": 4877920,
-   "best_sum": 4369280,
-   "pct_saving": 10.427395283235475
+   "best_sum": 4374060,
+   "pct_saving": 10.329402696231183
   }
  },
  "top_direct": [
@@ -177,10 +177,10 @@
   },
   {
    "name": "Collector Center",
-   "wins": 36,
+   "wins": 37,
    "stock": 85,
-   "rate": 42.35294117647059,
-   "median": 1.0666711114074272,
+   "rate": 43.529411764705884,
+   "median": 1.0500125031257814,
    "top3": 64
   },
   {
