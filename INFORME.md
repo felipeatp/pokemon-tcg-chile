@@ -1,21 +1,21 @@
 # Pokémon TCG sellado en Chile — qué comprar y a qué precio (27-dic-2026)
 
-793 productos con stock en 55 tiendas. Precios CLP publicados, sin envío.
+799 productos con stock en 55 tiendas. Precios CLP publicados, sin envío.
 
 ## Ofertas destacadas (mejor precio ≥8% bajo la mediana, 3+ tiendas)
 
-- **Pokémon TCG: First Partner Illustration Collection Series 3 – Inglés** — $24.990 en Bigbang (mediana $42.990, -42%, 6 tiendas)
-- **Pokémon TCG Mega Evolución – Equilibrio Perfecto – Booster Bundle – Español** — $18.990 en Bigbang (mediana $31.995, -41%, 6 tiendas)
+- **Perfect Order Booster Bundle ESPAÑOL** — $18.990 en Bigbang (mediana $31.995, -41%, 6 tiendas)
 - **Pokemon TCG: Delta Reign Build & Battle – Español [REMATE NAVIDEÑO]** — $17.990 en HunterCard TCG (mediana $29.990, -40%, 10 tiendas)
-- **Pokemón TCG Perfect Order 3-Pack Blister Español** — $11.990 en Bigbang (mediana $19.495, -38%, 4 tiendas)
-- **Pokemon TCG First Partner Illustration Collection (Q3 2026) English** — $24.990 en Updown (mediana $39.990, -38%, 9 tiendas)
-- **Pokémon TCG Mega Evolution – Pitch Black – 3-Pack Blister – Inglés** — $12.990 en Bigbang (mediana $20.445, -36%, 4 tiendas)
-- **League Battle Deck Mega Lucario ex [Inglés]** — $22.990 en Bigbang (mediana $34.990, -34%, 19 tiendas)
-- **Pokemon Day 2026 Collection [Inglés]** — $19.990 en Collector Center (mediana $29.990, -33%, 5 tiendas)
-- **Pokémon TCG: Mega Lucario Ex League Battle Deck – Español** — $22.990 en Bigbang (mediana $33.495, -31%, 12 tiendas)
-- **Pokémon TCG Mega Forces Tin – Mega Darkrai ex Inglés** — $22.990 en Sidedeck (mediana $32.495, -29%, 8 tiendas)
-- **TCG Pitch Black Build & Battle Box English** — $21.990 en Bigbang (mediana $30.990, -29%, 4 tiendas)
-- **Pokemon TCG Trainer’s Toolkit 2025 – Español** — $24.990 en HunterCard TCG (mediana $34.990, -29%, 6 tiendas)
+- **First Partner Illustration Collection Series 3 (Q3 2026) INGLÉS** — $24.990 en Bigbang (mediana $40.990, -39%, 7 tiendas)
+- **Perfect Order 3-Pack Blister ESPAÑOL** — $11.990 en Bigbang (mediana $19.495, -38%, 4 tiendas)
+- **Pitch Black 3-Pack Blister INGLÉS** — $12.990 en Bigbang (mediana $20.445, -36%, 4 tiendas)
+- **Mega Lucario ex League Battle Deck INGLÉS** — $22.990 en Bigbang (mediana $34.990, -34%, 19 tiendas)
+- **Mega Forces Tin Mega-Darkrai ex Inglés** — $22.990 en Sidedeck (mediana $34.990, -34%, 7 tiendas)
+- **Pokemon TCG Pokemon Day 2026 Collection - Ingles** — $19.990 en Collector Center (mediana $29.990, -33%, 5 tiendas)
+- **Pokemon TCG: First Partner Illustration Collection (Series 2) – Español [REMATE NAVIDEÑO]** — $19.990 en HunterCard TCG (mediana $29.990, -33%, 5 tiendas)
+- **Mega Lucario ex League Battle Deck ESPAÑOL** — $22.990 en Bigbang (mediana $33.495, -31%, 12 tiendas)
+- **Mega Forces Tin Mega-Zeraora ex Inglés** — $22.990 en Sidedeck (mediana $32.490, -29%, 6 tiendas)
+- **Pitch Black Build & Battle Box INGLÉS** — $21.990 en Bigbang (mediana $30.990, -29%, 4 tiendas)
 
 ## Valor esperado por serie (EV de hits ÷ precio en Chile)
 
@@ -37,24 +37,24 @@ MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.017. Sobreprecio = precio m
 
 | Tipo | Productos | Mediana vs oficial | Rango típico (p25–p75) |
 |---|---|---|---|
-| Collection | 75 | +64% | +34% a +79% |
 | Premium Collection | 4 | +61% | +60% a +97% |
+| Collection | 77 | +61% | +34% a +79% |
 | Tin | 3 | +56% | +56% a +61% |
 | Battle Deck | 10 | +55% | +48% a +62% |
-| Booster Pack | 57 | +53% | +31% a +119% |
-| Booster Bundle | 52 | +40% | +17% a +82% |
-| Ultra Premium Collection | 17 | +39% | +26% a +56% |
-| Mini Tin | 37 | +38% | +28% a +126% |
-| Booster Box | 50 | +28% | +3% a +123% |
+| Booster Pack | 55 | +53% | +31% a +141% |
+| Display | 6 | +45% | −15% a +166% |
+| Ultra Premium Collection | 16 | +41% | +26% a +56% |
+| Mini Tin | 36 | +38% | +28% a +146% |
+| Booster Bundle | 51 | +35% | +15% a +82% |
+| Booster Box | 55 | +27% | +3% a +123% |
 | Elite Trainer Box | 48 | +26% | +14% a +87% |
 | Build & Battle | 30 | +25% | +3% a +34% |
-| Blister | 33 | +19% | +5% a +48% |
-| Display | 5 | +17% | −15% a +72% |
+| Blister | 34 | +23% | +5% a +48% |
 | Case | 26 | +10% | +1% a +41% |
 
 Mediana de todos los productos con referencia: **+38%** sobre el precio oficial.
 
-Tabla completa: 793 productos en informe/productos.html.
+Tabla completa: 799 productos en informe/productos.html.
 
 Fuentes de EV: TCGplayer (tasas de pull), RareTracker (EV por sobre), ThePriceDex/TCGROI (Prismatic Evolutions).
 Se excluye 30th Celebration por su tasa de SIR atípica (1/21).
