@@ -1,6 +1,6 @@
 # Pokémon TCG sellado en Chile — qué comprar y a qué precio (27-dic-2026)
 
-798 productos con stock en 55 tiendas. Precios CLP publicados, sin envío.
+796 productos con stock en 55 tiendas. Precios CLP publicados, sin envío.
 
 ## Ofertas destacadas (mejor precio ≥8% bajo la mediana, 3+ tiendas)
 
@@ -23,8 +23,8 @@
 |---|---|---|---|---|---|---|
 | Delta Reign | ~1/80–101 | Mega Rayquaza ex SIR (US$248.39) | US$2.10 | Booster Box ES — HunterCard TCG ($134.990) | $3.750 | 57% |
 | Ascended Heroes | 1/69 | Mega Gengar ex SIR (US$623.95) | US$3.22 | Booster Bundle ES — Collector Center ($34.990) | $5.832 | 56% |
-| Phantasmal Flames | 1/80 | Mega Charizard X ex SIR (US$534.44) | US$2.49 | Booster Box ES — Moiijuegos ($169.900) | $4.719 | 54% |
-| Prismatic Evolutions | 1/45 | Umbreon ex SIR (US$1011.54) | US$3.29 | Booster Bundle EN — Samuraitcg ($39.990) | $6.665 | 50% |
+| Phantasmal Flames | 1/80 | Mega Charizard X ex SIR (US$534.44) | US$2.49 | Booster Box ES — Sidedeck ($194.990) | $5.416 | 47% |
+| Prismatic Evolutions | 1/45 | Umbreon ex SIR (US$1011.54) | US$3.29 | Booster Bundle EN — Dyskeu ($44.990) | $7.498 | 45% |
 | Perfect Order | 1/81 | Meowth ex SIR (US$78.52) | US$1.25 | Booster Bundle ES — Bigbang ($18.990) | $3.165 | 40% |
 | Pitch Black | 1/80 | Mega Darkrai ex SIR (US$135.93) | US$1.27 | Booster Box ES — HunterCard TCG ($139.990) | $3.889 | 33% |
 | Chaos Rising | 1/83 | Mega Greninja ex SIR (US$117.66) | US$1.07 | Booster Box ES — HunterCard TCG ($139.990) | $3.889 | 28% |
@@ -37,7 +37,7 @@ MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.017. Sobreprecio = precio m
 
 | Tipo | Productos | Mediana vs oficial | Rango típico (p25–p75) |
 |---|---|---|---|
-| Premium Collection | 4 | +61% | +60% a +97% |
+| Premium Collection | 4 | +67% | +62% a +97% |
 | Collection | 77 | +61% | +34% a +79% |
 | Tin | 3 | +56% | +56% a +61% |
 | Battle Deck | 10 | +55% | +48% a +62% |
@@ -45,8 +45,8 @@ MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.017. Sobreprecio = precio m
 | Display | 6 | +45% | −15% a +166% |
 | Ultra Premium Collection | 16 | +41% | +26% a +56% |
 | Mini Tin | 36 | +38% | +28% a +146% |
-| Booster Bundle | 51 | +35% | +15% a +82% |
-| Booster Box | 54 | +27% | +10% a +123% |
+| Booster Bundle | 51 | +35% | +17% a +82% |
+| Booster Box | 54 | +27% | +10% a +125% |
 | Elite Trainer Box | 48 | +26% | +14% a +87% |
 | Build & Battle | 30 | +25% | +3% a +34% |
 | Blister | 34 | +23% | +5% a +48% |
@@ -54,7 +54,7 @@ MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.017. Sobreprecio = precio m
 
 Mediana de todos los productos con referencia: **+38%** sobre el precio oficial.
 
-Tabla completa: 798 productos en informe/productos.html.
+Tabla completa: 796 productos en informe/productos.html.
 
 Fuentes de EV: TCGplayer (tasas de pull), RareTracker (EV por sobre), ThePriceDex/TCGROI (Prismatic Evolutions).
 Se excluye 30th Celebration por su tasa de SIR atípica (1/21).
