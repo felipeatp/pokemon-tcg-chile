@@ -1,21 +1,21 @@
-# Pokémon TCG sellado en Chile — qué comprar y a qué precio (27-dic-2026)
+# Pokémon TCG sellado en Chile — qué comprar y a qué precio (28-dic-2026)
 
-796 productos con stock en 55 tiendas. Precios CLP publicados, sin envío.
+792 productos con stock en 55 tiendas. Precios CLP publicados, sin envío.
 
 ## Ofertas destacadas (mejor precio ≥8% bajo la mediana, 3+ tiendas)
 
+- **Delta Reign Booster Pack Español** — $3.490 en Sidedeck (mediana $5.990, -42%, 19 tiendas)
 - **Perfect Order Booster Bundle ESPAÑOL** — $18.990 en Bigbang (mediana $31.995, -41%, 6 tiendas)
 - **Pokemon TCG: Delta Reign Build & Battle – Español [REMATE NAVIDEÑO]** — $17.990 en HunterCard TCG (mediana $29.990, -40%, 10 tiendas)
 - **First Partner Illustration Collection Series 3 (Q3 2026) INGLÉS** — $24.990 en Bigbang (mediana $40.990, -39%, 7 tiendas)
 - **Perfect Order 3-Pack Blister ESPAÑOL** — $11.990 en Bigbang (mediana $19.495, -38%, 4 tiendas)
-- **Pitch Black 3-Pack Blister INGLÉS** — $12.990 en Bigbang (mediana $20.445, -36%, 4 tiendas)
+- **Delta Reign Booster Pack Inglés** — $4.490 en Sidedeck (mediana $6.990, -36%, 23 tiendas)
 - **Mega Lucario ex League Battle Deck INGLÉS** — $22.990 en Bigbang (mediana $34.990, -34%, 19 tiendas)
 - **Mega Forces Tin Mega-Darkrai ex Inglés** — $22.990 en Sidedeck (mediana $34.990, -34%, 7 tiendas)
 - **Pokemon TCG Pokemon Day 2026 Collection - Ingles** — $19.990 en Collector Center (mediana $29.990, -33%, 5 tiendas)
 - **Pokemon TCG: First Partner Illustration Collection (Series 2) – Español [REMATE NAVIDEÑO]** — $19.990 en HunterCard TCG (mediana $29.990, -33%, 5 tiendas)
 - **Mega Lucario ex League Battle Deck ESPAÑOL** — $22.990 en Bigbang (mediana $33.495, -31%, 12 tiendas)
 - **Mega Forces Tin Mega-Zeraora ex Inglés** — $22.990 en Sidedeck (mediana $32.490, -29%, 6 tiendas)
-- **Pitch Black Build & Battle Box INGLÉS** — $21.990 en Bigbang (mediana $30.990, -29%, 4 tiendas)
 
 ## Valor esperado por serie (EV de hits ÷ precio en Chile)
 
@@ -33,28 +33,28 @@
 
 ## Precio de lanzamiento (MSRP EE.UU.) vs mercado
 
-MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.017. Sobreprecio = precio más bajo en Chile ÷ MSRP − 1. Es un piso: en Chile el lanzamiento oficial suele ser más caro por importación. Sólo productos de una unidad con MSRP publicado.
+MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.015. Sobreprecio = precio más bajo en Chile ÷ MSRP − 1. Es un piso: en Chile el lanzamiento oficial suele ser más caro por importación. Sólo productos de una unidad con MSRP publicado.
 
 | Tipo | Productos | Mediana vs oficial | Rango típico (p25–p75) |
 |---|---|---|---|
+| Display | 5 | +72% | +17% a +166% |
 | Premium Collection | 4 | +67% | +62% a +97% |
 | Collection | 77 | +61% | +34% a +79% |
 | Tin | 3 | +56% | +56% a +61% |
-| Battle Deck | 10 | +55% | +48% a +62% |
-| Booster Pack | 55 | +53% | +31% a +141% |
-| Display | 6 | +45% | −15% a +166% |
-| Ultra Premium Collection | 16 | +41% | +26% a +56% |
+| Booster Pack | 55 | +53% | +21% a +141% |
+| Ultra Premium Collection | 16 | +53% | +37% a +56% |
+| Battle Deck | 10 | +48% | +47% a +63% |
 | Mini Tin | 36 | +38% | +28% a +146% |
-| Booster Bundle | 51 | +35% | +17% a +82% |
-| Booster Box | 54 | +27% | +10% a +125% |
+| Booster Bundle | 51 | +35% | +17% a +83% |
+| Booster Box | 54 | +28% | +10% a +126% |
+| Blister | 34 | +27% | +6% a +48% |
 | Elite Trainer Box | 48 | +26% | +14% a +87% |
 | Build & Battle | 30 | +25% | +3% a +34% |
-| Blister | 34 | +23% | +5% a +48% |
-| Case | 26 | +10% | +1% a +41% |
+| Case | 26 | +10% | +2% a +42% |
 
 Mediana de todos los productos con referencia: **+38%** sobre el precio oficial.
 
-Tabla completa: 796 productos en informe/productos.html.
+Tabla completa: 792 productos en informe/productos.html.
 
 Fuentes de EV: TCGplayer (tasas de pull), RareTracker (EV por sobre), ThePriceDex/TCGROI (Prismatic Evolutions).
 Se excluye 30th Celebration por su tasa de SIR atípica (1/21).
