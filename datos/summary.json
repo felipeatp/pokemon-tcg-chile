@@ -3,9 +3,9 @@
  "direct": {
   "stores_catalog": 60,
   "stores_in_stock": 56,
-  "rows_sealed": 5864,
-  "direct_rows_total": 13024,
-  "products_with_stock": 731,
+  "rows_sealed": 5835,
+  "direct_rows_total": 12987,
+  "products_with_stock": 728,
   "products_multi": 253,
   "cc": {
    "cc_n": 71,
@@ -24,12 +24,12 @@
  "cardpulse": {
   "products": 1694,
   "offers": 6759,
-  "refreshed_offers": 3020,
+  "refreshed_offers": 3010,
   "changed_price": 303,
-  "changed_stock": 524,
+  "changed_stock": 527,
   "cp_fecha": "2026-12-20",
   "stores": 141,
-  "products_with_stock": 1277,
+  "products_with_stock": 1275,
   "products_multi": 399,
   "cc": {
    "cc_n": 85,
@@ -37,12 +37,12 @@
    "cc_top3": 66,
    "cc_over10": 28,
    "cc_over20": 15,
-   "cc_mean": 9.160484910848,
+   "cc_mean": 9.182775097633046,
    "cc_median": 3.4542314335060498,
-   "cc_saving": 494720,
+   "cc_saving": 495010,
    "cc_sum": 4877920,
-   "best_sum": 4383200,
-   "pct_saving": 10.14202774953259
+   "best_sum": 4382910,
+   "pct_saving": 10.147972906484725
   }
  },
  "top_direct": [
@@ -111,14 +111,6 @@
    "top3": 36
   },
   {
-   "name": "Drawn",
-   "wins": 10,
-   "stock": 42,
-   "rate": 23.809523809523807,
-   "median": 1.1111419848378055,
-   "top3": 26
-  },
-  {
    "name": "The Way",
    "wins": 10,
    "stock": 48,
@@ -143,19 +135,27 @@
    "top3": 22
   },
   {
+   "name": "Drawn",
+   "wins": 9,
+   "stock": 42,
+   "rate": 21.428571428571427,
+   "median": 1.1111934919248716,
+   "top3": 26
+  },
+  {
    "name": "Mesa 1",
    "wins": 9,
-   "stock": 49,
-   "rate": 18.367346938775512,
-   "median": 1.1479773814702043,
-   "top3": 29
+   "stock": 48,
+   "rate": 18.75,
+   "median": 1.158295869366154,
+   "top3": 28
   },
   {
    "name": "Geekers",
    "wins": 8,
-   "stock": 18,
-   "rate": 44.44444444444444,
-   "median": 1.0223521928492794,
+   "stock": 17,
+   "rate": 47.05882352941176,
+   "median": 1.000250062515629,
    "top3": 11
   },
   {
@@ -234,11 +234,11 @@
   },
   {
    "name": "The Way",
-   "wins": 12,
-   "stock": 44,
-   "rate": 27.27272727272727,
-   "median": 1.1191470231412164,
-   "top3": 27
+   "wins": 11,
+   "stock": 43,
+   "rate": 25.581395348837212,
+   "median": 1.1200480192076832,
+   "top3": 26
   },
   {
    "name": "Updown",
@@ -257,14 +257,6 @@
    "top3": 19
   },
   {
-   "name": "Geekers",
-   "wins": 9,
-   "stock": 26,
-   "rate": 34.61538461538461,
-   "median": 1.0657540239048675,
-   "top3": 18
-  },
-  {
    "name": "Aogeekstore",
    "wins": 9,
    "stock": 28,
@@ -277,7 +269,7 @@
    "wins": 9,
    "stock": 46,
    "rate": 19.565217391304348,
-   "median": 1.1584702355383931,
+   "median": 1.1621037287607519,
    "top3": 21
   },
   {
@@ -287,6 +279,14 @@
    "rate": 13.846153846153847,
    "median": 1.2501041753479456,
    "top3": 24
+  },
+  {
+   "name": "Geekers",
+   "wins": 8,
+   "stock": 26,
+   "rate": 30.76923076923077,
+   "median": 1.0657540239048675,
+   "top3": 18
   }
  ]
 }
