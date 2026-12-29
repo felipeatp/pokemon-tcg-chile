@@ -3,22 +3,22 @@
  "direct": {
   "stores_catalog": 60,
   "stores_in_stock": 56,
-  "rows_sealed": 5833,
-  "direct_rows_total": 12985,
-  "products_with_stock": 728,
-  "products_multi": 252,
+  "rows_sealed": 5828,
+  "direct_rows_total": 12980,
+  "products_with_stock": 730,
+  "products_multi": 255,
   "cc": {
    "cc_n": 71,
-   "cc_wins": 33,
+   "cc_wins": 32,
    "cc_top3": 58,
-   "cc_over10": 21,
+   "cc_over10": 22,
    "cc_over20": 11,
-   "cc_mean": 9.61570326337281,
-   "cc_median": 3.4494653328734026,
-   "cc_saving": 448596,
+   "cc_mean": 9.791832988786567,
+   "cc_median": 3.565304372677902,
+   "cc_saving": 451596,
    "cc_sum": 4372300,
-   "best_sum": 3923704,
-   "pct_saving": 10.25995471490977
+   "best_sum": 3920704,
+   "pct_saving": 10.32856848798115
   }
  },
  "cardpulse": {
@@ -26,10 +26,10 @@
   "offers": 6759,
   "refreshed_offers": 3010,
   "changed_price": 303,
-  "changed_stock": 528,
+  "changed_stock": 522,
   "cp_fecha": "2026-12-20",
   "stores": 141,
-  "products_with_stock": 1275,
+  "products_with_stock": 1281,
   "products_multi": 399,
   "cc": {
    "cc_n": 85,
@@ -47,28 +47,28 @@
  },
  "top_direct": [
   {
-   "name": "Collector Center",
-   "wins": 33,
-   "stock": 71,
-   "rate": 46.478873239436616,
-   "median": 1.034494653328734,
-   "top3": 58
+   "name": "HunterCard TCG",
+   "wins": 37,
+   "stock": 96,
+   "rate": 38.54166666666667,
+   "median": 1.101395404299237,
+   "top3": 68
   },
   {
-   "name": "HunterCard TCG",
-   "wins": 33,
-   "stock": 92,
-   "rate": 35.869565217391305,
-   "median": 1.1225396385110684,
-   "top3": 64
+   "name": "Collector Center",
+   "wins": 32,
+   "stock": 71,
+   "rate": 45.07042253521127,
+   "median": 1.035653043726779,
+   "top3": 58
   },
   {
    "name": "Bigbang",
    "wins": 26,
-   "stock": 64,
-   "rate": 40.625,
-   "median": 1.0899916638022373,
-   "top3": 44
+   "stock": 65,
+   "rate": 40.0,
+   "median": 1.0910746812386156,
+   "top3": 45
   },
   {
    "name": "Sidedeck",
@@ -99,7 +99,7 @@
    "wins": 11,
    "stock": 47,
    "rate": 23.404255319148938,
-   "median": 1.1875117194824676,
+   "median": 1.1876172607879925,
    "top3": 25
   },
   {

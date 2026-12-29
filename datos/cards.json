@@ -1893,29 +1893,6 @@
   "vs_ref": 323.0
  },
  {
-  "key": "189/191|EN|Normal",
-  "name": "Tera Orb",
-  "num": "189/191",
-  "lang": "EN",
-  "var": "Normal",
-  "best": 700,
-  "best_store": "Rocket TCG",
-  "n": 1,
-  "offers": [
-   {
-    "store": "rockettcg.cl",
-    "store_name": "Rocket TCG",
-    "price": 700,
-    "url": "https://rockettcg.cl/producto/tera-orb-189-191-uncommon-english/",
-    "title": "Tera Orb – 189/191 – Uncommon ENGLISH"
-   }
-  ],
-  "ref_usd": 0.3,
-  "ref_clp": 306,
-  "ref_name": "Tera Orb",
-  "vs_ref": 128.8
- },
- {
   "key": "092/131|?|Normal",
   "name": "Terapagos ex",
   "num": "092/131",

@@ -1,20 +1,20 @@
 # Pokémon TCG sellado en Chile — informe de precios (29-dic-2026)
 
-- Scrapeo directo: **60 tiendas chilenas**, 5,833 publicaciones selladas clasificadas, **252 productos con ≥2 tiendas con stock**.
+- Scrapeo directo: **60 tiendas chilenas**, 5,828 publicaciones selladas clasificadas, **255 productos con ≥2 tiendas con stock**.
 - Comparador CardPulse: 1,694 productos unificados, 141 tiendas (base del 2026-12-20), 3,010 ofertas refrescadas con scrapeo directo.
 - Precios en CLP, con stock, sin envío. Preventas incluidas (~1–2%). Excluidas tiendas no chilenas: Pokemillon, OnlyChases (EUR); KantoCards, ScorpionShop (MXN).
 
 ## Resumen
 
-Productos con ≥2 tiendas con stock: **252**; productos sellados con stock: 728; tiendas activas: 56.
+Productos con ≥2 tiendas con stock: **255**; productos sellados con stock: 730; tiendas activas: 56.
 
 ## Tiendas que más veces tienen el precio más bajo (scrapeo directo)
 
 | # | Tienda | Productos comparados | Veces más barata | Tasa | Mediana vs mejor |
 |---|---|---:|---:|---:|---:|
-| 1 | Collector Center | 71 | 33 | 46% | 1.03 |
-| 2 | HunterCard TCG | 92 | 33 | 36% | 1.12 |
-| 3 | Bigbang | 64 | 26 | 41% | 1.09 |
+| 1 | HunterCard TCG | 96 | 37 | 39% | 1.10 |
+| 2 | Collector Center | 71 | 32 | 45% | 1.04 |
+| 3 | Bigbang | 65 | 26 | 40% | 1.09 |
 | 4 | Sidedeck | 37 | 17 | 46% | 1.06 |
 | 5 | Deck Kingdom | 45 | 17 | 38% | 1.03 |
 | 6 | Stash | 111 | 15 | 14% | 1.21 |
@@ -55,7 +55,7 @@ Productos con ≥2 tiendas con stock: **252**; productos sellados con stock: 728
 | Collection | 14 | 8 | 0.0% | 6.3% |
 | Booster Box | 9 | 1 | 14.3% | 17.7% |
 | Tin | 9 | 8 | 0.0% | 0.9% |
-| Booster Bundle | 8 | 3 | 2.6% | 6.8% |
+| Booster Bundle | 8 | 2 | 3.5% | 8.3% |
 | Battle Deck | 8 | 4 | 5.0% | 11.0% |
 | Elite Trainer Box | 6 | 3 | 1.9% | 4.3% |
 | Blister | 6 | 4 | 0.0% | 1.4% |
@@ -87,8 +87,8 @@ Productos con ≥2 tiendas con stock: **252**; productos sellados con stock: 728
 | Pokémon TCG: Pitch Black Booster Box – Español [REMATE NAVIDEÑO] | $159.990 | $139.990 | HunterCard TCG | +14% |
 | Pokémon TCG: Chaos Rising – Booster Box – Español [REMATE NAVIDEÑO] | $159.990 | $139.990 | HunterCard TCG | +14% |
 | Pokemon TCG: 30th Celebration - Ultra Premium Collection (Umbreon)(Español) | $319.990 | $279.990 | Magic4ever | +14% |
+| Pokémon TCG: Chaos Rising – Booster Bundle – Español [REMATE NAVIDEÑO] | $26.990 | $23.990 | HunterCard TCG | +13% |
 | Pokemon TCG: 30th Celebration Figure Collection – Español (Mew) [REMATE NAVIDEÑO] | $44.990 | $39.990 | HunterCard TCG | +13% |
-| Pokémon 30th Celebration Battle Deck—Espeon ex — Inglés | $32.990 | $29.900 | Moiijuegos | +10% |
 
 ## Donde Collector Center sí es la mejor opción (ejemplos)
 
@@ -119,5 +119,5 @@ Productos con ≥2 tiendas con stock: **252**; productos sellados con stock: 728
 ## Metodología
 
 - Scrapeo directo de todas las páginas de catálogo de cada tienda (WooCommerce Store API, Shopify products.json, HTML/JSON-LD), con clasificación por reglas de tipo/set/idioma y agrupación canónica; solo comparaciones con ≥2 tiendas con stock.
-- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,010 ofertas cotejadas, 303 precios y 528 estados de stock corregidos con el dato directo.
+- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,010 ofertas cotejadas, 303 precios y 522 estados de stock corregidos con el dato directo.
 - Verificación en vivo (2026-12-20): se revisaron los 1,766 links únicos del informe; 231 estaban sin stock y se corrigieron, 2 estaban muertos y se eliminaron, y 365 URLs de tiendas Bsale se reescribieron a la ficha real del producto. 5,296 publicaciones verificadas en vivo.
