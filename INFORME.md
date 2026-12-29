@@ -1,6 +1,6 @@
 # Pokémon TCG sellado en Chile — qué comprar y a qué precio (29-dic-2026)
 
-732 productos con stock en 56 tiendas. Precios CLP publicados, sin envío.
+731 productos con stock en 56 tiendas. Precios CLP publicados, sin envío.
 
 ## Ofertas destacadas (mejor precio ≥8% bajo la mediana, 3+ tiendas)
 
@@ -10,7 +10,7 @@
 - **First Partner Illustration Collection Series 3 (Q3 2026) INGLÉS** — $24.990 en Bigbang (mediana $40.990, -39%, 7 tiendas)
 - **Perfect Order 3-Pack Blister ESPAÑOL** — $11.990 en Bigbang (mediana $19.495, -38%, 4 tiendas)
 - **Chaos Rising Build & Battle Box INGLÉS** — $18.990 en Bigbang (mediana $29.990, -37%, 3 tiendas)
-- **Delta Reign Booster Pack Inglés** — $4.490 en Sidedeck (mediana $6.990, -36%, 29 tiendas)
+- **Delta Reign Booster Pack Inglés** — $4.490 en Sidedeck (mediana $6.990, -36%, 28 tiendas)
 - **Mega Lucario ex League Battle Deck INGLÉS** — $22.990 en Bigbang (mediana $34.990, -34%, 23 tiendas)
 - **Mega Forces Tin Mega-Darkrai ex Inglés** — $22.990 en Sidedeck (mediana $34.990, -34%, 8 tiendas)
 - **Mega Forces Tin Mega-Zeraora ex Inglés** — $22.990 en Sidedeck (mediana $34.990, -34%, 7 tiendas)
@@ -38,10 +38,10 @@ MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.019. Sobreprecio = precio m
 | Tipo | Productos | Mediana vs oficial | Rango típico (p25–p75) |
 |---|---|---|---|
 | Premium Collection | 3 | +62% | +35% a +72% |
-| Tin | 5 | +61% | +56% a +61% |
+| Tin | 5 | +61% | +61% a +61% |
 | Booster Pack | 46 | +53% | +20% a +140% |
-| Collection | 69 | +47% | +34% a +77% |
 | Battle Deck | 8 | +47% | +47% a +96% |
+| Collection | 68 | +47% | +34% a +77% |
 | Booster Bundle | 37 | +46% | +16% a +82% |
 | Display | 6 | +44% | −15% a +165% |
 | Ultra Premium Collection | 11 | +42% | +20% a +53% |
@@ -54,7 +54,7 @@ MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.019. Sobreprecio = precio m
 
 Mediana de todos los productos con referencia: **+37%** sobre el precio oficial.
 
-Tabla completa: 732 productos en informe/productos.html.
+Tabla completa: 731 productos en informe/productos.html.
 
 Fuentes de EV: TCGplayer (tasas de pull), RareTracker (EV por sobre), ThePriceDex/TCGROI (Prismatic Evolutions).
 Se excluye 30th Celebration por su tasa de SIR atípica (1/21).

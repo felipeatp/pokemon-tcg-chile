@@ -3,22 +3,22 @@
  "direct": {
   "stores_catalog": 60,
   "stores_in_stock": 56,
-  "rows_sealed": 5866,
-  "direct_rows_total": 13026,
-  "products_with_stock": 732,
+  "rows_sealed": 5864,
+  "direct_rows_total": 13024,
+  "products_with_stock": 731,
   "products_multi": 253,
   "cc": {
    "cc_n": 71,
-   "cc_wins": 30,
+   "cc_wins": 32,
    "cc_top3": 58,
    "cc_over10": 22,
    "cc_over20": 12,
-   "cc_mean": 10.1857731179595,
+   "cc_mean": 10.097795394887543,
    "cc_median": 3.565304372677902,
-   "cc_saving": 457276,
+   "cc_saving": 455096,
    "cc_sum": 4372300,
-   "best_sum": 3915024,
-   "pct_saving": 10.458477231662966
+   "best_sum": 3917204,
+   "pct_saving": 10.408617889897764
   }
  },
  "cardpulse": {
@@ -26,23 +26,23 @@
   "offers": 6759,
   "refreshed_offers": 3020,
   "changed_price": 306,
-  "changed_stock": 519,
+  "changed_stock": 524,
   "cp_fecha": "2026-12-20",
   "stores": 141,
-  "products_with_stock": 1278,
-  "products_multi": 400,
+  "products_with_stock": 1277,
+  "products_multi": 399,
   "cc": {
    "cc_n": 85,
    "cc_wins": 39,
-   "cc_top3": 65,
-   "cc_over10": 29,
+   "cc_top3": 66,
+   "cc_over10": 28,
    "cc_over20": 15,
-   "cc_mean": 9.174028512499186,
+   "cc_mean": 9.160484910848,
    "cc_median": 3.4542314335060498,
-   "cc_saving": 495720,
+   "cc_saving": 494720,
    "cc_sum": 4877920,
-   "best_sum": 4382200,
-   "pct_saving": 10.162528290746875
+   "best_sum": 4383200,
+   "pct_saving": 10.14202774953259
   }
  },
  "top_direct": [
@@ -56,9 +56,9 @@
   },
   {
    "name": "Collector Center",
-   "wins": 30,
+   "wins": 32,
    "stock": 71,
-   "rate": 42.25352112676056,
+   "rate": 45.07042253521127,
    "median": 1.035653043726779,
    "top3": 58
   },
@@ -88,9 +88,9 @@
   },
   {
    "name": "Stash",
-   "wins": 13,
+   "wins": 15,
    "stock": 111,
-   "rate": 11.711711711711711,
+   "rate": 13.513513513513514,
    "median": 1.2143010215015357,
    "top3": 52
   },
@@ -127,12 +127,12 @@
    "top3": 29
   },
   {
-   "name": "Moiijuegos",
+   "name": "Updown",
    "wins": 10,
-   "stock": 59,
-   "rate": 16.94915254237288,
-   "median": 1.2173429683157309,
-   "top3": 27
+   "stock": 54,
+   "rate": 18.51851851851852,
+   "median": 1.1250195354013828,
+   "top3": 31
   },
   {
    "name": "Terra TCG",
@@ -159,12 +159,12 @@
    "top3": 11
   },
   {
-   "name": "Updown",
+   "name": "Moiijuegos",
    "wins": 8,
-   "stock": 54,
-   "rate": 14.814814814814813,
-   "median": 1.1250195354013828,
-   "top3": 31
+   "stock": 57,
+   "rate": 14.035087719298245,
+   "median": 1.2173700902659186,
+   "top3": 25
   }
  ],
  "top_cp": [
@@ -182,7 +182,7 @@
    "stock": 85,
    "rate": 45.88235294117647,
    "median": 1.0345423143350605,
-   "top3": 65
+   "top3": 66
   },
   {
    "name": "El Panteón",
