@@ -1,6 +1,6 @@
 # Pokémon TCG sellado en Chile — qué comprar y a qué precio (29-dic-2026)
 
-730 productos con stock en 56 tiendas. Precios CLP publicados, sin envío.
+731 productos con stock en 56 tiendas. Precios CLP publicados, sin envío.
 
 ## Ofertas destacadas (mejor precio ≥8% bajo la mediana, 3+ tiendas)
 
@@ -29,7 +29,7 @@
 | Perfect Order | 1/81 | Meowth ex SIR (US$78.52) | US$1.25 | Booster Bundle ES — Collector Center ($25.490) | $4.248 | 30% |
 | Chaos Rising | 1/83 | Mega Greninja ex SIR (US$117.66) | US$1.07 | Booster Box ES — HunterCard TCG ($139.990) | $3.889 | 28% |
 | Destined Rivals | 1/94 | Team Rocket's Mewtwo ex SIR (US$—) | US$1.90 | Booster Box EN — DeckSwap ($249.990) | $6.944 | 28% |
-| Journey Together | 1/86 | Lillie's Clefairy ex SIR (US$—) | US$1.23 | Booster Box EN — HunterCard TCG ($164.990) | $4.583 | 27% |
+| Journey Together | 1/86 | Lillie's Clefairy ex SIR (US$—) | US$1.23 | Booster Box EN — Collector Center ($189.990) | $5.278 | 24% |
 
 ## Precio de lanzamiento (MSRP EE.UU.) vs mercado
 
@@ -46,7 +46,7 @@ MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.019. Sobreprecio = precio m
 | Booster Bundle | 37 | +46% | +16% a +82% |
 | Display | 6 | +44% | −15% a +165% |
 | Mini Tin | 34 | +37% | +28% a +96% |
-| Booster Box | 44 | +28% | +3% a +137% |
+| Booster Box | 44 | +28% | +9% a +137% |
 | Blister | 33 | +27% | +5% a +47% |
 | Elite Trainer Box | 41 | +26% | +12% a +57% |
 | Build & Battle | 25 | +25% | −2% a +34% |
@@ -54,7 +54,7 @@ MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.019. Sobreprecio = precio m
 
 Mediana de todos los productos con referencia: **+37%** sobre el precio oficial.
 
-Tabla completa: 730 productos en informe/productos.html.
+Tabla completa: 731 productos en informe/productos.html.
 
 Fuentes de EV: TCGplayer (tasas de pull), RareTracker (EV por sobre), ThePriceDex/TCGROI (Prismatic Evolutions).
 Se excluye 30th Celebration por su tasa de SIR atípica (1/21).

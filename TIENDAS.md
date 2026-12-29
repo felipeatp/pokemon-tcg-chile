@@ -1,25 +1,25 @@
 # Pokémon TCG sellado en Chile — informe de precios (29-dic-2026)
 
-- Scrapeo directo: **60 tiendas chilenas**, 5,828 publicaciones selladas clasificadas, **255 productos con ≥2 tiendas con stock**.
+- Scrapeo directo: **60 tiendas chilenas**, 5,827 publicaciones selladas clasificadas, **253 productos con ≥2 tiendas con stock**.
 - Comparador CardPulse: 1,694 productos unificados, 141 tiendas (base del 2026-12-20), 3,010 ofertas refrescadas con scrapeo directo.
 - Precios en CLP, con stock, sin envío. Preventas incluidas (~1–2%). Excluidas tiendas no chilenas: Pokemillon, OnlyChases (EUR); KantoCards, ScorpionShop (MXN).
 
 ## Resumen
 
-Productos con ≥2 tiendas con stock: **255**; productos sellados con stock: 730; tiendas activas: 56.
+Productos con ≥2 tiendas con stock: **253**; productos sellados con stock: 731; tiendas activas: 56.
 
 ## Tiendas que más veces tienen el precio más bajo (scrapeo directo)
 
 | # | Tienda | Productos comparados | Veces más barata | Tasa | Mediana vs mejor |
 |---|---|---:|---:|---:|---:|
-| 1 | HunterCard TCG | 96 | 37 | 39% | 1.10 |
-| 2 | Collector Center | 71 | 32 | 45% | 1.04 |
+| 1 | HunterCard TCG | 93 | 34 | 37% | 1.12 |
+| 2 | Collector Center | 71 | 33 | 46% | 1.03 |
 | 3 | Bigbang | 65 | 26 | 40% | 1.09 |
 | 4 | Sidedeck | 37 | 17 | 46% | 1.06 |
 | 5 | Deck Kingdom | 45 | 17 | 38% | 1.03 |
-| 6 | Stash | 111 | 15 | 14% | 1.21 |
-| 7 | Metagaming | 47 | 11 | 23% | 1.19 |
-| 8 | DeckSwap | 60 | 11 | 18% | 1.17 |
+| 6 | Stash | 110 | 15 | 14% | 1.21 |
+| 7 | DeckSwap | 60 | 12 | 20% | 1.17 |
+| 8 | Metagaming | 47 | 11 | 23% | 1.19 |
 | 9 | The Way | 48 | 10 | 21% | 1.18 |
 | 10 | Updown | 54 | 10 | 19% | 1.13 |
 | 11 | Terra TCG | 41 | 9 | 22% | 1.18 |
@@ -53,7 +53,7 @@ Productos con ≥2 tiendas con stock: **255**; productos sellados con stock: 730
 | Tipo | Productos comparables | CC más barato | Sobreprecio mediano | Sobreprecio promedio |
 |---|---:|---:|---:|---:|
 | Collection | 14 | 8 | 0.0% | 6.3% |
-| Booster Box | 9 | 1 | 14.3% | 17.7% |
+| Booster Box | 9 | 2 | 6.3% | 16.0% |
 | Tin | 9 | 8 | 0.0% | 0.9% |
 | Booster Bundle | 8 | 2 | 3.5% | 8.3% |
 | Battle Deck | 8 | 4 | 5.0% | 11.0% |
@@ -83,17 +83,18 @@ Productos con ≥2 tiendas con stock: **255**; productos sellados con stock: 730
 | Delta Reign Elite Trainer Box Inglés | $64.990 | $54.990 | DeckSwap | +18% |
 | POKEMON TCG – 30 Aniversario – Binder Collection | $52.490 | $45.000 | Spells TCG | +17% |
 | Pokémon 30th Celebration Ditto Premium Collection — Español Latino | $63.990 | $54.900 | Moiijuegos | +17% |
-| Pokemon TCG: Journey Together Booster Box – Inglés (VERSIÓN SIN CARTA PROMO) [REMATE NAVIDEÑO] | $189.990 | $164.990 | HunterCard TCG | +15% |
 | Pokémon TCG: Pitch Black Booster Box – Español [REMATE NAVIDEÑO] | $159.990 | $139.990 | HunterCard TCG | +14% |
 | Pokémon TCG: Chaos Rising – Booster Box – Español [REMATE NAVIDEÑO] | $159.990 | $139.990 | HunterCard TCG | +14% |
 | Pokemon TCG: 30th Celebration - Ultra Premium Collection (Umbreon)(Español) | $319.990 | $279.990 | Magic4ever | +14% |
 | Pokémon TCG: Chaos Rising – Booster Bundle – Español [REMATE NAVIDEÑO] | $26.990 | $23.990 | HunterCard TCG | +13% |
 | Pokemon TCG: 30th Celebration Figure Collection – Español (Mew) [REMATE NAVIDEÑO] | $44.990 | $39.990 | HunterCard TCG | +13% |
+| Pokémon 30th Celebration Battle Deck—Espeon ex — Inglés | $32.990 | $29.900 | Moiijuegos | +10% |
 
 ## Donde Collector Center sí es la mejor opción (ejemplos)
 
 | Producto | Precio CC | 2º mejor | 2ª tienda |
 |---|---:|---:|---|
+| Scarlet & Violet: Journey Together – Booster Box -NO PROMO– Inglés | $189.990 | $189.990 | DeckSwap |
 | Mega Evolution Perfect Order - Booster Box - Español | $159.990 | $165.000 | TCG Family |
 | Scarlet & Violet: Prismatic Evolutions Super Premium Collection - Ingles | $139.990 | $144.990 | DeckSwap |
 | Mega Evolution Chaos Rising - Elite Trainer Box - Ingles | $52.490 | $60.000 | Spells TCG |
@@ -108,7 +109,6 @@ Productos con ≥2 tiendas con stock: **255**; productos sellados con stock: 730
 | 30th Celebration - Ex Battle Deck (Umbreon) – Español | $29.990 | $29.990 | DeckSwap |
 | 30th Celebration - Ex Battle Deck (Espeon) – Español | $29.990 | $29.990 | DeckSwap |
 | Team Rocket's Mewtwo Ex - League Battle Deck – Ingles | $29.990 | $30.990 | Arcadia Collects |
-| Team Rocket's Mewtwo Ex - League Battle Deck – Español | $29.990 | $32.000 | TCG Family |
 
 ## Archivos
 
@@ -119,5 +119,5 @@ Productos con ≥2 tiendas con stock: **255**; productos sellados con stock: 730
 ## Metodología
 
 - Scrapeo directo de todas las páginas de catálogo de cada tienda (WooCommerce Store API, Shopify products.json, HTML/JSON-LD), con clasificación por reglas de tipo/set/idioma y agrupación canónica; solo comparaciones con ≥2 tiendas con stock.
-- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,010 ofertas cotejadas, 303 precios y 522 estados de stock corregidos con el dato directo.
+- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,010 ofertas cotejadas, 303 precios y 525 estados de stock corregidos con el dato directo.
 - Verificación en vivo (2026-12-20): se revisaron los 1,766 links únicos del informe; 231 estaban sin stock y se corrigieron, 2 estaban muertos y se eliminaron, y 365 URLs de tiendas Bsale se reescribieron a la ficha real del producto. 5,296 publicaciones verificadas en vivo.

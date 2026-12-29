@@ -3,22 +3,22 @@
  "direct": {
   "stores_catalog": 60,
   "stores_in_stock": 56,
-  "rows_sealed": 5828,
-  "direct_rows_total": 12980,
-  "products_with_stock": 730,
-  "products_multi": 255,
+  "rows_sealed": 5827,
+  "direct_rows_total": 12979,
+  "products_with_stock": 731,
+  "products_multi": 253,
   "cc": {
    "cc_n": 71,
-   "cc_wins": 32,
+   "cc_wins": 33,
    "cc_top3": 58,
-   "cc_over10": 22,
+   "cc_over10": 21,
    "cc_over20": 11,
-   "cc_mean": 9.791832988786567,
-   "cc_median": 3.565304372677902,
-   "cc_saving": 451596,
+   "cc_mean": 9.578418432718722,
+   "cc_median": 3.4494653328734026,
+   "cc_saving": 426596,
    "cc_sum": 4372300,
-   "best_sum": 3920704,
-   "pct_saving": 10.32856848798115
+   "best_sum": 3945704,
+   "pct_saving": 9.756787045719639
   }
  },
  "cardpulse": {
@@ -26,10 +26,10 @@
   "offers": 6759,
   "refreshed_offers": 3010,
   "changed_price": 303,
-  "changed_stock": 522,
+  "changed_stock": 525,
   "cp_fecha": "2026-12-20",
   "stores": 141,
-  "products_with_stock": 1281,
+  "products_with_stock": 1279,
   "products_multi": 399,
   "cc": {
    "cc_n": 85,
@@ -48,18 +48,18 @@
  "top_direct": [
   {
    "name": "HunterCard TCG",
-   "wins": 37,
-   "stock": 96,
-   "rate": 38.54166666666667,
-   "median": 1.101395404299237,
-   "top3": 68
+   "wins": 34,
+   "stock": 93,
+   "rate": 36.55913978494624,
+   "median": 1.1200480192076832,
+   "top3": 65
   },
   {
    "name": "Collector Center",
-   "wins": 32,
+   "wins": 33,
    "stock": 71,
-   "rate": 45.07042253521127,
-   "median": 1.035653043726779,
+   "rate": 46.478873239436616,
+   "median": 1.034494653328734,
    "top3": 58
   },
   {
@@ -89,10 +89,18 @@
   {
    "name": "Stash",
    "wins": 15,
-   "stock": 111,
-   "rate": 13.513513513513514,
+   "stock": 110,
+   "rate": 13.636363636363635,
    "median": 1.2143010215015357,
-   "top3": 52
+   "top3": 51
+  },
+  {
+   "name": "DeckSwap",
+   "wins": 12,
+   "stock": 60,
+   "rate": 20.0,
+   "median": 1.1669449081803005,
+   "top3": 36
   },
   {
    "name": "Metagaming",
@@ -103,20 +111,12 @@
    "top3": 25
   },
   {
-   "name": "DeckSwap",
-   "wins": 11,
-   "stock": 60,
-   "rate": 18.333333333333332,
-   "median": 1.1669449081803005,
-   "top3": 36
-  },
-  {
    "name": "The Way",
    "wins": 10,
    "stock": 48,
    "rate": 20.833333333333336,
-   "median": 1.1782431178191888,
-   "top3": 29
+   "median": 1.1764492429862161,
+   "top3": 30
   },
   {
    "name": "Updown",
