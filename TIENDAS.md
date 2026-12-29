@@ -1,31 +1,31 @@
 # Pokémon TCG sellado en Chile — informe de precios (29-dic-2026)
 
-- Scrapeo directo: **60 tiendas chilenas**, 5,866 publicaciones selladas clasificadas, **276 productos con ≥2 tiendas con stock**.
+- Scrapeo directo: **60 tiendas chilenas**, 5,866 publicaciones selladas clasificadas, **253 productos con ≥2 tiendas con stock**.
 - Comparador CardPulse: 1,694 productos unificados, 141 tiendas (base del 2026-12-20), 3,020 ofertas refrescadas con scrapeo directo.
 - Precios en CLP, con stock, sin envío. Preventas incluidas (~1–2%). Excluidas tiendas no chilenas: Pokemillon, OnlyChases (EUR); KantoCards, ScorpionShop (MXN).
 
 ## Resumen
 
-Productos con ≥2 tiendas con stock: **276**; productos sellados con stock: 800; tiendas activas: 56.
+Productos con ≥2 tiendas con stock: **253**; productos sellados con stock: 732; tiendas activas: 56.
 
 ## Tiendas que más veces tienen el precio más bajo (scrapeo directo)
 
 | # | Tienda | Productos comparados | Veces más barata | Tasa | Mediana vs mejor |
 |---|---|---:|---:|---:|---:|
-| 1 | HunterCard TCG | 91 | 34 | 37% | 1.10 |
+| 1 | HunterCard TCG | 92 | 33 | 36% | 1.12 |
 | 2 | Collector Center | 71 | 30 | 42% | 1.04 |
-| 3 | Bigbang | 64 | 27 | 42% | 1.05 |
-| 4 | Sidedeck | 37 | 17 | 46% | 1.05 |
-| 5 | Deck Kingdom | 39 | 15 | 38% | 1.03 |
-| 6 | Spells TCG | 21 | 13 | 62% | 1.00 |
-| 7 | Metagaming | 45 | 13 | 29% | 1.14 |
-| 8 | The Way | 48 | 13 | 27% | 1.18 |
-| 9 | DeckSwap | 61 | 12 | 20% | 1.17 |
-| 10 | Stash | 108 | 12 | 11% | 1.21 |
-| 11 | Drawn | 42 | 10 | 24% | 1.11 |
-| 12 | Moiijuegos | 59 | 10 | 17% | 1.21 |
-| 13 | Terra TCG | 41 | 9 | 22% | 1.18 |
-| 14 | Mesa 1 | 49 | 9 | 18% | 1.15 |
+| 3 | Bigbang | 64 | 27 | 42% | 1.06 |
+| 4 | Sidedeck | 37 | 17 | 46% | 1.06 |
+| 5 | Deck Kingdom | 45 | 17 | 38% | 1.03 |
+| 6 | Stash | 111 | 13 | 12% | 1.21 |
+| 7 | Metagaming | 47 | 11 | 23% | 1.19 |
+| 8 | DeckSwap | 61 | 11 | 18% | 1.17 |
+| 9 | Drawn | 42 | 10 | 24% | 1.11 |
+| 10 | The Way | 48 | 10 | 21% | 1.18 |
+| 11 | Moiijuegos | 59 | 10 | 17% | 1.22 |
+| 12 | Terra TCG | 41 | 9 | 22% | 1.18 |
+| 13 | Mesa 1 | 49 | 9 | 18% | 1.15 |
+| 14 | Geekers | 18 | 8 | 44% | 1.02 |
 | 15 | Updown | 54 | 8 | 15% | 1.13 |
 
 ## Tiendas que más veces tienen el precio más bajo (CardPulse, 141 tiendas)
@@ -52,7 +52,7 @@ Productos con ≥2 tiendas con stock: **276**; productos sellados con stock: 800
 
 | Tipo | Productos comparables | CC más barato | Sobreprecio mediano | Sobreprecio promedio |
 |---|---:|---:|---:|---:|
-| Collection | 14 | 8 | 0.0% | 6.2% |
+| Collection | 14 | 8 | 0.0% | 6.3% |
 | Booster Box | 9 | 1 | 14.3% | 17.7% |
 | Tin | 9 | 6 | 0.0% | 1.5% |
 | Booster Bundle | 8 | 2 | 3.5% | 11.1% |
@@ -63,7 +63,7 @@ Productos con ≥2 tiendas con stock: **276**; productos sellados con stock: 800
 | Booster Pack | 3 | 0 | 40.1% | 48.4% |
 | Ultra Premium Collection | 2 | 0 | 17.1% | 17.1% |
 | Super Premium Collection | 1 | 1 | 0.0% | 0.0% |
-| Mini Tin | 1 | 0 | 12.0% | 12.0% |
+| Mini Tin | 1 | 0 | 39.9% | 39.9% |
 
 ## Donde Collector Center está más caro (scrapeo directo)
 
@@ -72,7 +72,8 @@ Productos con ≥2 tiendas con stock: **276**; productos sellados con stock: 800
 | Delta Reign Booster Pack Español | $5.990 | $3.490 | Sidedeck | +72% |
 | Pokemon TCG: Delta Reign Booster Box – Español [REMATE NAVIDEÑO] | $217.990 | $134.990 | HunterCard TCG | +61% |
 | Pitch Black - Booster Pack — Spanish | $6.990 | $4.990 | Stash | +40% |
-| POKEMON TCG Scarlet & Violet - White Flare - Booster Bundle - INGLÉS | $54.990 | $39.990 | Metagame | +38% |
+| POKEMON TCG – 30 Aniversario – Mini Tins | $27.990 | $20.000 | Spells TCG | +40% |
+| [PREVENTA] Scarlet & Violet - Bundle White Flare | $54.990 | $39.990 | Deck Kingdom | +38% |
 | Mega Lucario ex League Battle Deck ESPAÑOL | $31.500 | $22.990 | Bigbang | +37% |
 | Delta Reign Booster Box Inglés (36 Sobres) | $229.990 | $169.990 | DeckSwap | +35% |
 | Perfect Order Booster Bundle ESPAÑOL | $25.490 | $18.990 | Bigbang | +34% |
@@ -81,14 +82,13 @@ Productos con ≥2 tiendas con stock: **276**; productos sellados con stock: 800
 | Mega Lucario ex League Battle Deck INGLÉS | $29.990 | $22.990 | Bigbang | +30% |
 | Pokemon TCG 30th celebration- Ultra Premium Collection Español ESPEON | $299.990 | $249.990 | Tecitogames | +20% |
 | Delta Reign Elite Trainer Box Inglés | $64.990 | $54.990 | DeckSwap | +18% |
+| POKEMON TCG – 30 Aniversario – Binder Collection | $52.490 | $45.000 | Spells TCG | +17% |
 | Pokémon 30th Celebration Ditto Premium Collection — Español Latino | $63.990 | $54.900 | Moiijuegos | +17% |
 | Pokemon TCG: Journey Together Booster Box – Inglés (VERSIÓN SIN CARTA PROMO) [REMATE NAVIDEÑO] | $189.990 | $164.990 | HunterCard TCG | +15% |
 | Pokémon TCG: Pitch Black Booster Box – Español [REMATE NAVIDEÑO] | $159.990 | $139.990 | HunterCard TCG | +14% |
 | Pokémon TCG: Chaos Rising – Booster Box – Español [REMATE NAVIDEÑO] | $159.990 | $139.990 | HunterCard TCG | +14% |
 | Pokemon TCG: 30th Celebration - Ultra Premium Collection (Umbreon)(Español) | $319.990 | $279.990 | Magic4ever | +14% |
-| 30th Celebration Binder Collection — Ingles | $52.490 | $45.990 | Deck Kingdom | +14% |
 | Pokemon TCG: 30th Celebration Figure Collection – Español (Mew) [REMATE NAVIDEÑO] | $44.990 | $39.990 | HunterCard TCG | +13% |
-| 30th Celebration Mini Tin Inglés | $27.990 | $24.990 | DeckSwap | +12% |
 
 ## Donde Collector Center sí es la mejor opción (ejemplos)
 
@@ -98,7 +98,7 @@ Productos con ≥2 tiendas con stock: **276**; productos sellados con stock: 800
 | Scarlet & Violet: Prismatic Evolutions Super Premium Collection - Ingles | $139.990 | $144.990 | DeckSwap |
 | Mega Evolution Chaos Rising - Elite Trainer Box - Ingles | $52.490 | $54.990 | Bigbang |
 | Mega Evolution Chaos Rising - Elite Trainer Box - Español | $50.490 | $59.990 | DeckSwap |
-| Mega Evolution Perfect Order - Elite Trainer Box - Ingles | $49.990 | $51.992 | Mesa 1 |
+| Mega Evolution Perfect Order - Elite Trainer Box - Ingles | $49.990 | $50.990 | Deck Kingdom |
 | Mega Evolution: Ascended Heroes - First Partners Deluxe Pin Collection – Ingles | $49.990 | $54.900 | Moiijuegos |
 | Scarlet & Violet – Black Bolt – Binder Collection – Español | $39.990 | $40.000 | Geekers |
 | Pokémon Chaos Rising Mega Greninja ex - Premium Collection - Inglés | $39.990 | $49.990 | Safari Zone |
