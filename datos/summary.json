@@ -1,24 +1,24 @@
 {
  "fecha": "2026-12-29",
  "direct": {
-  "stores_catalog": 59,
-  "stores_in_stock": 55,
-  "rows_sealed": 5797,
-  "direct_rows_total": 12957,
-  "products_with_stock": 787,
-  "products_multi": 277,
+  "stores_catalog": 60,
+  "stores_in_stock": 56,
+  "rows_sealed": 5866,
+  "direct_rows_total": 13026,
+  "products_with_stock": 793,
+  "products_multi": 279,
   "cc": {
-   "cc_n": 70,
-   "cc_wins": 29,
-   "cc_top3": 57,
+   "cc_n": 71,
+   "cc_wins": 30,
+   "cc_top3": 58,
    "cc_over10": 21,
    "cc_over20": 11,
-   "cc_mean": 9.856987257595392,
-   "cc_median": 3.6698007049273618,
+   "cc_mean": 9.718156451150387,
+   "cc_median": 3.565304372677902,
    "cc_saving": 450296,
-   "cc_sum": 4353310,
-   "best_sum": 3903014,
-   "pct_saving": 10.343761413728869
+   "cc_sum": 4372300,
+   "best_sum": 3922004,
+   "pct_saving": 10.298835852983556
   }
  },
  "cardpulse": {
@@ -56,11 +56,11 @@
   },
   {
    "name": "Collector Center",
-   "wins": 29,
-   "stock": 70,
-   "rate": 41.42857142857143,
-   "median": 1.0366980070492735,
-   "top3": 57
+   "wins": 30,
+   "stock": 71,
+   "rate": 42.25352112676056,
+   "median": 1.035653043726779,
+   "top3": 58
   },
   {
    "name": "Bigbang",
@@ -111,20 +111,20 @@
    "top3": 34
   },
   {
+   "name": "DeckSwap",
+   "wins": 12,
+   "stock": 63,
+   "rate": 19.047619047619047,
+   "median": 1.1538076923076923,
+   "top3": 39
+  },
+  {
    "name": "Stash",
    "wins": 12,
    "stock": 108,
    "rate": 11.11111111111111,
    "median": 1.212469099481679,
    "top3": 50
-  },
-  {
-   "name": "DeckSwap",
-   "wins": 11,
-   "stock": 62,
-   "rate": 17.741935483870968,
-   "median": 1.1603763002439964,
-   "top3": 38
   },
   {
    "name": "Drawn",

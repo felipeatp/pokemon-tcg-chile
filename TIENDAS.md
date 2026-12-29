@@ -1,14 +1,14 @@
 # Pokémon TCG sellado en Chile — informe de precios (29-dic-2026)
 
-- Scrapeo directo: **59 tiendas chilenas**, 5,797 publicaciones selladas clasificadas, **277 productos con ≥2 tiendas con stock**.
+- Scrapeo directo: **60 tiendas chilenas**, 5,866 publicaciones selladas clasificadas, **279 productos con ≥2 tiendas con stock**.
 - Comparador CardPulse: 1,694 productos unificados, 141 tiendas (base del 2026-12-20), 3,020 ofertas refrescadas con scrapeo directo.
 - Precios en CLP, con stock, sin envío. Preventas incluidas (~1–2%). Excluidas tiendas no chilenas: Pokemillon, OnlyChases (EUR); KantoCards, ScorpionShop (MXN).
 
 ## Respuesta corta
 
-**Collector Center no es el más barato de Chile de forma general**, pero sí es competitivo. En los productos comparables donde tiene stock es el más barato (o empata) en **29 de 70** (41%); queda en el top 3 en 57 de 70. En el resto hay otra tienda más barata: sobreprecio mediano 3,7% y promedio 9,9%; en 21 productos está 10%+ arriba y en 11 está 20%+ arriba.
+**Collector Center no es el más barato de Chile de forma general**, pero sí es competitivo. En los productos comparables donde tiene stock es el más barato (o empata) en **30 de 71** (42%); queda en el top 3 en 58 de 71. En el resto hay otra tienda más barata: sobreprecio mediano 3,6% y promedio 9,7%; en 21 productos está 10%+ arriba y en 11 está 20%+ arriba.
 
-Comprar los 70 productos comparables de CC en CC cuesta $4.353.310; comprándolos cada uno en la tienda más barata cuesta $3.903.014: **ahorro $450.296 (10,3%)**.
+Comprar los 71 productos comparables de CC en CC cuesta $4.372.300; comprándolos cada uno en la tienda más barata cuesta $3.922.004: **ahorro $450.296 (10,3%)**.
 
 Con CardPulse (141 tiendas): CC es el más barato en 39 de 85 (46%), sobreprecio promedio 9,2% y ahorro comprando en el más barato 10,2%.
 
@@ -17,15 +17,15 @@ Con CardPulse (141 tiendas): CC es el más barato en 39 de 85 (46%), sobreprecio
 | # | Tienda | Productos comparados | Veces más barata | Tasa | Mediana vs mejor |
 |---|---|---:|---:|---:|---:|
 | 1 | HunterCard TCG | 86 | 32 | 37% | 1.10 |
-| 2 | Collector Center | 70 | 29 | 41% | 1.04 |
+| 2 | Collector Center | 71 | 30 | 42% | 1.04 |
 | 3 | Bigbang | 65 | 28 | 43% | 1.06 |
 | 4 | Sidedeck | 37 | 17 | 46% | 1.05 |
 | 5 | Deck Kingdom | 39 | 16 | 41% | 1.03 |
 | 6 | Spells TCG | 21 | 13 | 62% | 1.00 |
 | 7 | Metagaming | 45 | 13 | 29% | 1.14 |
 | 8 | The Way | 48 | 13 | 27% | 1.18 |
-| 9 | Stash | 108 | 12 | 11% | 1.21 |
-| 10 | DeckSwap | 62 | 11 | 18% | 1.16 |
+| 9 | DeckSwap | 63 | 12 | 19% | 1.15 |
+| 10 | Stash | 108 | 12 | 11% | 1.21 |
 | 11 | Drawn | 42 | 10 | 24% | 1.10 |
 | 12 | Moiijuegos | 59 | 10 | 17% | 1.20 |
 | 13 | Terra TCG | 41 | 9 | 22% | 1.18 |
@@ -58,9 +58,9 @@ Con CardPulse (141 tiendas): CC es el más barato en 39 de 85 (46%), sobreprecio
 |---|---:|---:|---:|---:|
 | Collection | 14 | 8 | 0.0% | 6.0% |
 | Booster Box | 9 | 1 | 14.3% | 17.7% |
+| Tin | 9 | 6 | 0.0% | 1.5% |
 | Booster Bundle | 8 | 2 | 3.5% | 11.1% |
 | Battle Deck | 8 | 4 | 5.0% | 11.0% |
-| Tin | 8 | 5 | 0.0% | 1.7% |
 | Elite Trainer Box | 6 | 3 | 1.9% | 4.3% |
 | Blister | 6 | 4 | 0.0% | 1.4% |
 | Premium Collection | 4 | 1 | 7.4% | 7.8% |
