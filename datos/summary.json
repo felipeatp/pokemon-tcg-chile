@@ -3,10 +3,10 @@
  "direct": {
   "stores_catalog": 60,
   "stores_in_stock": 56,
-  "rows_sealed": 5835,
-  "direct_rows_total": 12987,
+  "rows_sealed": 5833,
+  "direct_rows_total": 12985,
   "products_with_stock": 728,
-  "products_multi": 253,
+  "products_multi": 252,
   "cc": {
    "cc_n": 71,
    "cc_wins": 33,
@@ -26,7 +26,7 @@
   "offers": 6759,
   "refreshed_offers": 3010,
   "changed_price": 303,
-  "changed_stock": 527,
+  "changed_stock": 528,
   "cp_fecha": "2026-12-20",
   "stores": 141,
   "products_with_stock": 1275,
@@ -105,8 +105,8 @@
   {
    "name": "DeckSwap",
    "wins": 11,
-   "stock": 61,
-   "rate": 18.0327868852459,
+   "stock": 60,
+   "rate": 18.333333333333332,
    "median": 1.1669449081803005,
    "top3": 36
   },
@@ -160,11 +160,11 @@
   },
   {
    "name": "Moiijuegos",
-   "wins": 8,
-   "stock": 57,
-   "rate": 14.035087719298245,
-   "median": 1.2173700902659186,
-   "top3": 25
+   "wins": 7,
+   "stock": 56,
+   "rate": 12.5,
+   "median": 1.2210647394148992,
+   "top3": 24
   }
  ],
  "top_cp": [
@@ -219,9 +219,9 @@
   {
    "name": "DeckSwap",
    "wins": 13,
-   "stock": 53,
-   "rate": 24.528301886792452,
-   "median": 1.1154290111581378,
+   "stock": 52,
+   "rate": 25.0,
+   "median": 1.1132824095577307,
    "top3": 36
   },
   {

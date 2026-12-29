@@ -37,7 +37,7 @@ MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.019. Sobreprecio = precio m
 
 | Tipo | Productos | Mediana vs oficial | Rango típico (p25–p75) |
 |---|---|---|---|
-| Premium Collection | 3 | +62% | +35% a +72% |
+| Premium Collection | 3 | +62% | +35% a +84% |
 | Tin | 5 | +61% | +61% a +61% |
 | Booster Pack | 46 | +53% | +20% a +140% |
 | Battle Deck | 8 | +47% | +47% a +96% |
