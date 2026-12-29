@@ -12,9 +12,9 @@ Productos con ≥2 tiendas con stock: **253**; productos sellados con stock: 731
 
 | # | Tienda | Productos comparados | Veces más barata | Tasa | Mediana vs mejor |
 |---|---|---:|---:|---:|---:|
-| 1 | HunterCard TCG | 92 | 33 | 36% | 1.12 |
-| 2 | Collector Center | 71 | 32 | 45% | 1.04 |
-| 3 | Bigbang | 64 | 27 | 42% | 1.06 |
+| 1 | Collector Center | 71 | 33 | 46% | 1.03 |
+| 2 | HunterCard TCG | 92 | 33 | 36% | 1.12 |
+| 3 | Bigbang | 64 | 26 | 41% | 1.09 |
 | 4 | Sidedeck | 37 | 17 | 46% | 1.06 |
 | 5 | Deck Kingdom | 45 | 17 | 38% | 1.03 |
 | 6 | Stash | 111 | 15 | 14% | 1.21 |
@@ -35,7 +35,7 @@ Productos con ≥2 tiendas con stock: **253**; productos sellados con stock: 731
 | 1 | TCG Match Sellados | 87 | 50 | 57% |
 | 2 | Collector Center | 85 | 39 | 46% |
 | 3 | El Panteón | 54 | 31 | 57% |
-| 4 | Bigbang | 61 | 31 | 51% |
+| 4 | Bigbang | 61 | 30 | 49% |
 | 5 | Drawn | 53 | 16 | 30% |
 | 6 | Deck Kingdom | 41 | 14 | 34% |
 | 7 | DeckSwap | 53 | 13 | 25% |
@@ -55,7 +55,7 @@ Productos con ≥2 tiendas con stock: **253**; productos sellados con stock: 731
 | Collection | 14 | 8 | 0.0% | 6.3% |
 | Booster Box | 9 | 1 | 14.3% | 17.7% |
 | Tin | 9 | 8 | 0.0% | 0.9% |
-| Booster Bundle | 8 | 2 | 3.5% | 11.1% |
+| Booster Bundle | 8 | 3 | 2.6% | 6.8% |
 | Battle Deck | 8 | 4 | 5.0% | 11.0% |
 | Elite Trainer Box | 6 | 3 | 1.9% | 4.3% |
 | Blister | 6 | 4 | 0.0% | 1.4% |
@@ -76,7 +76,6 @@ Productos con ≥2 tiendas con stock: **253**; productos sellados con stock: 731
 | [PREVENTA] Scarlet & Violet - Bundle White Flare | $54.990 | $39.990 | Deck Kingdom | +38% |
 | Mega Lucario ex League Battle Deck ESPAÑOL | $31.500 | $22.990 | Bigbang | +37% |
 | Delta Reign Booster Box Inglés (36 Sobres) | $229.990 | $169.990 | DeckSwap | +35% |
-| Perfect Order Booster Bundle ESPAÑOL | $25.490 | $18.990 | Bigbang | +34% |
 | Delta Reign Booster Pack Inglés | $5.990 | $4.490 | Sidedeck | +33% |
 | [PREVENTA ENERO 2027] POKEMON TCG DECK CRAFTER'S COLLECTION ENGLISH | $19.990 | $14.990 | Samuraitcg | +33% |
 | Mega Lucario ex League Battle Deck INGLÉS | $29.990 | $22.990 | Bigbang | +30% |
@@ -89,6 +88,7 @@ Productos con ≥2 tiendas con stock: **253**; productos sellados con stock: 731
 | Pokémon TCG: Chaos Rising – Booster Box – Español [REMATE NAVIDEÑO] | $159.990 | $139.990 | HunterCard TCG | +14% |
 | Pokemon TCG: 30th Celebration - Ultra Premium Collection (Umbreon)(Español) | $319.990 | $279.990 | Magic4ever | +14% |
 | Pokemon TCG: 30th Celebration Figure Collection – Español (Mew) [REMATE NAVIDEÑO] | $44.990 | $39.990 | HunterCard TCG | +13% |
+| Pokémon 30th Celebration Battle Deck—Espeon ex — Inglés | $32.990 | $29.900 | Moiijuegos | +10% |
 
 ## Donde Collector Center sí es la mejor opción (ejemplos)
 
@@ -96,7 +96,7 @@ Productos con ≥2 tiendas con stock: **253**; productos sellados con stock: 731
 |---|---:|---:|---|
 | Mega Evolution Perfect Order - Booster Box - Español | $159.990 | $165.000 | TCG Family |
 | Scarlet & Violet: Prismatic Evolutions Super Premium Collection - Ingles | $139.990 | $144.990 | DeckSwap |
-| Mega Evolution Chaos Rising - Elite Trainer Box - Ingles | $52.490 | $54.990 | Bigbang |
+| Mega Evolution Chaos Rising - Elite Trainer Box - Ingles | $52.490 | $60.000 | Spells TCG |
 | Mega Evolution Chaos Rising - Elite Trainer Box - Español | $50.490 | $59.990 | DeckSwap |
 | Mega Evolution Perfect Order - Elite Trainer Box - Ingles | $49.990 | $50.990 | Deck Kingdom |
 | Mega Evolution: Ascended Heroes - First Partners Deluxe Pin Collection – Ingles | $49.990 | $54.900 | Moiijuegos |
@@ -119,5 +119,5 @@ Productos con ≥2 tiendas con stock: **253**; productos sellados con stock: 731
 ## Metodología
 
 - Scrapeo directo de todas las páginas de catálogo de cada tienda (WooCommerce Store API, Shopify products.json, HTML/JSON-LD), con clasificación por reglas de tipo/set/idioma y agrupación canónica; solo comparaciones con ≥2 tiendas con stock.
-- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,020 ofertas cotejadas, 306 precios y 524 estados de stock corregidos con el dato directo.
+- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,020 ofertas cotejadas, 303 precios y 524 estados de stock corregidos con el dato directo.
 - Verificación en vivo (2026-12-20): se revisaron los 1,766 links únicos del informe; 231 estaban sin stock y se corrigieron, 2 estaban muertos y se eliminaron, y 365 URLs de tiendas Bsale se reescribieron a la ficha real del producto. 5,296 publicaciones verificadas en vivo.

@@ -9,23 +9,23 @@
   "products_multi": 253,
   "cc": {
    "cc_n": 71,
-   "cc_wins": 32,
+   "cc_wins": 33,
    "cc_top3": 58,
-   "cc_over10": 22,
-   "cc_over20": 12,
-   "cc_mean": 10.097795394887543,
-   "cc_median": 3.565304372677902,
-   "cc_saving": 455096,
+   "cc_over10": 21,
+   "cc_over20": 11,
+   "cc_mean": 9.61570326337281,
+   "cc_median": 3.4494653328734026,
+   "cc_saving": 448596,
    "cc_sum": 4372300,
-   "best_sum": 3917204,
-   "pct_saving": 10.408617889897764
+   "best_sum": 3923704,
+   "pct_saving": 10.25995471490977
   }
  },
  "cardpulse": {
   "products": 1694,
   "offers": 6759,
   "refreshed_offers": 3020,
-  "changed_price": 306,
+  "changed_price": 303,
   "changed_stock": 524,
   "cp_fecha": "2026-12-20",
   "stores": 141,
@@ -47,6 +47,14 @@
  },
  "top_direct": [
   {
+   "name": "Collector Center",
+   "wins": 33,
+   "stock": 71,
+   "rate": 46.478873239436616,
+   "median": 1.034494653328734,
+   "top3": 58
+  },
+  {
    "name": "HunterCard TCG",
    "wins": 33,
    "stock": 92,
@@ -55,20 +63,12 @@
    "top3": 64
   },
   {
-   "name": "Collector Center",
-   "wins": 32,
-   "stock": 71,
-   "rate": 45.07042253521127,
-   "median": 1.035653043726779,
-   "top3": 58
-  },
-  {
    "name": "Bigbang",
-   "wins": 27,
+   "wins": 26,
    "stock": 64,
-   "rate": 42.1875,
-   "median": 1.0619276866652325,
-   "top3": 47
+   "rate": 40.625,
+   "median": 1.0899916638022373,
+   "top3": 44
   },
   {
    "name": "Sidedeck",
@@ -100,7 +100,7 @@
    "stock": 47,
    "rate": 23.404255319148938,
    "median": 1.1875117194824676,
-   "top3": 24
+   "top3": 25
   },
   {
    "name": "DeckSwap",
@@ -194,11 +194,11 @@
   },
   {
    "name": "Bigbang",
-   "wins": 31,
+   "wins": 30,
    "stock": 61,
-   "rate": 50.81967213114754,
-   "median": 1.0,
-   "top3": 46
+   "rate": 49.18032786885246,
+   "median": 1.0250062515628908,
+   "top3": 44
   },
   {
    "name": "Drawn",
@@ -206,7 +206,7 @@
    "stock": 53,
    "rate": 30.18867924528302,
    "median": 1.1182460270747498,
-   "top3": 32
+   "top3": 33
   },
   {
    "name": "Deck Kingdom",
