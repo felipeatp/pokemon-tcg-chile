@@ -11,8 +11,8 @@ Booster Bundle|Delta Reign|ES|,Booster Bundle,Delta Reign,ES,ESPAÑOL Pokémon T
 Battle Deck|Mega Evolution|EN|lucario,Battle Deck,Mega Evolution,EN,Mega Lucario ex League Battle Deck INGLÉS,23,22990,Bigbang,26392,Mesa 1,28990,Arcadia Collects,29990,4,30.4,7000,,,
 Collection|30th Celebration|EN|figure mewtwo,Collection,30th Celebration,EN,Pokémon 30th Celebration Figure Collection—Mewtwo — Inglés,22,44900,Moiijuegos,46990,Deck Kingdom,48990,Collector Center,48990,3,9.1,4090,29.99,30568,46.9
 Booster Pack|Delta Reign|ES|,Booster Pack,Delta Reign,ES,Delta Reign Booster Pack Español,21,3490,Sidedeck,5490,The Way,5500,TCG Family,5990,4,71.6,2500,4.49,4577,-23.7
-Elite Trainer Box|Perfect Order|EN|,Elite Trainer Box,Perfect Order,EN,Mega Evolution Perfect Order - Elite Trainer Box - Ingles,20,49990,Collector Center,50990,Deck Kingdom,51992,Mesa 1,49990,1,0.0,0,49.99,50953,-1.9
 Collection|30th Celebration|EN|poster,Collection,30th Celebration,EN,30th Celebration Poster Collection — Inglés,20,25990,Deck Kingdom,25990,Drawn,26990,Goldsilver,,,,,14.99,15279,70.1
+Elite Trainer Box|Perfect Order|EN|,Elite Trainer Box,Perfect Order,EN,Mega Evolution Perfect Order - Elite Trainer Box - Ingles,19,49990,Collector Center,50990,Deck Kingdom,51992,Mesa 1,49990,1,0.0,0,49.99,50953,-1.9
 Battle Deck|30th Celebration|EN|espeon,Battle Deck,30th Celebration,EN,Pokémon 30th Celebration Battle Deck—Espeon ex — Inglés,17,29900,Moiijuegos,32990,Collector Center,32990,Magic4ever,32990,2,10.3,3090,19.99,20375,46.7
 Ultra Premium Collection|30th Celebration|EN|night,Ultra Premium Collection,30th Celebration,EN,Pokémon – 30Th Celebration – Ultra Premium Collection Night Out – Ingles,16,279990,Ineko Card Shop,290000,Bastión Goblin,299990,Drawn,,,,,179.99,183458,52.6
 Booster Box|Chaos Rising|EN|,Booster Box,Chaos Rising,EN,Pokémon TCG: Chaos Rising – Booster Box – Inglés [REMATE NAVIDEÑO],16,159990,HunterCard TCG,169990,Collector Center,179990,DeckSwap,169990,2,6.3,10000,161.64,164755,-2.9
@@ -61,6 +61,7 @@ Booster Box|Journey Together|EN|,Booster Box,Journey Together,EN,Scarlet & Viole
 Collection|30th Celebration|ES|binder,Collection,30th Celebration,ES,Pokémon TCG - Binder Collection 30th Celebration - Español,8,49990,Terra TCG,50000,TCG Family,50990,RTGamer Store,,,,,31.99,32606,53.3
 Premium Collection|Mega Evolution|EN|zygarde,Premium Collection,Mega Evolution,EN,Pokémon TCG · Mega Zygarde ex · Premium Collection · Inglés,8,39990,El Arcanista,42000,Gomerrycards,44990,Terra TCG,,,,,,,
 Collection|30th Celebration|EN|sticker tech,Collection,30th Celebration,EN,Pokémon TCG 30th Celebration Tech Sticker Collection | Cartas Pokémon Originales Chile PRE VENTA,8,26990,Geekers,27990,The Way,29990,Drawn,,,,,14.99,15279,76.6
+Collection|?|EN|serie3,Collection,,EN,First Partner Illustration Collection Series 3 (Q3 2026) INGLÉS,8,24990,Bigbang,29900,Moiijuegos,39900,Paris,,,,,,,
 Tin|Mega Evolution|EN|darkrai,Tin,Mega Evolution,EN,Mega Forces Tin Mega-Darkrai ex Inglés,8,22990,Sidedeck,29990,Metagaming,29990,Updown,,,,,,,
 Mini Tin|30th Celebration|EN|minitin,Mini Tin,30th Celebration,EN,POKEMON TCG – 30 Aniversario – Mini Tins,8,20000,Spells TCG,24990,DeckSwap,24990,Wargaming,27990,6,39.9,7990,9.99,10183,96.4
 Blister|Delta Reign|ES|tripleblister,Blister,Delta Reign,ES,Pokémon TCG Mega Evolution - Delta Reign - 3 pack blister - Español,8,15990,Collector Center,15990,The Way,17900,Moiijuegos,15990,1,0.0,0,13.99,14260,12.1
@@ -79,7 +80,6 @@ Collection|?|EN|,Collection,,EN,PKM TCG: First Partner Illustration Collection 3
 Battle Deck|Mega Evolution|ES|greninja,Battle Deck,Mega Evolution,ES,Mega Greninja ex League Battle Deck Español,7,29990,Sidedeck,30990,The Way,38990,Samuraitcg,,,,,,,
 Booster Bundle|Perfect Order|EN|,Booster Bundle,Perfect Order,EN,Pokémon Tcg - Booster Bundle Perfect Order (Ing),7,27992,Mesa 1,28990,Collector Center,29990,CardNexus,28990,2,3.6,998,26.94,27459,1.9
 Collection|?|EN|serie2,Collection,,EN,Pokémon First Partner Illustration Collection Q2 2026 Inglés,7,24990,Updown,29900,Moiijuegos,29990,CardNexus,,,,,,,
-Collection|?|EN|serie3,Collection,,EN,First Partner Illustration Collection Series 3 (Q3 2026) INGLÉS,7,24990,Bigbang,29900,Moiijuegos,39990,Drawn,,,,,,,
 Tin|Mega Evolution|EN|zeraora,Tin,Mega Evolution,EN,Mega Forces Tin Mega-Zeraora ex Inglés,7,22990,Sidedeck,29990,Metagaming,29990,Updown,,,,,,,
 Collection|30th Celebration|EN|knockout,Collection,30th Celebration,EN,Pokemon TCG - 30th Celebration - Knockout Collection,7,18000,Juegos Enroque,19990,Dyskeu,19990,Metagame,,,,,9.99,10183,76.8
 Blister|Chaos Rising|ES|tripleblister,Blister,Chaos Rising,ES,Chaos Rising 3-Pack Blister ESPAÑOL,7,13990,Bigbang,14990,Metagaming,16990,HunterCard TCG,,,,,13.99,14260,-1.9
@@ -122,8 +122,10 @@ Elite Trainer Box|Phantasmal Flames|ES|,Elite Trainer Box,Phantasmal Flames,ES,E
 Premium Collection|Mega Evolution|EN|venusaur,Premium Collection,Mega Evolution,EN,POKEMON TCG MEGA VENUSAUR EX PREMIUM COLLECTION,4,55000,Spells TCG,57990,RTGamer Store,59990,Drawn,,,,,,,
 Booster Bundle|30th Celebration|ES|,Booster Bundle,30th Celebration,ES,Pokémon TCG - 30th Celebration Booster Bundle Español,4,49990,Mesa 1,52990,Tecitogames,54990,HunterCard TCG,,,,,26.94,27459,82.1
 Premium Collection|?|EN|cynthia garchomp,Premium Collection,,EN,Pokemon TCG Cynthia's Garchomp ex Premium Collection English,4,49990,Tsuki Manga,49990,HunterCard TCG,51900,Moiijuegos,,,,,,,
+Collection|?|EN|charizard special,Collection,,EN,[Preventa] POKEMON TCG CHARIZARD EX SPECIAL COLLECTION INGLÉS,4,45990,The Way,49990,La Fortaleza PUQ,49990,Metagame,,,,,,,
 Premium Collection|?|ES|bellibolt iono,Premium Collection,,ES,POKEMON TCG: SPANISH IONO'S BELLIBOLT EX PREMIUM COLLECTION,4,45990,Wargaming,48990,Stash,49900,Moiijuegos,,,,,,,
 Collection|Black Bolt|ES|binder,Collection,Black Bolt,ES,Scarlet & Violet – Black Bolt – Binder Collection – Español,4,39990,Collector Center,40000,Geekers,49990,HunterCard TCG,39990,1,0.0,0,,,
+Collection|Ascended Heroes|EN|exbox meganium,Collection,Ascended Heroes,EN,Ascended Heroes Mega ex Box Mega Meganium ex Inglés,4,39990,Sidedeck,43900,Moiijuegos,49900,Paris,,,,,21.99,22414,78.4
 Tin|30th Celebration|EN|,Tin,30th Celebration,EN,30th Celebration ex Tin INGLÉS,4,35990,Bigbang,35990,Falabella,35990,The Way,,,,,21.99,22414,60.6
 Tin|Mega Evolution|EN|dragonite,Tin,Mega Evolution,EN,Mega Forces Tin Mega-Dragonite ex Inglés,4,29990,Sidedeck,29990,Updown,34990,Laira,,,,,,,
 Battle Deck|?|ES|mewtwo rocket team,Battle Deck,,ES,Team Rocket's Mewtwo Ex - League Battle Deck – Español,4,29990,Collector Center,32000,TCG Family,33990,Wargaming,29990,1,0.0,0,,,
@@ -148,11 +150,9 @@ Collection|Ascended Heroes|ES|lucario poster,Collection,Ascended Heroes,ES,Poké
 Elite Trainer Box|Flowing Fists|EN|,Elite Trainer Box,Flowing Fists,EN,[PREVENTA] Mega Evolution - Flowing Fists Elite Trainer Box,3,59990,Deck Kingdom,64990,Tiendareymago,69000,Charizstore,,,,,49.99,50953,17.7
 Elite Trainer Box|White Flare|ES|,Elite Trainer Box,White Flare,ES,Pokemon TCG: White Flare - ETB — Español,3,58990,The Mulligan,64990,Stash,69990,DeckSwap,,,,,49.99,50953,15.8
 Collection|Ascended Heroes|EN|deluxe pin,Collection,Ascended Heroes,EN,Mega Evolution: Ascended Heroes - First Partners Deluxe Pin Collection – Ingles,3,49990,Collector Center,54900,Moiijuegos,64990,Stash,49990,1,0.0,0,,,
-Collection|?|EN|charizard special,Collection,,EN,[Preventa] POKEMON TCG CHARIZARD EX SPECIAL COLLECTION INGLÉS,3,45990,The Way,49990,La Fortaleza PUQ,49990,Metagame,,,,,,,
 Collection|30th Celebration|ES|figure,Collection,30th Celebration,ES,Pokémon TCG 30th Celebration Figure Collection Español | Cartas Pokémon Originales Chile PRE VENTA,3,44990,Geekers,45990,Mesa 1,48990,Bigbang,,,,,29.99,30568,47.2
 Premium Collection|?|?|cynthia garchomp,Premium Collection,,?,Pokemon TCG Cynthia's Garchomp ex Premium Collection,3,40990,Metagaming,43990,Wargaming,60000,Spells TCG,,,,,,,
 Collection|Ascended Heroes|EN|emboar exbox,Collection,Ascended Heroes,EN,Ascended Heroes Mega ex Box Mega Emboar Inglés,3,39990,Sidedeck,43900,Moiijuegos,59990,Stash,,,,,21.99,22414,78.4
-Collection|Ascended Heroes|EN|exbox meganium,Collection,Ascended Heroes,EN,Ascended Heroes Mega ex Box Mega Meganium ex Inglés,3,39990,Sidedeck,43900,Moiijuegos,59990,Stash,,,,,21.99,22414,78.4
 Collection|Ascended Heroes|EN|exbox feraligatr,Collection,Ascended Heroes,EN,Pokemon TCG: Ascended Heroes Mega Feraligatr EX Box INGLES,3,39990,Drawn,39990,Sidedeck,43900,Moiijuegos,,,,,21.99,22414,78.4
 Booster Bundle|Ascended Heroes|ES|,Booster Bundle,Ascended Heroes,ES,Mega Evolution: Ascended Heroes - Booster Bundle - Español,3,34990,Collector Center,41990,Stash,46900,Moiijuegos,34990,1,0.0,0,26.94,27459,27.4
 Premium Collection|?|?|bellibolt iono,Premium Collection,,?,Pokémon TCG: Iono’s Bellibolt Ex Premium Collection,3,34990,Geekers,45990,Wargaming,56000,Spells TCG,,,,,,,
@@ -202,6 +202,7 @@ Premium Collection|?|EN|bellibolt iono,Premium Collection,,EN,Iono’s Bellibolt
 Premium Collection|?|ES|iono tournament,Premium Collection,,ES,Iono Premium Tournament Collection Español,2,49990,Rocket TCG,49990,HunterCard TCG,,,,,,,,,
 Booster Bundle|Surging Sparks|EN|,Booster Bundle,Surging Sparks,EN,Booster Bundle Pokémon TCG: Surging Sparks,2,49990,Top 8 Game Center,64990,HunterCard TCG,,,,,,,26.94,27459,82.1
 Toolkit|?|?|toolkit,Toolkit,,?,POKEMON TCG MEGA BATTLE DECK – TRAINER’S TOOLKIT (2025),2,45000,Spells TCG,51990,Top 8 Game Center,,,,,,,,,
+Collection|?|EN|serie1,Collection,,EN,Pokémon TCG First Partner Illustration Collection Series 1 ING,2,45000,Paris,59990,Drawn,,,,,,,,,
 Premium Collection|Chaos Rising|EN|greninja,Premium Collection,Chaos Rising,EN,Pokémon Chaos Rising Mega Greninja ex - Premium Collection - Inglés,2,39990,Collector Center,49990,Safari Zone,,,39990,1,0.0,0,,,
 Build & Battle|Phantasmal Flames|EN|build,Build & Battle,Phantasmal Flames,EN,Pokémon Tcg - Build & Battle Phantasmal Flames (Ing),2,37991,Mesa 1,49990,HunterCard TCG,,,,,,,21.99,22414,69.5
 Build & Battle|?|EN|build reing,Build & Battle,,EN,Pokémon TCG Delta Reing Build & Battle Ingles,2,34990,Racoon Toys,58990,Falabella,,,,,,,21.99,22414,56.1
@@ -412,7 +413,6 @@ Booster Bundle|Destined Rivals|EN|,Booster Bundle,Destined Rivals,EN,Scarlet & V
 Case|Twilight Masquerade|ES|10x,Case,Twilight Masquerade,ES,10x Booster Pack Twilight Masquerade – Español [OFERTA DE REMATE],1,59990,HunterCard TCG,,,,,,,,,44.9,45765,31.1
 Elite Trainer Box|Twilight Masquerade|ES|,Elite Trainer Box,Twilight Masquerade,ES,Mascarada Crepuscular (Twilight Masquerade) Elite Trainer Box Español,1,59990,Sidedeck,,,,,,,,,49.99,50953,17.7
 Premium Collection|?|ES|bellibolt iono segunda seleccion,Premium Collection,,ES,Iono's Bellibolt ex Premium Collection ESPAÑOL – SEGUNDA SELECCIÓN,1,59990,Bigbang,,,,,,,,,,,
-Collection|?|EN|serie1,Collection,,EN,Pokemon TCG - First Partner Illustration Collection Q1 INGLES,1,59990,Drawn,,,,,,,,,,,
 Elite Trainer Box|?|ES|umbrias,Elite Trainer Box,,ES,Pokémon TCG · Tinieblas Umbrías · Elite Trainer Box (ETB) · Español,1,59990,El Arcanista,,,,,,,,,49.99,50953,17.7
 Case|?|EN|moonlit,Case,,EN,PACK X 2 MEGA MOONLIT TIN - INGLES,1,59990,RTGamer Store,,,,,,,,,,,
 Collection|?|?|bolso deluxe gallery gaming seaside,Collection,,?,Bolso para Pokemon TCG - Seaside Deluxe Gaming Gallery Series,1,59990,WePlay Chile,,,,,,,,,,,

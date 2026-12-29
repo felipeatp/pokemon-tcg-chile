@@ -6,8 +6,8 @@
 
 - **Delta Reign Booster Pack Español** — $3.490 en Sidedeck (mediana $5.990, -42%, 21 tiendas)
 - **Pokemon TCG: Delta Reign Build & Battle – Español [REMATE NAVIDEÑO]** — $17.990 en HunterCard TCG (mediana $29.990, -40%, 10 tiendas)
-- **First Partner Illustration Collection Series 3 (Q3 2026) INGLÉS** — $24.990 en Bigbang (mediana $40.990, -39%, 7 tiendas)
 - **Perfect Order 3-Pack Blister ESPAÑOL** — $11.990 en Bigbang (mediana $19.495, -38%, 4 tiendas)
+- **First Partner Illustration Collection Series 3 (Q3 2026) INGLÉS** — $24.990 en Bigbang (mediana $40.490, -38%, 8 tiendas)
 - **Chaos Rising Build & Battle Box INGLÉS** — $18.990 en Bigbang (mediana $29.990, -37%, 3 tiendas)
 - **Delta Reign Booster Pack Inglés** — $4.490 en Sidedeck (mediana $6.990, -36%, 28 tiendas)
 - **Mega Lucario ex League Battle Deck INGLÉS** — $22.990 en Bigbang (mediana $34.990, -34%, 23 tiendas)

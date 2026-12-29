@@ -3,10 +3,10 @@
  "direct": {
   "stores_catalog": 60,
   "stores_in_stock": 56,
-  "rows_sealed": 5827,
-  "direct_rows_total": 12979,
+  "rows_sealed": 5831,
+  "direct_rows_total": 12983,
   "products_with_stock": 731,
-  "products_multi": 253,
+  "products_multi": 254,
   "cc": {
    "cc_n": 71,
    "cc_wins": 33,
@@ -25,7 +25,7 @@
   "products": 1694,
   "offers": 6759,
   "refreshed_offers": 3010,
-  "changed_price": 303,
+  "changed_price": 300,
   "changed_stock": 525,
   "cp_fecha": "2026-12-20",
   "stores": 141,
@@ -92,7 +92,7 @@
    "stock": 110,
    "rate": 13.636363636363635,
    "median": 1.2143010215015357,
-   "top3": 51
+   "top3": 50
   },
   {
    "name": "DeckSwap",
@@ -137,9 +137,9 @@
   {
    "name": "Drawn",
    "wins": 9,
-   "stock": 42,
-   "rate": 21.428571428571427,
-   "median": 1.1111934919248716,
+   "stock": 43,
+   "rate": 20.930232558139537,
+   "median": 1.1112347052280311,
    "top3": 26
   },
   {
