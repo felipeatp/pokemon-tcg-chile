@@ -1,347 +1,5 @@
 [
  {
-  "key": "102/111|?|Normal",
-  "name": "(TCG)  – Pokemon March",
-  "num": "102/111",
-  "lang": "?",
-  "var": "Normal",
-  "best": 3990,
-  "best_store": "Tiendaslevelup",
-  "n": 1,
-  "offers": [
-   {
-    "store": "www.tiendaslevelup.cl",
-    "store_name": "Tiendaslevelup",
-    "price": 3990,
-    "url": "https://www.tiendaslevelup.cl/producto/tcg-pokemon-march-102-111/",
-    "title": "(TCG)  – Pokemon March  – 102/111"
-   }
-  ]
- },
- {
-  "key": "138/159|ES|Normal",
-  "name": "(TCG) – Capturapokemon",
-  "num": "138/159",
-  "lang": "ES",
-  "var": "Normal",
-  "best": 990,
-  "best_store": "Tiendaslevelup",
-  "n": 1,
-  "offers": [
-   {
-    "store": "www.tiendaslevelup.cl",
-    "store_name": "Tiendaslevelup",
-    "price": 990,
-    "url": "https://www.tiendaslevelup.cl/producto/tcg-capturapokemon-138-159-esp/",
-    "title": "(TCG) – Capturapokemon – 138/159 – ESP"
-   }
-  ]
- },
- {
-  "key": "040/91|?|Holo",
-  "name": "(TCG) – Ceruledge",
-  "num": "040/91",
-  "lang": "?",
-  "var": "Holo",
-  "best": 4990,
-  "best_store": "Tiendaslevelup",
-  "n": 1,
-  "offers": [
-   {
-    "store": "www.tiendaslevelup.cl",
-    "store_name": "Tiendaslevelup",
-    "price": 4990,
-    "url": "https://www.tiendaslevelup.cl/producto/tcg-ceruledge-040-091-holo-pokemon-day-2024-promo/",
-    "title": "(TCG) – Ceruledge – 040/091 – Holo Pokemon Day 2024 Promo"
-   }
-  ]
- },
- {
-  "key": "176/202|ES|Normal",
-  "name": "(TCG) – Chica del Centro Pokémon",
-  "num": "176/202",
-  "lang": "ES",
-  "var": "Normal",
-  "best": 990,
-  "best_store": "Tiendaslevelup",
-  "n": 1,
-  "offers": [
-   {
-    "store": "www.tiendaslevelup.cl",
-    "store_name": "Tiendaslevelup",
-    "price": 990,
-    "url": "https://www.tiendaslevelup.cl/producto/tcg-chica-del-centro-pokemon-176-202-esp/",
-    "title": "(TCG) – Chica del Centro Pokémon – 176/202 – ESP"
-   }
-  ]
- },
- {
-  "key": "107/124|ES|Normal",
-  "name": "(TCG) – Club de Fans de Pokémon",
-  "num": "107/124",
-  "lang": "ES",
-  "var": "Normal",
-  "best": 990,
-  "best_store": "Tiendaslevelup",
-  "n": 1,
-  "offers": [
-   {
-    "store": "www.tiendaslevelup.cl",
-    "store_name": "Tiendaslevelup",
-    "price": 990,
-    "url": "https://www.tiendaslevelup.cl/producto/tcg-club-de-fans-de-pokemon-107-124-esp/",
-    "title": "(TCG) – Club de Fans de Pokémon – 107/124 – ESP"
-   }
-  ]
- },
- {
-  "key": "133/156|ES|Normal",
-  "name": "(TCG) – Club de Fans de Pokémon",
-  "num": "133/156",
-  "lang": "ES",
-  "var": "Normal",
-  "best": 990,
-  "best_store": "Tiendaslevelup",
-  "n": 1,
-  "offers": [
-   {
-    "store": "www.tiendaslevelup.cl",
-    "store_name": "Tiendaslevelup",
-    "price": 990,
-    "url": "https://www.tiendaslevelup.cl/producto/tcg-club-de-fans-de-pokemon-133-156-esp/",
-    "title": "(TCG) – Club de Fans de Pokémon – 133/156 – ESP"
-   }
-  ]
- },
- {
-  "key": "051/162|?|Normal",
-  "name": "(TCG) – Pikachu (Pokemon Day 2026)",
-  "num": "051/162",
-  "lang": "?",
-  "var": "Normal",
-  "best": 4990,
-  "best_store": "Tiendaslevelup",
-  "n": 1,
-  "offers": [
-   {
-    "store": "www.tiendaslevelup.cl",
-    "store_name": "Tiendaslevelup",
-    "price": 4990,
-    "url": "https://www.tiendaslevelup.cl/producto/tcg-pikachu-pokemon-day-2026-051-162/",
-    "title": "(TCG) – Pikachu (Pokemon Day 2026) – 051/162"
-   }
-  ]
- },
- {
-  "key": "064/73|?|Normal",
-  "name": "(TCG) – Pokemon Catcher",
-  "num": "064/73",
-  "lang": "?",
-  "var": "Normal",
-  "best": 990,
-  "best_store": "Tiendaslevelup",
-  "n": 1,
-  "offers": [
-   {
-    "store": "www.tiendaslevelup.cl",
-    "store_name": "Tiendaslevelup",
-    "price": 990,
-    "url": "https://www.tiendaslevelup.cl/producto/tcg-pokemon-catcher-64-73/",
-    "title": "(TCG) – Pokemon Catcher – 64/73"
-   }
-  ]
- },
- {
-  "key": "090/99|?|Normal",
-  "name": "(TCG) – Pokemon Center",
-  "num": "090/99",
-  "lang": "?",
-  "var": "Normal",
-  "best": 990,
-  "best_store": "Tiendaslevelup",
-  "n": 1,
-  "offers": [
-   {
-    "store": "www.tiendaslevelup.cl",
-    "store_name": "Tiendaslevelup",
-    "price": 990,
-    "url": "https://www.tiendaslevelup.cl/producto/tcg-pokemon-center-90-99/",
-    "title": "(TCG) – Pokemon Center – 90/99"
-   }
-  ]
- },
- {
-  "key": "176/202|?|Normal",
-  "name": "(TCG) – Pokemon Center Lady",
-  "num": "176/202",
-  "lang": "?",
-  "var": "Normal",
-  "best": 990,
-  "best_store": "Tiendaslevelup",
-  "n": 1,
-  "offers": [
-   {
-    "store": "www.tiendaslevelup.cl",
-    "store_name": "Tiendaslevelup",
-    "price": 990,
-    "url": "https://www.tiendaslevelup.cl/producto/tcg-pokemon-center-lady-176-202/",
-    "title": "(TCG) – Pokemon Center Lady – 176/202"
-   }
-  ]
- },
- {
-  "key": "099/114|?|Normal",
-  "name": "(TCG) – Pokemon Communication",
-  "num": "099/114",
-  "lang": "?",
-  "var": "Normal",
-  "best": 990,
-  "best_store": "Tiendaslevelup",
-  "n": 1,
-  "offers": [
-   {
-    "store": "www.tiendaslevelup.cl",
-    "store_name": "Tiendaslevelup",
-    "price": 990,
-    "url": "https://www.tiendaslevelup.cl/producto/tcg-pokemon-communication-99-114/",
-    "title": "(TCG) – Pokemon Communication – 99/114"
-   }
-  ]
- },
- {
-  "key": "152/181|?|Normal",
-  "name": "(TCG) – Pokemon Communication",
-  "num": "152/181",
-  "lang": "?",
-  "var": "Normal",
-  "best": 990,
-  "best_store": "Tiendaslevelup",
-  "n": 1,
-  "offers": [
-   {
-    "store": "www.tiendaslevelup.cl",
-    "store_name": "Tiendaslevelup",
-    "price": 990,
-    "url": "https://www.tiendaslevelup.cl/producto/tcg-pokemon-communication-152-181/",
-    "title": "(TCG) – Pokemon Communication – 152/181"
-   }
-  ]
- },
- {
-  "key": "094/106|?|Normal",
-  "name": "(TCG) – Pokemon Fan Club",
-  "num": "094/106",
-  "lang": "?",
-  "var": "Normal",
-  "best": 990,
-  "best_store": "Tiendaslevelup",
-  "n": 1,
-  "offers": [
-   {
-    "store": "www.tiendaslevelup.cl",
-    "store_name": "Tiendaslevelup",
-    "price": 990,
-    "url": "https://www.tiendaslevelup.cl/producto/tcg-pokemon-fan-club-94-106-2/",
-    "title": "(TCG) – Pokemon Fan Club – 94/106"
-   }
-  ]
- },
- {
-  "key": "107/124|?|Normal",
-  "name": "(TCG) – Pokemon Fan Club",
-  "num": "107/124",
-  "lang": "?",
-  "var": "Normal",
-  "best": 990,
-  "best_store": "Tiendaslevelup",
-  "n": 1,
-  "offers": [
-   {
-    "store": "www.tiendaslevelup.cl",
-    "store_name": "Tiendaslevelup",
-    "price": 990,
-    "url": "https://www.tiendaslevelup.cl/producto/tcg-pokemon-fan-club-107-124/",
-    "title": "(TCG) – Pokemon Fan Club – 107/124"
-   }
-  ]
- },
- {
-  "key": "133/156|?|Normal",
-  "name": "(TCG) – Pokemon Fan Club",
-  "num": "133/156",
-  "lang": "?",
-  "var": "Normal",
-  "best": 990,
-  "best_store": "Tiendaslevelup",
-  "n": 1,
-  "offers": [
-   {
-    "store": "www.tiendaslevelup.cl",
-    "store_name": "Tiendaslevelup",
-    "price": 990,
-    "url": "https://www.tiendaslevelup.cl/producto/tcg-pokemon-fan-club-133-156/",
-    "title": "(TCG) – Pokemon Fan Club – 133/156"
-   }
-  ]
- },
- {
-  "key": "105/122|?|Normal",
-  "name": "(TCG) – Pokémon Catcher",
-  "num": "105/122",
-  "lang": "?",
-  "var": "Normal",
-  "best": 990,
-  "best_store": "Tiendaslevelup",
-  "n": 1,
-  "offers": [
-   {
-    "store": "www.tiendaslevelup.cl",
-    "store_name": "Tiendaslevelup",
-    "price": 990,
-    "url": "https://www.tiendaslevelup.cl/producto/tcg-pokemon-catcher-105-122/",
-    "title": "(TCG) – Pokémon Catcher – 105/122"
-   }
-  ]
- },
- {
-  "key": "123/132|?|Normal",
-  "name": "(TCG) – Pokémon Center Lady",
-  "num": "123/132",
-  "lang": "?",
-  "var": "Normal",
-  "best": 990,
-  "best_store": "Tiendaslevelup",
-  "n": 1,
-  "offers": [
-   {
-    "store": "www.tiendaslevelup.cl",
-    "store_name": "Tiendaslevelup",
-    "price": 990,
-    "url": "https://www.tiendaslevelup.cl/producto/tcg-pokemon-center-lady-123-132/",
-    "title": "(TCG) – Pokémon Center Lady – 123/132"
-   }
-  ]
- },
- {
-  "key": "040/131|?|Normal",
-  "name": "(TCG) – Sylveon",
-  "num": "040/131",
-  "lang": "?",
-  "var": "Normal",
-  "best": 12990,
-  "best_store": "Tiendaslevelup",
-  "n": 1,
-  "offers": [
-   {
-    "store": "www.tiendaslevelup.cl",
-    "store_name": "Tiendaslevelup",
-    "price": 12990,
-    "url": "https://www.tiendaslevelup.cl/producto/tcg-sylveon-040-131-pokemon-day/",
-    "title": "(TCG) – Sylveon – 040/131 – (Pokemon Day)"
-   }
-  ]
- },
- {
   "key": "024/165|?|Normal",
   "name": "Arbok ex",
   "num": "024/165",
@@ -380,6 +38,44 @@
   ]
  },
  {
+  "key": "138/159|ES|Normal",
+  "name": "Capturapokemon",
+  "num": "138/159",
+  "lang": "ES",
+  "var": "Normal",
+  "best": 990,
+  "best_store": "Tiendaslevelup",
+  "n": 1,
+  "offers": [
+   {
+    "store": "www.tiendaslevelup.cl",
+    "store_name": "Tiendaslevelup",
+    "price": 990,
+    "url": "https://www.tiendaslevelup.cl/producto/tcg-capturapokemon-138-159-esp/",
+    "title": "(TCG) – Capturapokemon – 138/159 – ESP"
+   }
+  ]
+ },
+ {
+  "key": "040/91|?|Holo",
+  "name": "Ceruledge",
+  "num": "040/91",
+  "lang": "?",
+  "var": "Holo",
+  "best": 4990,
+  "best_store": "Tiendaslevelup",
+  "n": 1,
+  "offers": [
+   {
+    "store": "www.tiendaslevelup.cl",
+    "store_name": "Tiendaslevelup",
+    "price": 4990,
+    "url": "https://www.tiendaslevelup.cl/producto/tcg-ceruledge-040-091-holo-pokemon-day-2024-promo/",
+    "title": "(TCG) – Ceruledge – 040/091 – Holo Pokemon Day 2024 Promo"
+   }
+  ]
+ },
+ {
   "key": "154/172|?|Normal",
   "name": "Charizard V (Alternate Full Art) - Brilliant Stars (",
   "num": "154/172",
@@ -395,6 +91,63 @@
     "price": 294000,
     "url": "https://shinkodo.cl/products/charizard-v-alternate-full-art-brilliant-stars-154-172",
     "title": "Charizard V (Alternate Full Art) - Brilliant Stars (154/172)"
+   }
+  ]
+ },
+ {
+  "key": "176/202|ES|Normal",
+  "name": "Chica del Centro Pokémon",
+  "num": "176/202",
+  "lang": "ES",
+  "var": "Normal",
+  "best": 990,
+  "best_store": "Tiendaslevelup",
+  "n": 1,
+  "offers": [
+   {
+    "store": "www.tiendaslevelup.cl",
+    "store_name": "Tiendaslevelup",
+    "price": 990,
+    "url": "https://www.tiendaslevelup.cl/producto/tcg-chica-del-centro-pokemon-176-202-esp/",
+    "title": "(TCG) – Chica del Centro Pokémon – 176/202 – ESP"
+   }
+  ]
+ },
+ {
+  "key": "107/124|ES|Normal",
+  "name": "Club de Fans de Pokémon",
+  "num": "107/124",
+  "lang": "ES",
+  "var": "Normal",
+  "best": 990,
+  "best_store": "Tiendaslevelup",
+  "n": 1,
+  "offers": [
+   {
+    "store": "www.tiendaslevelup.cl",
+    "store_name": "Tiendaslevelup",
+    "price": 990,
+    "url": "https://www.tiendaslevelup.cl/producto/tcg-club-de-fans-de-pokemon-107-124-esp/",
+    "title": "(TCG) – Club de Fans de Pokémon – 107/124 – ESP"
+   }
+  ]
+ },
+ {
+  "key": "133/156|ES|Normal",
+  "name": "Club de Fans de Pokémon",
+  "num": "133/156",
+  "lang": "ES",
+  "var": "Normal",
+  "best": 990,
+  "best_store": "Tiendaslevelup",
+  "n": 1,
+  "offers": [
+   {
+    "store": "www.tiendaslevelup.cl",
+    "store_name": "Tiendaslevelup",
+    "price": 990,
+    "url": "https://www.tiendaslevelup.cl/producto/tcg-club-de-fans-de-pokemon-133-156-esp/",
+    "title": "(TCG) – Club de Fans de Pokémon – 133/156 – ESP"
    }
   ]
  },
@@ -1230,6 +983,25 @@
   ]
  },
  {
+  "key": "051/162|?|Normal",
+  "name": "Pikachu (Pokemon Day 2026)",
+  "num": "051/162",
+  "lang": "?",
+  "var": "Normal",
+  "best": 4990,
+  "best_store": "Tiendaslevelup",
+  "n": 1,
+  "offers": [
+   {
+    "store": "www.tiendaslevelup.cl",
+    "store_name": "Tiendaslevelup",
+    "price": 4990,
+    "url": "https://www.tiendaslevelup.cl/producto/tcg-pikachu-pokemon-day-2026-051-162/",
+    "title": "(TCG) – Pikachu (Pokemon Day 2026) – 051/162"
+   }
+  ]
+ },
+ {
   "key": "057/217|?|Normal",
   "name": "Pikachu ex",
   "num": "057/217",
@@ -1245,6 +1017,25 @@
     "price": 2900,
     "url": "https://metagame.cl/products/pikachu-ex-057-217-asc-057-217-holofoil-675869",
     "title": "Pikachu ex - 057/217"
+   }
+  ]
+ },
+ {
+  "key": "064/73|?|Normal",
+  "name": "Pokemon Catcher",
+  "num": "064/73",
+  "lang": "?",
+  "var": "Normal",
+  "best": 990,
+  "best_store": "Tiendaslevelup",
+  "n": 1,
+  "offers": [
+   {
+    "store": "www.tiendaslevelup.cl",
+    "store_name": "Tiendaslevelup",
+    "price": 990,
+    "url": "https://www.tiendaslevelup.cl/producto/tcg-pokemon-catcher-64-73/",
+    "title": "(TCG) – Pokemon Catcher – 64/73"
    }
   ]
  },
@@ -1313,6 +1104,158 @@
   ]
  },
  {
+  "key": "090/99|?|Normal",
+  "name": "Pokemon Center",
+  "num": "090/99",
+  "lang": "?",
+  "var": "Normal",
+  "best": 990,
+  "best_store": "Tiendaslevelup",
+  "n": 1,
+  "offers": [
+   {
+    "store": "www.tiendaslevelup.cl",
+    "store_name": "Tiendaslevelup",
+    "price": 990,
+    "url": "https://www.tiendaslevelup.cl/producto/tcg-pokemon-center-90-99/",
+    "title": "(TCG) – Pokemon Center – 90/99"
+   }
+  ]
+ },
+ {
+  "key": "176/202|?|Normal",
+  "name": "Pokemon Center Lady",
+  "num": "176/202",
+  "lang": "?",
+  "var": "Normal",
+  "best": 990,
+  "best_store": "Tiendaslevelup",
+  "n": 1,
+  "offers": [
+   {
+    "store": "www.tiendaslevelup.cl",
+    "store_name": "Tiendaslevelup",
+    "price": 990,
+    "url": "https://www.tiendaslevelup.cl/producto/tcg-pokemon-center-lady-176-202/",
+    "title": "(TCG) – Pokemon Center Lady – 176/202"
+   }
+  ]
+ },
+ {
+  "key": "099/114|?|Normal",
+  "name": "Pokemon Communication",
+  "num": "099/114",
+  "lang": "?",
+  "var": "Normal",
+  "best": 990,
+  "best_store": "Tiendaslevelup",
+  "n": 1,
+  "offers": [
+   {
+    "store": "www.tiendaslevelup.cl",
+    "store_name": "Tiendaslevelup",
+    "price": 990,
+    "url": "https://www.tiendaslevelup.cl/producto/tcg-pokemon-communication-99-114/",
+    "title": "(TCG) – Pokemon Communication – 99/114"
+   }
+  ]
+ },
+ {
+  "key": "152/181|?|Normal",
+  "name": "Pokemon Communication",
+  "num": "152/181",
+  "lang": "?",
+  "var": "Normal",
+  "best": 990,
+  "best_store": "Tiendaslevelup",
+  "n": 1,
+  "offers": [
+   {
+    "store": "www.tiendaslevelup.cl",
+    "store_name": "Tiendaslevelup",
+    "price": 990,
+    "url": "https://www.tiendaslevelup.cl/producto/tcg-pokemon-communication-152-181/",
+    "title": "(TCG) – Pokemon Communication – 152/181"
+   }
+  ]
+ },
+ {
+  "key": "094/106|?|Normal",
+  "name": "Pokemon Fan Club",
+  "num": "094/106",
+  "lang": "?",
+  "var": "Normal",
+  "best": 990,
+  "best_store": "Tiendaslevelup",
+  "n": 1,
+  "offers": [
+   {
+    "store": "www.tiendaslevelup.cl",
+    "store_name": "Tiendaslevelup",
+    "price": 990,
+    "url": "https://www.tiendaslevelup.cl/producto/tcg-pokemon-fan-club-94-106-2/",
+    "title": "(TCG) – Pokemon Fan Club – 94/106"
+   }
+  ]
+ },
+ {
+  "key": "107/124|?|Normal",
+  "name": "Pokemon Fan Club",
+  "num": "107/124",
+  "lang": "?",
+  "var": "Normal",
+  "best": 990,
+  "best_store": "Tiendaslevelup",
+  "n": 1,
+  "offers": [
+   {
+    "store": "www.tiendaslevelup.cl",
+    "store_name": "Tiendaslevelup",
+    "price": 990,
+    "url": "https://www.tiendaslevelup.cl/producto/tcg-pokemon-fan-club-107-124/",
+    "title": "(TCG) – Pokemon Fan Club – 107/124"
+   }
+  ]
+ },
+ {
+  "key": "133/156|?|Normal",
+  "name": "Pokemon Fan Club",
+  "num": "133/156",
+  "lang": "?",
+  "var": "Normal",
+  "best": 990,
+  "best_store": "Tiendaslevelup",
+  "n": 1,
+  "offers": [
+   {
+    "store": "www.tiendaslevelup.cl",
+    "store_name": "Tiendaslevelup",
+    "price": 990,
+    "url": "https://www.tiendaslevelup.cl/producto/tcg-pokemon-fan-club-133-156/",
+    "title": "(TCG) – Pokemon Fan Club – 133/156"
+   }
+  ]
+ },
+ {
+  "key": "102/111|?|Normal",
+  "name": "Pokemon March",
+  "num": "102/111",
+  "lang": "?",
+  "var": "Normal",
+  "best": 3990,
+  "best_store": "Tiendaslevelup",
+  "n": 1,
+  "offers": [
+   {
+    "store": "www.tiendaslevelup.cl",
+    "store_name": "Tiendaslevelup",
+    "price": 3990,
+    "url": "https://www.tiendaslevelup.cl/producto/tcg-pokemon-march-102-111/",
+    "title": "(TCG)  – Pokemon March  – 102/111"
+   }
+  ]
+ },
+ {
   "key": "188/189|?|Normal",
   "name": "Pokémon Breeder’s Nurturing",
   "num": "188/189",
@@ -1332,6 +1275,25 @@
   ]
  },
  {
+  "key": "105/122|?|Normal",
+  "name": "Pokémon Catcher",
+  "num": "105/122",
+  "lang": "?",
+  "var": "Normal",
+  "best": 990,
+  "best_store": "Tiendaslevelup",
+  "n": 1,
+  "offers": [
+   {
+    "store": "www.tiendaslevelup.cl",
+    "store_name": "Tiendaslevelup",
+    "price": 990,
+    "url": "https://www.tiendaslevelup.cl/producto/tcg-pokemon-catcher-105-122/",
+    "title": "(TCG) – Pokémon Catcher – 105/122"
+   }
+  ]
+ },
+ {
   "key": "105/106|?|Normal",
   "name": "Pokémon Center Lady",
   "num": "105/106",
@@ -1347,6 +1309,25 @@
     "price": 39990,
     "url": "https://cardnexus.cl/product/cn-child-8bd1aca4d5a6a7521302e8f87c18308c4172eaa0/",
     "title": "Pokémon Center Lady – 105/106"
+   }
+  ]
+ },
+ {
+  "key": "123/132|?|Normal",
+  "name": "Pokémon Center Lady",
+  "num": "123/132",
+  "lang": "?",
+  "var": "Normal",
+  "best": 990,
+  "best_store": "Tiendaslevelup",
+  "n": 1,
+  "offers": [
+   {
+    "store": "www.tiendaslevelup.cl",
+    "store_name": "Tiendaslevelup",
+    "price": 990,
+    "url": "https://www.tiendaslevelup.cl/producto/tcg-pokemon-center-lady-123-132/",
+    "title": "(TCG) – Pokémon Center Lady – 123/132"
    }
   ]
  },
@@ -1639,6 +1620,25 @@
     "price": 1000,
     "url": "https://rockettcg.cl/producto/super-rod-188-193/",
     "title": "Super Rod 188/193"
+   }
+  ]
+ },
+ {
+  "key": "040/131|?|Normal",
+  "name": "Sylveon",
+  "num": "040/131",
+  "lang": "?",
+  "var": "Normal",
+  "best": 12990,
+  "best_store": "Tiendaslevelup",
+  "n": 1,
+  "offers": [
+   {
+    "store": "www.tiendaslevelup.cl",
+    "store_name": "Tiendaslevelup",
+    "price": 12990,
+    "url": "https://www.tiendaslevelup.cl/producto/tcg-sylveon-040-131-pokemon-day/",
+    "title": "(TCG) – Sylveon – 040/131 – (Pokemon Day)"
    }
   ]
  },

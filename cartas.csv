@@ -1,25 +1,12 @@
 carta,numero,idioma,variante,mejor_precio,tienda,n_tiendas,url
-(TCG)  – Pokemon March,102/111,?,Normal,3990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-pokemon-march-102-111/
-(TCG) – Capturapokemon,138/159,ES,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-capturapokemon-138-159-esp/
-(TCG) – Ceruledge,040/91,?,Holo,4990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-ceruledge-040-091-holo-pokemon-day-2024-promo/
-(TCG) – Chica del Centro Pokémon,176/202,ES,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-chica-del-centro-pokemon-176-202-esp/
-(TCG) – Club de Fans de Pokémon,107/124,ES,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-club-de-fans-de-pokemon-107-124-esp/
-(TCG) – Club de Fans de Pokémon,133/156,ES,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-club-de-fans-de-pokemon-133-156-esp/
-(TCG) – Pikachu (Pokemon Day 2026),051/162,?,Normal,4990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-pikachu-pokemon-day-2026-051-162/
-(TCG) – Pokemon Catcher,064/73,?,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-pokemon-catcher-64-73/
-(TCG) – Pokemon Center,090/99,?,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-pokemon-center-90-99/
-(TCG) – Pokemon Center Lady,176/202,?,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-pokemon-center-lady-176-202/
-(TCG) – Pokemon Communication,099/114,?,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-pokemon-communication-99-114/
-(TCG) – Pokemon Communication,152/181,?,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-pokemon-communication-152-181/
-(TCG) – Pokemon Fan Club,094/106,?,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-pokemon-fan-club-94-106-2/
-(TCG) – Pokemon Fan Club,107/124,?,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-pokemon-fan-club-107-124/
-(TCG) – Pokemon Fan Club,133/156,?,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-pokemon-fan-club-133-156/
-(TCG) – Pokémon Catcher,105/122,?,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-pokemon-catcher-105-122/
-(TCG) – Pokémon Center Lady,123/132,?,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-pokemon-center-lady-123-132/
-(TCG) – Sylveon,040/131,?,Normal,12990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-sylveon-040-131-pokemon-day/
 Arbok ex,024/165,?,Normal,1700,Metagame,1,https://metagame.cl/products/arbok-ex-024-165-mew-024-165-holofoil-515956
 Bloodmoon Ursaluna ex,141/167,?,Normal,2990,Racoon Toys,1,https://racoontoys.com/producto/bloodmoon-ursaluna-ex-141-167-sv06-twilight-masquerade-twm/
+Capturapokemon,138/159,ES,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-capturapokemon-138-159-esp/
+Ceruledge,040/91,?,Holo,4990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-ceruledge-040-091-holo-pokemon-day-2024-promo/
 Charizard V (Alternate Full Art) - Brilliant Stars (,154/172,?,Normal,294000,Shinko Dō,1,https://shinkodo.cl/products/charizard-v-alternate-full-art-brilliant-stars-154-172
+Chica del Centro Pokémon,176/202,ES,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-chica-del-centro-pokemon-176-202-esp/
+Club de Fans de Pokémon,107/124,ES,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-club-de-fans-de-pokemon-107-124-esp/
+Club de Fans de Pokémon,133/156,ES,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-club-de-fans-de-pokemon-133-156-esp/
 Darkrai EX (Full Art) XY BREAKpoint,118/122,?,Normal,54990,Racoon Toys,1,https://racoontoys.com/producto/darkrai-ex-full-art-xy-breakpoint-118-122/
 Dragapult ex PRE EN,073/131,EN,Normal,3000,Racoon Toys,1,https://racoontoys.com/producto/dragapult-ex-pre-en-073-131/
 Empoleon ex,070/94,?,Normal,1000,Metagame,1,https://metagame.cl/products/empoleon-ex-070-094-pfl-070-094-holofoil-662155
@@ -63,12 +50,24 @@ Morpeko ex,055/84,?,Normal,1000,Metagame,1,https://metagame.cl/products/morpeko-
 Muk & Alolan Muk GX [SM10,061/214,?,Normal,32200,Tienda La Comarca,1,https://www.tiendalacomarca.cl/products/muk-alolan-muk-gx-sm10-61-214
 Munkidori ex,037/64,?,Normal,1000,Metagame,1,https://metagame.cl/products/munkidori-ex-037-064-sfa-037-064-holofoil-560347
 Orthworm ex,110/142,?,Normal,1000,Metagame,1,https://metagame.cl/products/orthworm-ex-110-142-scr-110-142-holofoil-567336
+Pikachu (Pokemon Day 2026),051/162,?,Normal,4990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-pikachu-pokemon-day-2026-051-162/
 Pikachu ex,057/217,?,Normal,2900,Metagame,1,https://metagame.cl/products/pikachu-ex-057-217-asc-057-217-holofoil-675869
+Pokemon Catcher,064/73,?,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-pokemon-catcher-64-73/
 Pokemon Catcher,082/88,?,Reverse Holo,1000,Laira,1,https://laira.cl/producto/pokemon-catcher-082-088-%c2%b7-perfect-order-%c2%b7-reverse-holo-ingles/
 Pokemon Catcher,175/202,ES,Normal,500,Laira,1,https://laira.cl/producto/pokemon-catcher-175-202-%c2%b7-sword-shield-base-set-%c2%b7-normal-espanol/
 Pokemon Catcher,187/198,?,Normal,500,Laira,2,https://laira.cl/producto/pokemon-catcher-187-198-%c2%b7-scarlet-violet-base-set-%c2%b7-normal-ingles/
+Pokemon Center,090/99,?,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-pokemon-center-90-99/
+Pokemon Center Lady,176/202,?,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-pokemon-center-lady-176-202/
+Pokemon Communication,099/114,?,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-pokemon-communication-99-114/
+Pokemon Communication,152/181,?,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-pokemon-communication-152-181/
+Pokemon Fan Club,094/106,?,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-pokemon-fan-club-94-106-2/
+Pokemon Fan Club,107/124,?,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-pokemon-fan-club-107-124/
+Pokemon Fan Club,133/156,?,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-pokemon-fan-club-133-156/
+Pokemon March,102/111,?,Normal,3990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-pokemon-march-102-111/
 Pokémon Breeder’s Nurturing,188/189,?,Normal,5990,CardNexus,1,https://cardnexus.cl/product/cn-child-116cd9f3c926c94a232931fba0d8ff01ff8ca124/
+Pokémon Catcher,105/122,?,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-pokemon-catcher-105-122/
 Pokémon Center Lady,105/106,?,Normal,39990,CardNexus,1,https://cardnexus.cl/product/cn-child-8bd1aca4d5a6a7521302e8f87c18308c4172eaa0/
+Pokémon Center Lady,123/132,?,Normal,990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-pokemon-center-lady-123-132/
 Pokémon Center Lady,185/185,?,Normal,24990,CardNexus,1,https://cardnexus.cl/product/cn-child-f3eeaa8e628e677512900fe89ae2f2d6da67964a/
 Pokémon Fan Club,106/106,?,Normal,19990,CardNexus,1,https://cardnexus.cl/product/cn-child-558d494cb0f95934358c2a07afc864762d462950/
 Pokémon League Headquarters,192/197,?,Normal,390,CardNexus,1,https://cardnexus.cl/product/cn-child-3b33a7bb13fbf73d199f4d50d180fe2aefad5d59/
@@ -84,6 +83,7 @@ Salazzle ex,016/88,?,Normal,1000,Metagame,1,https://metagame.cl/products/salazzl
 Scovillain ex,037/191,?,Normal,1000,Metagame,1,https://metagame.cl/products/scovillain-ex-037-191-ssp-037-191-holofoil-590040
 Sinistcha ex,023/167,?,Normal,1000,Metagame,1,https://metagame.cl/products/sinistcha-ex-023-167-twm-023-167-holofoil-550067
 Super Rod,188/193,?,Normal,1000,Rocket TCG,1,https://rockettcg.cl/producto/super-rod-188-193/
+Sylveon,040/131,?,Normal,12990,Tiendaslevelup,1,https://www.tiendaslevelup.cl/producto/tcg-sylveon-040-131-pokemon-day/
 Sylveon ex,041/131,?,Normal,2700,Metagame,1,https://metagame.cl/products/sylveon-ex-041-131-pre-041-131-holofoil-610396
 Team’s Rocket’s Moltres ex DRI EN,031/182,EN,Normal,2500,Racoon Toys,1,https://racoontoys.com/producto/teams-rockets-moltres-ex-dri-en-031-182/
 Tera Orb,189/191,EN,Normal,700,Rocket TCG,1,https://rockettcg.cl/producto/tera-orb-189-191-uncommon-english/
