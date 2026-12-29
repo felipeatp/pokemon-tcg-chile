@@ -1,21 +1,21 @@
 # Pokémon TCG sellado en Chile — qué comprar y a qué precio (29-dic-2026)
 
-815 productos con stock en 56 tiendas. Precios CLP publicados, sin envío.
+787 productos con stock en 55 tiendas. Precios CLP publicados, sin envío.
 
 ## Ofertas destacadas (mejor precio ≥8% bajo la mediana, 3+ tiendas)
 
-- **Delta Reign Booster Pack Español** — $3.490 en Sidedeck (mediana $5.990, -42%, 20 tiendas)
+- **Delta Reign Booster Pack Español** — $3.490 en Sidedeck (mediana $5.990, -42%, 19 tiendas)
 - **Perfect Order Booster Bundle ESPAÑOL** — $18.990 en Bigbang (mediana $31.995, -41%, 6 tiendas)
 - **Pokemon TCG: Delta Reign Build & Battle – Español [REMATE NAVIDEÑO]** — $17.990 en HunterCard TCG (mediana $29.990, -40%, 10 tiendas)
 - **First Partner Illustration Collection Series 3 (Q3 2026) INGLÉS** — $24.990 en Bigbang (mediana $40.990, -39%, 7 tiendas)
 - **Perfect Order 3-Pack Blister ESPAÑOL** — $11.990 en Bigbang (mediana $19.495, -38%, 4 tiendas)
-- **Delta Reign Booster Pack Inglés** — $4.490 en Sidedeck (mediana $6.990, -36%, 24 tiendas)
+- **Delta Reign Booster Pack Inglés** — $4.490 en Sidedeck (mediana $6.990, -36%, 23 tiendas)
 - **Mega Lucario ex League Battle Deck INGLÉS** — $22.990 en Bigbang (mediana $34.990, -34%, 19 tiendas)
 - **Mega Forces Tin Mega-Darkrai ex Inglés** — $22.990 en Sidedeck (mediana $34.990, -34%, 7 tiendas)
 - **Pokemon TCG Pokemon Day 2026 Collection - Ingles** — $19.990 en Collector Center (mediana $29.990, -33%, 5 tiendas)
 - **Pokemon TCG: First Partner Illustration Collection (Series 2) – Español [REMATE NAVIDEÑO]** — $19.990 en HunterCard TCG (mediana $29.990, -33%, 5 tiendas)
 - **Mega Lucario ex League Battle Deck ESPAÑOL** — $22.990 en Bigbang (mediana $33.495, -31%, 12 tiendas)
-- **Mega Forces Tin Mega-Zeraora ex Inglés** — $22.990 en Sidedeck (mediana $32.490, -29%, 6 tiendas)
+- **Perfect Order 3-Pack Blister INGLÉS** — $12.990 en Bigbang (mediana $18.490, -30%, 4 tiendas)
 
 ## Valor esperado por serie (EV de hits ÷ precio en Chile)
 
@@ -41,20 +41,20 @@ MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.019. Sobreprecio = precio m
 | Premium Collection | 4 | +67% | +62% a +96% |
 | Collection | 78 | +60% | +34% a +78% |
 | Tin | 4 | +58% | +56% a +61% |
-| Booster Pack | 55 | +53% | +20% a +140% |
+| Booster Pack | 52 | +53% | +31% a +140% |
 | Ultra Premium Collection | 16 | +53% | +36% a +55% |
 | Battle Deck | 10 | +47% | +47% a +62% |
-| Booster Bundle | 52 | +40% | +16% a +82% |
-| Mini Tin | 36 | +37% | +28% a +145% |
-| Booster Box | 55 | +27% | +9% a +125% |
-| Blister | 34 | +26% | +5% a +47% |
-| Elite Trainer Box | 49 | +26% | +14% a +86% |
-| Build & Battle | 30 | +25% | +3% a +34% |
+| Booster Bundle | 46 | +46% | +20% a +82% |
+| Mini Tin | 35 | +37% | +28% a +145% |
+| Blister | 34 | +30% | +5% a +47% |
+| Booster Box | 51 | +27% | +3% a +125% |
+| Elite Trainer Box | 48 | +26% | +14% a +86% |
+| Build & Battle | 29 | +25% | +3% a +34% |
 | Case | 26 | +9% | +1% a +41% |
 
-Mediana de todos los productos con referencia: **+37%** sobre el precio oficial.
+Mediana de todos los productos con referencia: **+39%** sobre el precio oficial.
 
-Tabla completa: 815 productos en informe/productos.html.
+Tabla completa: 787 productos en informe/productos.html.
 
 Fuentes de EV: TCGplayer (tasas de pull), RareTracker (EV por sobre), ThePriceDex/TCGROI (Prismatic Evolutions).
 Se excluye 30th Celebration por su tasa de SIR atípica (1/21).
