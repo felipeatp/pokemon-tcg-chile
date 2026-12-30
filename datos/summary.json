@@ -5,8 +5,8 @@
   "stores_in_stock": 60,
   "rows_sealed": 5902,
   "direct_rows_total": 13114,
-  "products_with_stock": 771,
-  "products_multi": 284,
+  "products_with_stock": 769,
+  "products_multi": 283,
   "cc": {
    "cc_n": 71,
    "cc_wins": 28,
@@ -26,11 +26,11 @@
   "offers": 6759,
   "refreshed_offers": 3021,
   "changed_price": 315,
-  "changed_stock": 420,
+  "changed_stock": 427,
   "cp_fecha": "2026-12-20",
   "stores": 141,
-  "products_with_stock": 1328,
-  "products_multi": 415,
+  "products_with_stock": 1326,
+  "products_multi": 414,
   "cc": {
    "cc_n": 85,
    "cc_wins": 39,
@@ -56,11 +56,11 @@
   },
   {
    "name": "HunterCard TCG",
-   "wins": 34,
-   "stock": 97,
-   "rate": 35.051546391752574,
-   "median": 1.1002004008016033,
-   "top3": 68
+   "wins": 32,
+   "stock": 94,
+   "rate": 34.04255319148936,
+   "median": 1.101395404299237,
+   "top3": 65
   },
   {
    "name": "Collector Center",
@@ -159,22 +159,22 @@
    "top3": 31
   },
   {
-   "name": "TCG Family",
+   "name": "Moiijuegos",
    "wins": 8,
-   "stock": 73,
-   "rate": 10.95890410958904,
-   "median": 1.2184033460629204,
-   "top3": 28
+   "stock": 57,
+   "rate": 14.035087719298245,
+   "median": 1.247811952988247,
+   "top3": 22
   }
  ],
  "top_cp": [
   {
    "name": "TCG Match Sellados",
    "wins": 50,
-   "stock": 89,
-   "rate": 56.17977528089888,
+   "stock": 88,
+   "rate": 56.81818181818182,
    "median": 1.0,
-   "top3": 82
+   "top3": 81
   },
   {
    "name": "Collector Center",
@@ -234,11 +234,11 @@
   },
   {
    "name": "HunterCard TCG",
-   "wins": 13,
-   "stock": 57,
-   "rate": 22.807017543859647,
-   "median": 1.2144388849177985,
-   "top3": 34
+   "wins": 12,
+   "stock": 56,
+   "rate": 21.428571428571427,
+   "median": 1.2183552504162232,
+   "top3": 33
   },
   {
    "name": "Updown",
@@ -267,9 +267,9 @@
   {
    "name": "Moiijuegos",
    "wins": 9,
-   "stock": 46,
-   "rate": 19.565217391304348,
-   "median": 1.1621037287607519,
+   "stock": 44,
+   "rate": 20.454545454545457,
+   "median": 1.1512052164550606,
    "top3": 20
   },
   {

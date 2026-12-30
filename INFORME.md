@@ -1,6 +1,6 @@
 # Pokémon TCG sellado en Chile — qué comprar y a qué precio (30-dic-2026)
 
-771 productos con stock en 60 tiendas. Precios CLP publicados, sin envío.
+769 productos con stock en 60 tiendas. Precios CLP publicados, sin envío.
 
 ## Ofertas destacadas (mejor precio ≥8% bajo la mediana, 3+ tiendas)
 
@@ -37,7 +37,7 @@ MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.022. Sobreprecio = precio m
 
 | Tipo | Productos | Mediana vs oficial | Rango típico (p25–p75) |
 |---|---|---|---|
-| Premium Collection | 3 | +62% | +34% a +84% |
+| Premium Collection | 3 | +62% | +34% a +71% |
 | Tin | 5 | +60% | +56% a +60% |
 | Collection | 67 | +47% | +33% a +76% |
 | Battle Deck | 8 | +47% | +46% a +96% |
@@ -46,15 +46,15 @@ MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.022. Sobreprecio = precio m
 | Ultra Premium Collection | 10 | +40% | +20% a +52% |
 | Mini Tin | 35 | +37% | +27% a +96% |
 | Booster Bundle | 43 | +34% | +13% a +82% |
+| Booster Box | 45 | +27% | +9% a +121% |
 | Elite Trainer Box | 41 | +25% | +12% a +96% |
-| Booster Box | 46 | +24% | +9% a +121% |
 | Blister | 33 | +19% | +5% a +47% |
 | Build & Battle | 26 | +11% | −2% a +33% |
 | Case | 29 | +9% | +1% a +32% |
 
-Mediana de todos los productos con referencia: **+33%** sobre el precio oficial.
+Mediana de todos los productos con referencia: **+34%** sobre el precio oficial.
 
-Tabla completa: 771 productos en informe/productos.html.
+Tabla completa: 769 productos en informe/productos.html.
 
 Fuentes de EV: TCGplayer (tasas de pull), RareTracker (EV por sobre), ThePriceDex/TCGROI (Prismatic Evolutions).
 Se excluye 30th Celebration por su tasa de SIR atípica (1/21).

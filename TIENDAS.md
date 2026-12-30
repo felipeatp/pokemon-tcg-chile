@@ -1,19 +1,19 @@
 # Pokémon TCG sellado en Chile — informe de precios (30-dic-2026)
 
-- Scrapeo directo: **63 tiendas chilenas**, 5,902 publicaciones selladas clasificadas, **284 productos con ≥2 tiendas con stock**.
+- Scrapeo directo: **63 tiendas chilenas**, 5,902 publicaciones selladas clasificadas, **283 productos con ≥2 tiendas con stock**.
 - Comparador CardPulse: 1,694 productos unificados, 141 tiendas (base del 2026-12-20), 3,021 ofertas refrescadas con scrapeo directo.
 - Precios en CLP, con stock, sin envío. Preventas incluidas (~1–2%). Excluidas tiendas no chilenas: Pokemillon, OnlyChases (EUR); KantoCards, ScorpionShop (MXN).
 
 ## Resumen
 
-Productos con ≥2 tiendas con stock: **284**; productos sellados con stock: 771; tiendas activas: 60.
+Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 769; tiendas activas: 60.
 
 ## Tiendas que más veces tienen el precio más bajo (scrapeo directo)
 
 | # | Tienda | Productos comparados | Veces más barata | Tasa | Mediana vs mejor |
 |---|---|---:|---:|---:|---:|
 | 1 | Third Impact | 84 | 35 | 42% | 1.07 |
-| 2 | HunterCard TCG | 97 | 34 | 35% | 1.10 |
+| 2 | HunterCard TCG | 94 | 32 | 34% | 1.10 |
 | 3 | Collector Center | 71 | 28 | 39% | 1.05 |
 | 4 | Bigbang | 65 | 26 | 40% | 1.09 |
 | 5 | Sidedeck | 41 | 18 | 44% | 1.08 |
@@ -26,13 +26,13 @@ Productos con ≥2 tiendas con stock: **284**; productos sellados con stock: 771
 | 12 | Geekers | 17 | 8 | 47% | 1.00 |
 | 13 | The Way | 48 | 8 | 17% | 1.18 |
 | 14 | Updown | 55 | 8 | 15% | 1.14 |
-| 15 | TCG Family | 73 | 8 | 11% | 1.22 |
+| 15 | Moiijuegos | 57 | 8 | 14% | 1.25 |
 
 ## Tiendas que más veces tienen el precio más bajo (CardPulse, 141 tiendas)
 
 | # | Tienda | Productos comparados | Veces más barata | Tasa |
 |---|---|---:|---:|---:|
-| 1 | TCG Match Sellados | 89 | 50 | 56% |
+| 1 | TCG Match Sellados | 88 | 50 | 57% |
 | 2 | Collector Center | 85 | 39 | 46% |
 | 3 | El Panteón | 55 | 29 | 53% |
 | 4 | Bigbang | 61 | 29 | 48% |
@@ -40,11 +40,11 @@ Productos con ≥2 tiendas con stock: **284**; productos sellados con stock: 771
 | 6 | Drawn | 54 | 16 | 30% |
 | 7 | Deck Kingdom | 41 | 13 | 32% |
 | 8 | DeckSwap | 54 | 13 | 24% |
-| 9 | HunterCard TCG | 57 | 13 | 23% |
+| 9 | HunterCard TCG | 56 | 12 | 21% |
 | 10 | Updown | 53 | 11 | 21% |
 | 11 | Sidedeck | 30 | 10 | 33% |
 | 12 | Aogeekstore | 28 | 9 | 32% |
-| 13 | Moiijuegos | 46 | 9 | 20% |
+| 13 | Moiijuegos | 44 | 9 | 20% |
 | 14 | Charizstore | 65 | 9 | 14% |
 | 15 | Geekers | 26 | 8 | 31% |
 
@@ -119,5 +119,5 @@ Productos con ≥2 tiendas con stock: **284**; productos sellados con stock: 771
 ## Metodología
 
 - Scrapeo directo de todas las páginas de catálogo de cada tienda (WooCommerce Store API, Shopify products.json, HTML/JSON-LD), con clasificación por reglas de tipo/set/idioma y agrupación canónica; solo comparaciones con ≥2 tiendas con stock.
-- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,021 ofertas cotejadas, 315 precios y 420 estados de stock corregidos con el dato directo.
+- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,021 ofertas cotejadas, 315 precios y 427 estados de stock corregidos con el dato directo.
 - Verificación en vivo (2026-12-20): se revisaron los 1,766 links únicos del informe; 231 estaban sin stock y se corrigieron, 2 estaban muertos y se eliminaron, y 365 URLs de tiendas Bsale se reescribieron a la ficha real del producto. 5,296 publicaciones verificadas en vivo.
