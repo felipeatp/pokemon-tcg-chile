@@ -5,20 +5,20 @@
   "stores_in_stock": 60,
   "rows_sealed": 5896,
   "direct_rows_total": 13108,
-  "products_with_stock": 775,
+  "products_with_stock": 772,
   "products_multi": 284,
   "cc": {
    "cc_n": 71,
    "cc_wins": 28,
    "cc_top3": 56,
    "cc_over10": 25,
-   "cc_over20": 12,
-   "cc_mean": 10.707610794561308,
+   "cc_over20": 13,
+   "cc_mean": 11.379502279215819,
    "cc_median": 5.001250312578143,
-   "cc_saving": 468066,
+   "cc_saving": 558066,
    "cc_sum": 4372300,
-   "best_sum": 3904234,
-   "pct_saving": 10.705258102143034
+   "best_sum": 3814234,
+   "pct_saving": 12.763671294284473
   }
  },
  "cardpulse": {
@@ -26,10 +26,10 @@
   "offers": 6759,
   "refreshed_offers": 3021,
   "changed_price": 315,
-  "changed_stock": 418,
+  "changed_stock": 420,
   "cp_fecha": "2026-12-20",
   "stores": 141,
-  "products_with_stock": 1330,
+  "products_with_stock": 1329,
   "products_multi": 414,
   "cc": {
    "cc_n": 85,
@@ -95,20 +95,20 @@
    "top3": 28
   },
   {
+   "name": "DeckSwap",
+   "wins": 12,
+   "stock": 63,
+   "rate": 19.047619047619047,
+   "median": 1.1669449081803005,
+   "top3": 37
+  },
+  {
    "name": "Metagaming",
    "wins": 10,
    "stock": 47,
    "rate": 21.27659574468085,
    "median": 1.2004008016032064,
    "top3": 25
-  },
-  {
-   "name": "DeckSwap",
-   "wins": 10,
-   "stock": 59,
-   "rate": 16.94915254237288,
-   "median": 1.176678445229682,
-   "top3": 35
   },
   {
    "name": "Terra TCG",
@@ -135,14 +135,6 @@
    "top3": 26
   },
   {
-   "name": "Updown",
-   "wins": 9,
-   "stock": 55,
-   "rate": 16.363636363636363,
-   "median": 1.1250312578144537,
-   "top3": 32
-  },
-  {
    "name": "Geekers",
    "wins": 8,
    "stock": 17,
@@ -159,11 +151,19 @@
    "top3": 30
   },
   {
+   "name": "Updown",
+   "wins": 8,
+   "stock": 55,
+   "rate": 14.545454545454545,
+   "median": 1.1428673476676905,
+   "top3": 31
+  },
+  {
    "name": "TCG Family",
    "wins": 8,
    "stock": 73,
    "rate": 10.95890410958904,
-   "median": 1.1769321302471558,
+   "median": 1.2184033460629204,
    "top3": 28
   }
  ],
@@ -227,9 +227,9 @@
   {
    "name": "DeckSwap",
    "wins": 13,
-   "stock": 51,
-   "rate": 25.49019607843137,
-   "median": 1.111135807957324,
+   "stock": 53,
+   "rate": 24.528301886792452,
+   "median": 1.1154290111581378,
    "top3": 35
   },
   {
