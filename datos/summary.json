@@ -3,9 +3,9 @@
  "direct": {
   "stores_catalog": 63,
   "stores_in_stock": 60,
-  "rows_sealed": 5902,
-  "direct_rows_total": 13123,
-  "products_with_stock": 774,
+  "rows_sealed": 5900,
+  "direct_rows_total": 13121,
+  "products_with_stock": 772,
   "products_multi": 284,
   "cc": {
    "cc_n": 71,
@@ -24,9 +24,9 @@
  "cardpulse": {
   "products": 1694,
   "offers": 6759,
-  "refreshed_offers": 3027,
+  "refreshed_offers": 3026,
   "changed_price": 313,
-  "changed_stock": 418,
+  "changed_stock": 417,
   "cp_fecha": "2026-12-20",
   "stores": 141,
   "products_with_stock": 1328,

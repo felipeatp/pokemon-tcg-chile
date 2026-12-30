@@ -1,12 +1,12 @@
 # Pokémon TCG sellado en Chile — informe de precios (30-dic-2026)
 
-- Scrapeo directo: **63 tiendas chilenas**, 5,902 publicaciones selladas clasificadas, **284 productos con ≥2 tiendas con stock**.
-- Comparador CardPulse: 1,694 productos unificados, 141 tiendas (base del 2026-12-20), 3,027 ofertas refrescadas con scrapeo directo.
+- Scrapeo directo: **63 tiendas chilenas**, 5,900 publicaciones selladas clasificadas, **284 productos con ≥2 tiendas con stock**.
+- Comparador CardPulse: 1,694 productos unificados, 141 tiendas (base del 2026-12-20), 3,026 ofertas refrescadas con scrapeo directo.
 - Precios en CLP, con stock, sin envío. Preventas incluidas (~1–2%). Excluidas tiendas no chilenas: Pokemillon, OnlyChases (EUR); KantoCards, ScorpionShop (MXN).
 
 ## Resumen
 
-Productos con ≥2 tiendas con stock: **284**; productos sellados con stock: 774; tiendas activas: 60.
+Productos con ≥2 tiendas con stock: **284**; productos sellados con stock: 772; tiendas activas: 60.
 
 ## Tiendas que más veces tienen el precio más bajo (scrapeo directo)
 
@@ -119,5 +119,5 @@ Productos con ≥2 tiendas con stock: **284**; productos sellados con stock: 774
 ## Metodología
 
 - Scrapeo directo de todas las páginas de catálogo de cada tienda (WooCommerce Store API, Shopify products.json, HTML/JSON-LD), con clasificación por reglas de tipo/set/idioma y agrupación canónica; solo comparaciones con ≥2 tiendas con stock.
-- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,027 ofertas cotejadas, 313 precios y 418 estados de stock corregidos con el dato directo.
+- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,026 ofertas cotejadas, 313 precios y 417 estados de stock corregidos con el dato directo.
 - Verificación en vivo (2026-12-20): se revisaron los 1,766 links únicos del informe; 231 estaban sin stock y se corrigieron, 2 estaban muertos y se eliminaron, y 365 URLs de tiendas Bsale se reescribieron a la ficha real del producto. 5,296 publicaciones verificadas en vivo.
