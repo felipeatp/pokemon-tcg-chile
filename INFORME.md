@@ -37,22 +37,22 @@ MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.022. Sobreprecio = precio m
 
 | Tipo | Productos | Mediana vs oficial | Rango típico (p25–p75) |
 |---|---|---|---|
-| Premium Collection | 3 | +62% | +35% a +84% |
-| Tin | 5 | +61% | +61% a +61% |
-| Battle Deck | 8 | +47% | +47% a +96% |
-| Ultra Premium Collection | 10 | +47% | +36% a +53% |
-| Collection | 68 | +47% | +34% a +77% |
-| Display | 6 | +44% | −15% a +165% |
+| Premium Collection | 3 | +62% | +34% a +84% |
+| Tin | 5 | +60% | +60% a +60% |
+| Battle Deck | 8 | +47% | +46% a +96% |
+| Ultra Premium Collection | 10 | +47% | +36% a +52% |
+| Collection | 68 | +47% | +33% a +76% |
+| Display | 6 | +44% | −16% a +164% |
 | Booster Pack | 49 | +42% | +20% a +118% |
-| Mini Tin | 35 | +37% | +28% a +96% |
-| Booster Bundle | 43 | +35% | +13% a +82% |
-| Elite Trainer Box | 42 | +27% | +12% a +96% |
-| Booster Box | 46 | +24% | +9% a +122% |
+| Mini Tin | 35 | +37% | +27% a +96% |
+| Booster Bundle | 43 | +34% | +13% a +82% |
+| Elite Trainer Box | 42 | +26% | +12% a +96% |
+| Booster Box | 46 | +24% | +9% a +121% |
 | Blister | 33 | +19% | +5% a +47% |
-| Build & Battle | 26 | +16% | −2% a +34% |
+| Build & Battle | 26 | +16% | −2% a +33% |
 | Case | 29 | +9% | +1% a +32% |
 
-Mediana de todos los productos con referencia: **+35%** sobre el precio oficial.
+Mediana de todos los productos con referencia: **+34%** sobre el precio oficial.
 
 Tabla completa: 759 productos en informe/productos.html.
 

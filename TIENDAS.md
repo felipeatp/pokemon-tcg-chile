@@ -1,4 +1,4 @@
-# Pokémon TCG sellado en Chile — informe de precios (29-dic-2026)
+# Pokémon TCG sellado en Chile — informe de precios (30-dic-2026)
 
 - Scrapeo directo: **60 tiendas chilenas**, 5,832 publicaciones selladas clasificadas, **283 productos con ≥2 tiendas con stock**.
 - Comparador CardPulse: 1,694 productos unificados, 141 tiendas (base del 2026-12-20), 3,010 ofertas refrescadas con scrapeo directo.
