@@ -1,31 +1,31 @@
 {
  "fecha": "2026-12-30",
  "direct": {
-  "stores_catalog": 60,
-  "stores_in_stock": 57,
-  "rows_sealed": 5832,
-  "direct_rows_total": 12984,
-  "products_with_stock": 759,
-  "products_multi": 283,
+  "stores_catalog": 63,
+  "stores_in_stock": 60,
+  "rows_sealed": 5902,
+  "direct_rows_total": 13123,
+  "products_with_stock": 774,
+  "products_multi": 284,
   "cc": {
    "cc_n": 71,
-   "cc_wins": 32,
-   "cc_top3": 58,
-   "cc_over10": 24,
+   "cc_wins": 29,
+   "cc_top3": 56,
+   "cc_over10": 25,
    "cc_over20": 12,
-   "cc_mean": 10.303599529073217,
-   "cc_median": 3.565304372677902,
-   "cc_saving": 447066,
+   "cc_mean": 10.586879549556564,
+   "cc_median": 4.000320025602044,
+   "cc_saving": 453066,
    "cc_sum": 4372300,
-   "best_sum": 3925234,
-   "pct_saving": 10.224961690643363
+   "best_sum": 3919234,
+   "pct_saving": 10.362189236786135
   }
  },
  "cardpulse": {
   "products": 1694,
   "offers": 6759,
-  "refreshed_offers": 3010,
-  "changed_price": 300,
+  "refreshed_offers": 3027,
+  "changed_price": 313,
   "changed_stock": 418,
   "cp_fecha": "2026-12-20",
   "stores": 141,
@@ -48,10 +48,10 @@
  "top_direct": [
   {
    "name": "Third Impact",
-   "wins": 36,
+   "wins": 35,
    "stock": 84,
-   "rate": 42.857142857142854,
-   "median": 1.0600263969893162,
+   "rate": 41.66666666666667,
+   "median": 1.0660173160173159,
    "top3": 57
   },
   {
@@ -60,15 +60,15 @@
    "stock": 97,
    "rate": 34.02061855670103,
    "median": 1.102590407796871,
-   "top3": 68
+   "top3": 67
   },
   {
    "name": "Collector Center",
-   "wins": 32,
+   "wins": 29,
    "stock": 71,
-   "rate": 45.07042253521127,
-   "median": 1.035653043726779,
-   "top3": 58
+   "rate": 40.845070422535215,
+   "median": 1.0400032002560204,
+   "top3": 56
   },
   {
    "name": "Bigbang",
@@ -76,7 +76,7 @@
    "stock": 65,
    "rate": 40.0,
    "median": 1.0910746812386156,
-   "top3": 45
+   "top3": 44
   },
   {
    "name": "Sidedeck",
@@ -92,15 +92,7 @@
    "stock": 45,
    "rate": 37.77777777777778,
    "median": 1.034494653328734,
-   "top3": 29
-  },
-  {
-   "name": "Updown",
-   "wins": 11,
-   "stock": 55,
-   "rate": 20.0,
-   "median": 1.1250078129883119,
-   "top3": 32
+   "top3": 28
   },
   {
    "name": "DeckSwap",
@@ -108,22 +100,14 @@
    "stock": 60,
    "rate": 18.333333333333332,
    "median": 1.1815753643337765,
-   "top3": 36
-  },
-  {
-   "name": "Stash",
-   "wins": 11,
-   "stock": 114,
-   "rate": 9.649122807017543,
-   "median": 1.2322387933971386,
-   "top3": 54
+   "top3": 35
   },
   {
    "name": "Metagaming",
    "wins": 10,
    "stock": 47,
    "rate": 21.27659574468085,
-   "median": 1.1876172607879925,
+   "median": 1.2004008016032064,
    "top3": 25
   },
   {
@@ -131,8 +115,8 @@
    "wins": 9,
    "stock": 41,
    "rate": 21.951219512195124,
-   "median": 1.178551014575593,
-   "top3": 22
+   "median": 1.198,
+   "top3": 20
   },
   {
    "name": "Drawn",
@@ -140,15 +124,7 @@
    "stock": 45,
    "rate": 20.0,
    "median": 1.1128426944850836,
-   "top3": 28
-  },
-  {
-   "name": "The Way",
-   "wins": 9,
-   "stock": 48,
-   "rate": 18.75,
-   "median": 1.1764492429862161,
-   "top3": 30
+   "top3": 25
   },
   {
    "name": "Mesa 1",
@@ -156,7 +132,15 @@
    "stock": 48,
    "rate": 18.75,
    "median": 1.158295869366154,
-   "top3": 27
+   "top3": 26
+  },
+  {
+   "name": "Updown",
+   "wins": 9,
+   "stock": 55,
+   "rate": 16.363636363636363,
+   "median": 1.1250312578144537,
+   "top3": 32
   },
   {
    "name": "Geekers",
@@ -165,14 +149,30 @@
    "rate": 47.05882352941176,
    "median": 1.000250062515629,
    "top3": 11
+  },
+  {
+   "name": "The Way",
+   "wins": 8,
+   "stock": 48,
+   "rate": 16.666666666666664,
+   "median": 1.1764492429862161,
+   "top3": 30
+  },
+  {
+   "name": "TCG Family",
+   "wins": 8,
+   "stock": 74,
+   "rate": 10.81081081081081,
+   "median": 1.183798657598574,
+   "top3": 28
   }
  ],
  "top_cp": [
   {
    "name": "TCG Match Sellados",
-   "wins": 52,
+   "wins": 50,
    "stock": 89,
-   "rate": 58.42696629213483,
+   "rate": 56.17977528089888,
    "median": 1.0,
    "top3": 82
   },
@@ -206,7 +206,7 @@
    "stock": 84,
    "rate": 27.380952380952383,
    "median": 1.207599867385325,
-   "top3": 48
+   "top3": 47
   },
   {
    "name": "Drawn",

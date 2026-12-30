@@ -1,38 +1,38 @@
 # Pokémon TCG sellado en Chile — informe de precios (30-dic-2026)
 
-- Scrapeo directo: **60 tiendas chilenas**, 5,832 publicaciones selladas clasificadas, **283 productos con ≥2 tiendas con stock**.
-- Comparador CardPulse: 1,694 productos unificados, 141 tiendas (base del 2026-12-20), 3,010 ofertas refrescadas con scrapeo directo.
+- Scrapeo directo: **63 tiendas chilenas**, 5,902 publicaciones selladas clasificadas, **284 productos con ≥2 tiendas con stock**.
+- Comparador CardPulse: 1,694 productos unificados, 141 tiendas (base del 2026-12-20), 3,027 ofertas refrescadas con scrapeo directo.
 - Precios en CLP, con stock, sin envío. Preventas incluidas (~1–2%). Excluidas tiendas no chilenas: Pokemillon, OnlyChases (EUR); KantoCards, ScorpionShop (MXN).
 
 ## Resumen
 
-Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 759; tiendas activas: 57.
+Productos con ≥2 tiendas con stock: **284**; productos sellados con stock: 774; tiendas activas: 60.
 
 ## Tiendas que más veces tienen el precio más bajo (scrapeo directo)
 
 | # | Tienda | Productos comparados | Veces más barata | Tasa | Mediana vs mejor |
 |---|---|---:|---:|---:|---:|
-| 1 | Third Impact | 84 | 36 | 43% | 1.06 |
+| 1 | Third Impact | 84 | 35 | 42% | 1.07 |
 | 2 | HunterCard TCG | 97 | 33 | 34% | 1.10 |
-| 3 | Collector Center | 71 | 32 | 45% | 1.04 |
+| 3 | Collector Center | 71 | 29 | 41% | 1.04 |
 | 4 | Bigbang | 65 | 26 | 40% | 1.09 |
 | 5 | Sidedeck | 41 | 18 | 44% | 1.08 |
 | 6 | Deck Kingdom | 45 | 17 | 38% | 1.03 |
-| 7 | Updown | 55 | 11 | 20% | 1.13 |
-| 8 | DeckSwap | 60 | 11 | 18% | 1.18 |
-| 9 | Stash | 114 | 11 | 10% | 1.23 |
-| 10 | Metagaming | 47 | 10 | 21% | 1.19 |
-| 11 | Terra TCG | 41 | 9 | 22% | 1.18 |
-| 12 | Drawn | 45 | 9 | 20% | 1.11 |
-| 13 | The Way | 48 | 9 | 19% | 1.18 |
-| 14 | Mesa 1 | 48 | 9 | 19% | 1.16 |
-| 15 | Geekers | 17 | 8 | 47% | 1.00 |
+| 7 | DeckSwap | 60 | 11 | 18% | 1.18 |
+| 8 | Metagaming | 47 | 10 | 21% | 1.20 |
+| 9 | Terra TCG | 41 | 9 | 22% | 1.20 |
+| 10 | Drawn | 45 | 9 | 20% | 1.11 |
+| 11 | Mesa 1 | 48 | 9 | 19% | 1.16 |
+| 12 | Updown | 55 | 9 | 16% | 1.13 |
+| 13 | Geekers | 17 | 8 | 47% | 1.00 |
+| 14 | The Way | 48 | 8 | 17% | 1.18 |
+| 15 | TCG Family | 74 | 8 | 11% | 1.18 |
 
 ## Tiendas que más veces tienen el precio más bajo (CardPulse, 141 tiendas)
 
 | # | Tienda | Productos comparados | Veces más barata | Tasa |
 |---|---|---:|---:|---:|
-| 1 | TCG Match Sellados | 89 | 52 | 58% |
+| 1 | TCG Match Sellados | 89 | 50 | 56% |
 | 2 | Collector Center | 85 | 39 | 46% |
 | 3 | El Panteón | 55 | 29 | 53% |
 | 4 | Bigbang | 61 | 29 | 48% |
@@ -52,10 +52,10 @@ Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 759
 
 | Tipo | Productos comparables | CC más barato | Sobreprecio mediano | Sobreprecio promedio |
 |---|---:|---:|---:|---:|
-| Collection | 14 | 8 | 0.0% | 8.2% |
+| Collection | 14 | 7 | 1.9% | 8.5% |
 | Booster Box | 9 | 2 | 6.3% | 16.0% |
-| Tin | 9 | 7 | 0.0% | 3.7% |
-| Booster Bundle | 8 | 2 | 3.5% | 8.3% |
+| Tin | 9 | 5 | 0.0% | 4.7% |
+| Booster Bundle | 8 | 2 | 5.8% | 9.3% |
 | Battle Deck | 8 | 4 | 5.0% | 11.0% |
 | Elite Trainer Box | 6 | 3 | 1.9% | 4.3% |
 | Blister | 6 | 4 | 0.0% | 1.4% |
@@ -103,12 +103,12 @@ Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 759
 | Mega Evolution: Ascended Heroes - First Partners Deluxe Pin Collection – Ingles | $49.990 | $54.900 | Moiijuegos |
 | Scarlet & Violet – Black Bolt – Binder Collection – Español | $39.990 | $40.000 | Geekers |
 | Pokémon Chaos Rising Mega Greninja ex - Premium Collection - Inglés | $39.990 | $49.990 | Safari Zone |
-| 30th Celebration - Ex Tin (Greninja) - Inglés | $35.990 | $35.990 | Dyskeu |
-| 30th Celebration - Ex Tin (Sylveon) - Inglés | $35.990 | $35.990 | Stash |
 | Mega Evolution: Ascended Heroes - Booster Bundle - Español | $34.990 | $41.990 | Stash |
 | 30th Celebration - Ex Battle Deck (Umbreon) – Español | $29.990 | $29.990 | DeckSwap |
 | 30th Celebration - Ex Battle Deck (Espeon) – Español | $29.990 | $29.990 | DeckSwap |
 | Team Rocket's Mewtwo Ex - League Battle Deck – Ingles | $29.990 | $30.990 | Arcadia Collects |
+| Team Rocket's Mewtwo Ex - League Battle Deck – Español | $29.990 | $32.000 | TCG Family |
+| Pokemon TCG Mega Evolution - Ascended Heroes Mega Meganium ex Box - Español | $26.490 | $27.990 | Wargaming |
 
 ## Archivos
 
@@ -119,5 +119,5 @@ Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 759
 ## Metodología
 
 - Scrapeo directo de todas las páginas de catálogo de cada tienda (WooCommerce Store API, Shopify products.json, HTML/JSON-LD), con clasificación por reglas de tipo/set/idioma y agrupación canónica; solo comparaciones con ≥2 tiendas con stock.
-- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,010 ofertas cotejadas, 300 precios y 418 estados de stock corregidos con el dato directo.
+- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,027 ofertas cotejadas, 313 precios y 418 estados de stock corregidos con el dato directo.
 - Verificación en vivo (2026-12-20): se revisaron los 1,766 links únicos del informe; 231 estaban sin stock y se corrigieron, 2 estaban muertos y se eliminaron, y 365 URLs de tiendas Bsale se reescribieron a la ficha real del producto. 5,296 publicaciones verificadas en vivo.
