@@ -1,19 +1,19 @@
 # Pokémon TCG sellado en Chile — informe de precios (30-dic-2026)
 
-- Scrapeo directo: **63 tiendas chilenas**, 5,896 publicaciones selladas clasificadas, **284 productos con ≥2 tiendas con stock**.
+- Scrapeo directo: **63 tiendas chilenas**, 5,902 publicaciones selladas clasificadas, **284 productos con ≥2 tiendas con stock**.
 - Comparador CardPulse: 1,694 productos unificados, 141 tiendas (base del 2026-12-20), 3,021 ofertas refrescadas con scrapeo directo.
 - Precios en CLP, con stock, sin envío. Preventas incluidas (~1–2%). Excluidas tiendas no chilenas: Pokemillon, OnlyChases (EUR); KantoCards, ScorpionShop (MXN).
 
 ## Resumen
 
-Productos con ≥2 tiendas con stock: **284**; productos sellados con stock: 772; tiendas activas: 60.
+Productos con ≥2 tiendas con stock: **284**; productos sellados con stock: 771; tiendas activas: 60.
 
 ## Tiendas que más veces tienen el precio más bajo (scrapeo directo)
 
 | # | Tienda | Productos comparados | Veces más barata | Tasa | Mediana vs mejor |
 |---|---|---:|---:|---:|---:|
 | 1 | Third Impact | 84 | 35 | 42% | 1.07 |
-| 2 | HunterCard TCG | 98 | 34 | 35% | 1.10 |
+| 2 | HunterCard TCG | 97 | 34 | 35% | 1.10 |
 | 3 | Collector Center | 71 | 28 | 39% | 1.05 |
 | 4 | Bigbang | 65 | 26 | 40% | 1.09 |
 | 5 | Sidedeck | 41 | 18 | 44% | 1.08 |
@@ -39,8 +39,8 @@ Productos con ≥2 tiendas con stock: **284**; productos sellados con stock: 772
 | 5 | Third Impact | 84 | 23 | 27% |
 | 6 | Drawn | 54 | 16 | 30% |
 | 7 | Deck Kingdom | 41 | 13 | 32% |
-| 8 | DeckSwap | 53 | 13 | 25% |
-| 9 | HunterCard TCG | 58 | 13 | 22% |
+| 8 | DeckSwap | 54 | 13 | 24% |
+| 9 | HunterCard TCG | 57 | 13 | 23% |
 | 10 | Updown | 53 | 11 | 21% |
 | 11 | Sidedeck | 30 | 10 | 33% |
 | 12 | Aogeekstore | 28 | 9 | 32% |

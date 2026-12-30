@@ -3,14 +3,14 @@
  "direct": {
   "stores_catalog": 63,
   "stores_in_stock": 60,
-  "rows_sealed": 5896,
-  "direct_rows_total": 13108,
-  "products_with_stock": 772,
+  "rows_sealed": 5902,
+  "direct_rows_total": 13114,
+  "products_with_stock": 771,
   "products_multi": 284,
   "cc": {
    "cc_n": 71,
    "cc_wins": 28,
-   "cc_top3": 56,
+   "cc_top3": 55,
    "cc_over10": 25,
    "cc_over20": 13,
    "cc_mean": 11.379502279215819,
@@ -29,8 +29,8 @@
   "changed_stock": 420,
   "cp_fecha": "2026-12-20",
   "stores": 141,
-  "products_with_stock": 1329,
-  "products_multi": 414,
+  "products_with_stock": 1328,
+  "products_multi": 415,
   "cc": {
    "cc_n": 85,
    "cc_wins": 39,
@@ -57,9 +57,9 @@
   {
    "name": "HunterCard TCG",
    "wins": 34,
-   "stock": 98,
-   "rate": 34.69387755102041,
-   "median": 1.101395404299237,
+   "stock": 97,
+   "rate": 35.051546391752574,
+   "median": 1.1002004008016033,
    "top3": 68
   },
   {
@@ -68,7 +68,7 @@
    "stock": 71,
    "rate": 39.436619718309856,
    "median": 1.0500125031257814,
-   "top3": 56
+   "top3": 55
   },
   {
    "name": "Bigbang",
@@ -227,17 +227,17 @@
   {
    "name": "DeckSwap",
    "wins": 13,
-   "stock": 53,
-   "rate": 24.528301886792452,
-   "median": 1.1154290111581378,
-   "top3": 35
+   "stock": 54,
+   "rate": 24.074074074074073,
+   "median": 1.120292728357542,
+   "top3": 36
   },
   {
    "name": "HunterCard TCG",
    "wins": 13,
-   "stock": 58,
-   "rate": 22.413793103448278,
-   "median": 1.2183552504162232,
+   "stock": 57,
+   "rate": 22.807017543859647,
+   "median": 1.2144388849177985,
    "top3": 34
   },
   {

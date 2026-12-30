@@ -1,6 +1,6 @@
 # Pokémon TCG sellado en Chile — qué comprar y a qué precio (30-dic-2026)
 
-772 productos con stock en 60 tiendas. Precios CLP publicados, sin envío.
+771 productos con stock en 60 tiendas. Precios CLP publicados, sin envío.
 
 ## Ofertas destacadas (mejor precio ≥8% bajo la mediana, 3+ tiendas)
 
@@ -10,7 +10,7 @@
 - **Perfect Order 3-Pack Blister ESPAÑOL** — $11.990 en Bigbang (mediana $19.495, -38%, 4 tiendas)
 - **First Partner Illustration Collection Series 3 (Q3 2026) INGLÉS** — $24.990 en Bigbang (mediana $39.990, -38%, 9 tiendas)
 - **Chaos Rising Build & Battle Box INGLÉS** — $18.990 en Bigbang (mediana $29.990, -37%, 3 tiendas)
-- **Delta Reign Booster Pack Inglés** — $4.490 en Sidedeck (mediana $6.990, -36%, 29 tiendas)
+- **Delta Reign Booster Pack Inglés** — $4.490 en Sidedeck (mediana $6.990, -36%, 30 tiendas)
 - **Mega Lucario ex League Battle Deck INGLÉS** — $22.990 en Bigbang (mediana $34.995, -34%, 24 tiendas)
 - **Mega Forces Tin Mega-Darkrai ex Inglés** — $22.990 en Sidedeck (mediana $34.990, -34%, 9 tiendas)
 - **Mega Forces Tin Mega-Zeraora ex Inglés** — $22.990 en Sidedeck (mediana $34.990, -34%, 8 tiendas)
@@ -39,8 +39,8 @@ MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.022. Sobreprecio = precio m
 |---|---|---|---|
 | Premium Collection | 3 | +62% | +34% a +84% |
 | Tin | 5 | +60% | +56% a +60% |
+| Collection | 67 | +47% | +33% a +76% |
 | Battle Deck | 8 | +47% | +46% a +96% |
-| Collection | 68 | +47% | +33% a +76% |
 | Display | 6 | +44% | −16% a +164% |
 | Booster Pack | 49 | +42% | +20% a +118% |
 | Ultra Premium Collection | 10 | +40% | +20% a +52% |
@@ -54,7 +54,7 @@ MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.022. Sobreprecio = precio m
 
 Mediana de todos los productos con referencia: **+33%** sobre el precio oficial.
 
-Tabla completa: 772 productos en informe/productos.html.
+Tabla completa: 771 productos en informe/productos.html.
 
 Fuentes de EV: TCGplayer (tasas de pull), RareTracker (EV por sobre), ThePriceDex/TCGROI (Prismatic Evolutions).
 Se excluye 30th Celebration por su tasa de SIR atípica (1/21).
