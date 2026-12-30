@@ -1,25 +1,25 @@
 # Pokémon TCG sellado en Chile — informe de precios (30-dic-2026)
 
-- Scrapeo directo: **63 tiendas chilenas**, 5,890 publicaciones selladas clasificadas, **283 productos con ≥2 tiendas con stock**.
+- Scrapeo directo: **63 tiendas chilenas**, 5,896 publicaciones selladas clasificadas, **284 productos con ≥2 tiendas con stock**.
 - Comparador CardPulse: 1,694 productos unificados, 141 tiendas (base del 2026-12-20), 3,021 ofertas refrescadas con scrapeo directo.
 - Precios en CLP, con stock, sin envío. Preventas incluidas (~1–2%). Excluidas tiendas no chilenas: Pokemillon, OnlyChases (EUR); KantoCards, ScorpionShop (MXN).
 
 ## Resumen
 
-Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 774; tiendas activas: 60.
+Productos con ≥2 tiendas con stock: **284**; productos sellados con stock: 775; tiendas activas: 60.
 
 ## Tiendas que más veces tienen el precio más bajo (scrapeo directo)
 
 | # | Tienda | Productos comparados | Veces más barata | Tasa | Mediana vs mejor |
 |---|---|---:|---:|---:|---:|
 | 1 | Third Impact | 84 | 35 | 42% | 1.07 |
-| 2 | HunterCard TCG | 96 | 32 | 33% | 1.11 |
-| 3 | Collector Center | 71 | 29 | 41% | 1.04 |
+| 2 | HunterCard TCG | 98 | 34 | 35% | 1.10 |
+| 3 | Collector Center | 71 | 28 | 39% | 1.05 |
 | 4 | Bigbang | 65 | 26 | 40% | 1.09 |
 | 5 | Sidedeck | 41 | 18 | 44% | 1.08 |
 | 6 | Deck Kingdom | 45 | 17 | 38% | 1.03 |
-| 7 | DeckSwap | 59 | 11 | 19% | 1.18 |
-| 8 | Metagaming | 47 | 10 | 21% | 1.20 |
+| 7 | Metagaming | 47 | 10 | 21% | 1.20 |
+| 8 | DeckSwap | 59 | 10 | 17% | 1.18 |
 | 9 | Terra TCG | 41 | 9 | 22% | 1.20 |
 | 10 | Drawn | 45 | 9 | 20% | 1.11 |
 | 11 | Mesa 1 | 47 | 9 | 19% | 1.15 |
@@ -53,7 +53,7 @@ Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 774
 | Tipo | Productos comparables | CC más barato | Sobreprecio mediano | Sobreprecio promedio |
 |---|---:|---:|---:|---:|
 | Collection | 14 | 7 | 1.9% | 8.5% |
-| Booster Box | 9 | 2 | 6.3% | 16.0% |
+| Booster Box | 9 | 1 | 8.6% | 17.0% |
 | Tin | 9 | 5 | 0.0% | 4.7% |
 | Booster Bundle | 8 | 2 | 5.8% | 9.3% |
 | Battle Deck | 8 | 4 | 5.0% | 11.0% |
@@ -94,7 +94,6 @@ Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 774
 
 | Producto | Precio CC | 2º mejor | 2ª tienda |
 |---|---:|---:|---|
-| Scarlet & Violet: Journey Together – Booster Box -NO PROMO– Inglés | $189.990 | $189.990 | DeckSwap |
 | Mega Evolution Perfect Order - Booster Box - Español | $159.990 | $165.000 | TCG Family |
 | Scarlet & Violet: Prismatic Evolutions Super Premium Collection - Ingles | $139.990 | $144.990 | DeckSwap |
 | Mega Evolution Chaos Rising - Elite Trainer Box - Ingles | $52.490 | $60.000 | Spells TCG |
@@ -109,6 +108,7 @@ Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 774
 | Team Rocket's Mewtwo Ex - League Battle Deck – Ingles | $29.990 | $30.990 | Arcadia Collects |
 | Team Rocket's Mewtwo Ex - League Battle Deck – Español | $29.990 | $32.000 | TCG Family |
 | Pokemon TCG Mega Evolution - Ascended Heroes Mega Meganium ex Box - Español | $26.490 | $27.990 | Wargaming |
+| Pokemon TCG Mega Evolution - Ascended Heroes Mega Emboar ex Box - Español | $26.490 | $27.990 | Wargaming |
 
 ## Archivos
 
@@ -119,5 +119,5 @@ Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 774
 ## Metodología
 
 - Scrapeo directo de todas las páginas de catálogo de cada tienda (WooCommerce Store API, Shopify products.json, HTML/JSON-LD), con clasificación por reglas de tipo/set/idioma y agrupación canónica; solo comparaciones con ≥2 tiendas con stock.
-- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,021 ofertas cotejadas, 313 precios y 420 estados de stock corregidos con el dato directo.
+- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,021 ofertas cotejadas, 315 precios y 418 estados de stock corregidos con el dato directo.
 - Verificación en vivo (2026-12-20): se revisaron los 1,766 links únicos del informe; 231 estaban sin stock y se corrigieron, 2 estaban muertos y se eliminaron, y 365 URLs de tiendas Bsale se reescribieron a la ficha real del producto. 5,296 publicaciones verificadas en vivo.

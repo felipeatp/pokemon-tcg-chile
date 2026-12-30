@@ -3,33 +3,33 @@
  "direct": {
   "stores_catalog": 63,
   "stores_in_stock": 60,
-  "rows_sealed": 5890,
-  "direct_rows_total": 13102,
-  "products_with_stock": 774,
-  "products_multi": 283,
+  "rows_sealed": 5896,
+  "direct_rows_total": 13108,
+  "products_with_stock": 775,
+  "products_multi": 284,
   "cc": {
    "cc_n": 71,
-   "cc_wins": 29,
+   "cc_wins": 28,
    "cc_top3": 56,
    "cc_over10": 25,
    "cc_over20": 12,
-   "cc_mean": 10.586879549556564,
-   "cc_median": 4.000320025602044,
-   "cc_saving": 453066,
+   "cc_mean": 10.707610794561308,
+   "cc_median": 5.001250312578143,
+   "cc_saving": 468066,
    "cc_sum": 4372300,
-   "best_sum": 3919234,
-   "pct_saving": 10.362189236786135
+   "best_sum": 3904234,
+   "pct_saving": 10.705258102143034
   }
  },
  "cardpulse": {
   "products": 1694,
   "offers": 6759,
   "refreshed_offers": 3021,
-  "changed_price": 313,
-  "changed_stock": 420,
+  "changed_price": 315,
+  "changed_stock": 418,
   "cp_fecha": "2026-12-20",
   "stores": 141,
-  "products_with_stock": 1328,
+  "products_with_stock": 1330,
   "products_multi": 414,
   "cc": {
    "cc_n": 85,
@@ -56,18 +56,18 @@
   },
   {
    "name": "HunterCard TCG",
-   "wins": 32,
-   "stock": 96,
-   "rate": 33.33333333333333,
-   "median": 1.1113192135022771,
-   "top3": 66
+   "wins": 34,
+   "stock": 98,
+   "rate": 34.69387755102041,
+   "median": 1.101395404299237,
+   "top3": 68
   },
   {
    "name": "Collector Center",
-   "wins": 29,
+   "wins": 28,
    "stock": 71,
-   "rate": 40.845070422535215,
-   "median": 1.0400032002560204,
+   "rate": 39.436619718309856,
+   "median": 1.0500125031257814,
    "top3": 56
   },
   {
@@ -95,20 +95,20 @@
    "top3": 28
   },
   {
-   "name": "DeckSwap",
-   "wins": 11,
-   "stock": 59,
-   "rate": 18.64406779661017,
-   "median": 1.176678445229682,
-   "top3": 35
-  },
-  {
    "name": "Metagaming",
    "wins": 10,
    "stock": 47,
    "rate": 21.27659574468085,
    "median": 1.2004008016032064,
    "top3": 25
+  },
+  {
+   "name": "DeckSwap",
+   "wins": 10,
+   "stock": 59,
+   "rate": 16.94915254237288,
+   "median": 1.176678445229682,
+   "top3": 35
   },
   {
    "name": "Terra TCG",
@@ -156,7 +156,7 @@
    "stock": 48,
    "rate": 16.666666666666664,
    "median": 1.1764492429862161,
-   "top3": 31
+   "top3": 30
   },
   {
    "name": "TCG Family",

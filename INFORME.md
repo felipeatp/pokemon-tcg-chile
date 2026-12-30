@@ -1,6 +1,6 @@
 # Pokémon TCG sellado en Chile — qué comprar y a qué precio (30-dic-2026)
 
-774 productos con stock en 60 tiendas. Precios CLP publicados, sin envío.
+775 productos con stock en 60 tiendas. Precios CLP publicados, sin envío.
 
 ## Ofertas destacadas (mejor precio ≥8% bajo la mediana, 3+ tiendas)
 
@@ -11,11 +11,11 @@
 - **First Partner Illustration Collection Series 3 (Q3 2026) INGLÉS** — $24.990 en Bigbang (mediana $39.990, -38%, 9 tiendas)
 - **Chaos Rising Build & Battle Box INGLÉS** — $18.990 en Bigbang (mediana $29.990, -37%, 3 tiendas)
 - **Delta Reign Booster Pack Inglés** — $4.490 en Sidedeck (mediana $6.990, -36%, 29 tiendas)
-- **[ESP] Iono's Bellibolt EX Premium Collection** — $32.000 en Playset (mediana $48.990, -35%, 5 tiendas)
 - **Mega Lucario ex League Battle Deck INGLÉS** — $22.990 en Bigbang (mediana $34.995, -34%, 24 tiendas)
 - **Mega Forces Tin Mega-Darkrai ex Inglés** — $22.990 en Sidedeck (mediana $34.990, -34%, 9 tiendas)
 - **Mega Forces Tin Mega-Zeraora ex Inglés** — $22.990 en Sidedeck (mediana $34.990, -34%, 8 tiendas)
 - **Pokemon TCG Pokemon Day 2026 Collection - Ingles** — $19.990 en Collector Center (mediana $29.990, -33%, 6 tiendas)
+- **Pokemon TCG: First Partner Illustration Collection (Series 2) – Español [REMATE NAVIDEÑO]** — $19.990 en HunterCard TCG (mediana $29.990, -33%, 7 tiendas)
 
 ## Valor esperado por serie (EV de hits ÷ precio en Chile)
 
@@ -29,7 +29,7 @@
 | Perfect Order | 1/81 | Meowth ex SIR (US$78.52) | US$1.25 | Booster Bundle ES — Collector Center ($25.490) | $4.248 | 30% |
 | Chaos Rising | 1/83 | Mega Greninja ex SIR (US$117.66) | US$1.07 | Booster Box ES — HunterCard TCG ($139.990) | $3.889 | 28% |
 | Destined Rivals | 1/94 | Team Rocket's Mewtwo ex SIR (US$—) | US$1.90 | Booster Box EN — DeckSwap ($249.990) | $6.944 | 28% |
-| Journey Together | 1/86 | Lillie's Clefairy ex SIR (US$—) | US$1.23 | Booster Box EN — Collector Center ($189.990) | $5.278 | 24% |
+| Journey Together | 1/86 | Lillie's Clefairy ex SIR (US$—) | US$1.23 | Booster Box EN — HunterCard TCG ($174.990) | $4.861 | 26% |
 
 ## Precio de lanzamiento (MSRP EE.UU.) vs mercado
 
@@ -54,7 +54,7 @@ MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.022. Sobreprecio = precio m
 
 Mediana de todos los productos con referencia: **+34%** sobre el precio oficial.
 
-Tabla completa: 774 productos en informe/productos.html.
+Tabla completa: 775 productos en informe/productos.html.
 
 Fuentes de EV: TCGplayer (tasas de pull), RareTracker (EV por sobre), ThePriceDex/TCGROI (Prismatic Evolutions).
 Se excluye 30th Celebration por su tasa de SIR atípica (1/21).
