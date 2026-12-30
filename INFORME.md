@@ -1,4 +1,4 @@
-# Pokémon TCG sellado en Chile — qué comprar y a qué precio (29-dic-2026)
+# Pokémon TCG sellado en Chile — qué comprar y a qué precio (30-dic-2026)
 
 759 productos con stock en 57 tiendas. Precios CLP publicados, sin envío.
 
@@ -33,7 +33,7 @@
 
 ## Precio de lanzamiento (MSRP EE.UU.) vs mercado
 
-MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.019. Sobreprecio = precio más bajo en Chile ÷ MSRP − 1. Es un piso: en Chile el lanzamiento oficial suele ser más caro por importación. Sólo productos de una unidad con MSRP publicado.
+MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.022. Sobreprecio = precio más bajo en Chile ÷ MSRP − 1. Es un piso: en Chile el lanzamiento oficial suele ser más caro por importación. Sólo productos de una unidad con MSRP publicado.
 
 | Tipo | Productos | Mediana vs oficial | Rango típico (p25–p75) |
 |---|---|---|---|
