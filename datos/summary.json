@@ -3,10 +3,10 @@
  "direct": {
   "stores_catalog": 63,
   "stores_in_stock": 60,
-  "rows_sealed": 5900,
-  "direct_rows_total": 13121,
-  "products_with_stock": 772,
-  "products_multi": 284,
+  "rows_sealed": 5890,
+  "direct_rows_total": 13102,
+  "products_with_stock": 774,
+  "products_multi": 283,
   "cc": {
    "cc_n": 71,
    "cc_wins": 29,
@@ -24,9 +24,9 @@
  "cardpulse": {
   "products": 1694,
   "offers": 6759,
-  "refreshed_offers": 3026,
+  "refreshed_offers": 3021,
   "changed_price": 313,
-  "changed_stock": 417,
+  "changed_stock": 420,
   "cp_fecha": "2026-12-20",
   "stores": 141,
   "products_with_stock": 1328,
@@ -56,11 +56,11 @@
   },
   {
    "name": "HunterCard TCG",
-   "wins": 33,
-   "stock": 97,
-   "rate": 34.02061855670103,
-   "median": 1.102590407796871,
-   "top3": 67
+   "wins": 32,
+   "stock": 96,
+   "rate": 33.33333333333333,
+   "median": 1.1113192135022771,
+   "top3": 66
   },
   {
    "name": "Collector Center",
@@ -97,9 +97,9 @@
   {
    "name": "DeckSwap",
    "wins": 11,
-   "stock": 60,
-   "rate": 18.333333333333332,
-   "median": 1.1815753643337765,
+   "stock": 59,
+   "rate": 18.64406779661017,
+   "median": 1.176678445229682,
    "top3": 35
   },
   {
@@ -129,9 +129,9 @@
   {
    "name": "Mesa 1",
    "wins": 9,
-   "stock": 48,
-   "rate": 18.75,
-   "median": 1.158295869366154,
+   "stock": 47,
+   "rate": 19.148936170212767,
+   "median": 1.1479773814702043,
    "top3": 26
   },
   {
@@ -156,14 +156,14 @@
    "stock": 48,
    "rate": 16.666666666666664,
    "median": 1.1764492429862161,
-   "top3": 30
+   "top3": 31
   },
   {
    "name": "TCG Family",
    "wins": 8,
-   "stock": 74,
-   "rate": 10.81081081081081,
-   "median": 1.183798657598574,
+   "stock": 73,
+   "rate": 10.95890410958904,
+   "median": 1.1769321302471558,
    "top3": 28
   }
  ],
@@ -227,9 +227,9 @@
   {
    "name": "DeckSwap",
    "wins": 13,
-   "stock": 52,
-   "rate": 25.0,
-   "median": 1.1132824095577307,
+   "stock": 51,
+   "rate": 25.49019607843137,
+   "median": 1.111135807957324,
    "top3": 35
   },
   {
