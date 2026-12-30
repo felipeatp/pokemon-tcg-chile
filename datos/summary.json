@@ -2,23 +2,23 @@
  "fecha": "2026-12-29",
  "direct": {
   "stores_catalog": 60,
-  "stores_in_stock": 56,
-  "rows_sealed": 5831,
-  "direct_rows_total": 12983,
-  "products_with_stock": 731,
-  "products_multi": 254,
+  "stores_in_stock": 57,
+  "rows_sealed": 5832,
+  "direct_rows_total": 12984,
+  "products_with_stock": 759,
+  "products_multi": 283,
   "cc": {
    "cc_n": 71,
-   "cc_wins": 33,
+   "cc_wins": 32,
    "cc_top3": 58,
-   "cc_over10": 21,
-   "cc_over20": 11,
-   "cc_mean": 9.578418432718722,
-   "cc_median": 3.4494653328734026,
-   "cc_saving": 426596,
+   "cc_over10": 24,
+   "cc_over20": 12,
+   "cc_mean": 10.303599529073217,
+   "cc_median": 3.565304372677902,
+   "cc_saving": 447066,
    "cc_sum": 4372300,
-   "best_sum": 3945704,
-   "pct_saving": 9.756787045719639
+   "best_sum": 3925234,
+   "pct_saving": 10.224961690643363
   }
  },
  "cardpulse": {
@@ -26,11 +26,11 @@
   "offers": 6759,
   "refreshed_offers": 3010,
   "changed_price": 300,
-  "changed_stock": 525,
+  "changed_stock": 418,
   "cp_fecha": "2026-12-20",
   "stores": 141,
-  "products_with_stock": 1279,
-  "products_multi": 399,
+  "products_with_stock": 1328,
+  "products_multi": 414,
   "cc": {
    "cc_n": 85,
    "cc_wins": 39,
@@ -47,19 +47,27 @@
  },
  "top_direct": [
   {
+   "name": "Third Impact",
+   "wins": 36,
+   "stock": 84,
+   "rate": 42.857142857142854,
+   "median": 1.0600263969893162,
+   "top3": 57
+  },
+  {
    "name": "HunterCard TCG",
-   "wins": 34,
-   "stock": 93,
-   "rate": 36.55913978494624,
-   "median": 1.1200480192076832,
-   "top3": 65
+   "wins": 33,
+   "stock": 97,
+   "rate": 34.02061855670103,
+   "median": 1.102590407796871,
+   "top3": 68
   },
   {
    "name": "Collector Center",
-   "wins": 33,
+   "wins": 32,
    "stock": 71,
-   "rate": 46.478873239436616,
-   "median": 1.034494653328734,
+   "rate": 45.07042253521127,
+   "median": 1.035653043726779,
    "top3": 58
   },
   {
@@ -72,11 +80,11 @@
   },
   {
    "name": "Sidedeck",
-   "wins": 17,
-   "stock": 37,
-   "rate": 45.94594594594595,
-   "median": 1.0639658848614073,
-   "top3": 27
+   "wins": 18,
+   "stock": 41,
+   "rate": 43.90243902439025,
+   "median": 1.08110300081103,
+   "top3": 31
   },
   {
    "name": "Deck Kingdom",
@@ -87,44 +95,36 @@
    "top3": 29
   },
   {
-   "name": "Stash",
-   "wins": 15,
-   "stock": 110,
-   "rate": 13.636363636363635,
-   "median": 1.2143010215015357,
-   "top3": 50
+   "name": "Updown",
+   "wins": 11,
+   "stock": 55,
+   "rate": 20.0,
+   "median": 1.1250078129883119,
+   "top3": 32
   },
   {
    "name": "DeckSwap",
-   "wins": 12,
+   "wins": 11,
    "stock": 60,
-   "rate": 20.0,
-   "median": 1.1669449081803005,
+   "rate": 18.333333333333332,
+   "median": 1.1815753643337765,
    "top3": 36
   },
   {
-   "name": "Metagaming",
+   "name": "Stash",
    "wins": 11,
+   "stock": 114,
+   "rate": 9.649122807017543,
+   "median": 1.2322387933971386,
+   "top3": 54
+  },
+  {
+   "name": "Metagaming",
+   "wins": 10,
    "stock": 47,
-   "rate": 23.404255319148938,
+   "rate": 21.27659574468085,
    "median": 1.1876172607879925,
    "top3": 25
-  },
-  {
-   "name": "The Way",
-   "wins": 10,
-   "stock": 48,
-   "rate": 20.833333333333336,
-   "median": 1.1764492429862161,
-   "top3": 30
-  },
-  {
-   "name": "Updown",
-   "wins": 10,
-   "stock": 54,
-   "rate": 18.51851851851852,
-   "median": 1.1250195354013828,
-   "top3": 31
   },
   {
    "name": "Terra TCG",
@@ -137,10 +137,18 @@
   {
    "name": "Drawn",
    "wins": 9,
-   "stock": 43,
-   "rate": 20.930232558139537,
-   "median": 1.1112347052280311,
-   "top3": 26
+   "stock": 45,
+   "rate": 20.0,
+   "median": 1.1128426944850836,
+   "top3": 28
+  },
+  {
+   "name": "The Way",
+   "wins": 9,
+   "stock": 48,
+   "rate": 18.75,
+   "median": 1.1764492429862161,
+   "top3": 30
   },
   {
    "name": "Mesa 1",
@@ -148,7 +156,7 @@
    "stock": 48,
    "rate": 18.75,
    "median": 1.158295869366154,
-   "top3": 28
+   "top3": 27
   },
   {
    "name": "Geekers",
@@ -157,24 +165,16 @@
    "rate": 47.05882352941176,
    "median": 1.000250062515629,
    "top3": 11
-  },
-  {
-   "name": "Moiijuegos",
-   "wins": 7,
-   "stock": 56,
-   "rate": 12.5,
-   "median": 1.2210647394148992,
-   "top3": 24
   }
  ],
  "top_cp": [
   {
    "name": "TCG Match Sellados",
-   "wins": 50,
-   "stock": 87,
-   "rate": 57.47126436781609,
+   "wins": 52,
+   "stock": 89,
+   "rate": 58.42696629213483,
    "median": 1.0,
-   "top3": 81
+   "top3": 82
   },
   {
    "name": "Collector Center",
@@ -186,33 +186,41 @@
   },
   {
    "name": "El Panteón",
-   "wins": 31,
-   "stock": 54,
-   "rate": 57.407407407407405,
+   "wins": 29,
+   "stock": 55,
+   "rate": 52.72727272727272,
    "median": 1.0,
-   "top3": 49
+   "top3": 50
   },
   {
    "name": "Bigbang",
-   "wins": 30,
+   "wins": 29,
    "stock": 61,
-   "rate": 49.18032786885246,
+   "rate": 47.540983606557376,
    "median": 1.0250062515628908,
-   "top3": 44
+   "top3": 42
+  },
+  {
+   "name": "Third Impact",
+   "wins": 23,
+   "stock": 84,
+   "rate": 27.380952380952383,
+   "median": 1.207599867385325,
+   "top3": 48
   },
   {
    "name": "Drawn",
    "wins": 16,
-   "stock": 53,
-   "rate": 30.18867924528302,
-   "median": 1.1182460270747498,
-   "top3": 33
+   "stock": 54,
+   "rate": 29.629629629629626,
+   "median": 1.1216621004667058,
+   "top3": 34
   },
   {
    "name": "Deck Kingdom",
-   "wins": 14,
+   "wins": 13,
    "stock": 41,
-   "rate": 34.146341463414636,
+   "rate": 31.70731707317073,
    "median": 1.0444543231829295,
    "top3": 27
   },
@@ -222,7 +230,7 @@
    "stock": 52,
    "rate": 25.0,
    "median": 1.1132824095577307,
-   "top3": 36
+   "top3": 35
   },
   {
    "name": "HunterCard TCG",
@@ -230,15 +238,7 @@
    "stock": 58,
    "rate": 22.413793103448278,
    "median": 1.2183552504162232,
-   "top3": 35
-  },
-  {
-   "name": "The Way",
-   "wins": 11,
-   "stock": 43,
-   "rate": 25.581395348837212,
-   "median": 1.1200480192076832,
-   "top3": 26
+   "top3": 34
   },
   {
    "name": "Updown",
@@ -251,10 +251,10 @@
   {
    "name": "Sidedeck",
    "wins": 10,
-   "stock": 29,
-   "rate": 34.48275862068966,
-   "median": 1.1309954751131222,
-   "top3": 19
+   "stock": 30,
+   "rate": 33.33333333333333,
+   "median": 1.1210738768674169,
+   "top3": 20
   },
   {
    "name": "Aogeekstore",
@@ -270,14 +270,14 @@
    "stock": 46,
    "rate": 19.565217391304348,
    "median": 1.1621037287607519,
-   "top3": 21
+   "top3": 20
   },
   {
    "name": "Charizstore",
    "wins": 9,
    "stock": 65,
    "rate": 13.846153846153847,
-   "median": 1.2501041753479456,
+   "median": 1.250446588067167,
    "top3": 24
   },
   {

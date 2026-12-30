@@ -1,48 +1,48 @@
 # Pokémon TCG sellado en Chile — informe de precios (29-dic-2026)
 
-- Scrapeo directo: **60 tiendas chilenas**, 5,831 publicaciones selladas clasificadas, **254 productos con ≥2 tiendas con stock**.
+- Scrapeo directo: **60 tiendas chilenas**, 5,832 publicaciones selladas clasificadas, **283 productos con ≥2 tiendas con stock**.
 - Comparador CardPulse: 1,694 productos unificados, 141 tiendas (base del 2026-12-20), 3,010 ofertas refrescadas con scrapeo directo.
 - Precios en CLP, con stock, sin envío. Preventas incluidas (~1–2%). Excluidas tiendas no chilenas: Pokemillon, OnlyChases (EUR); KantoCards, ScorpionShop (MXN).
 
 ## Resumen
 
-Productos con ≥2 tiendas con stock: **254**; productos sellados con stock: 731; tiendas activas: 56.
+Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 759; tiendas activas: 57.
 
 ## Tiendas que más veces tienen el precio más bajo (scrapeo directo)
 
 | # | Tienda | Productos comparados | Veces más barata | Tasa | Mediana vs mejor |
 |---|---|---:|---:|---:|---:|
-| 1 | HunterCard TCG | 93 | 34 | 37% | 1.12 |
-| 2 | Collector Center | 71 | 33 | 46% | 1.03 |
-| 3 | Bigbang | 65 | 26 | 40% | 1.09 |
-| 4 | Sidedeck | 37 | 17 | 46% | 1.06 |
-| 5 | Deck Kingdom | 45 | 17 | 38% | 1.03 |
-| 6 | Stash | 110 | 15 | 14% | 1.21 |
-| 7 | DeckSwap | 60 | 12 | 20% | 1.17 |
-| 8 | Metagaming | 47 | 11 | 23% | 1.19 |
-| 9 | The Way | 48 | 10 | 21% | 1.18 |
-| 10 | Updown | 54 | 10 | 19% | 1.13 |
+| 1 | Third Impact | 84 | 36 | 43% | 1.06 |
+| 2 | HunterCard TCG | 97 | 33 | 34% | 1.10 |
+| 3 | Collector Center | 71 | 32 | 45% | 1.04 |
+| 4 | Bigbang | 65 | 26 | 40% | 1.09 |
+| 5 | Sidedeck | 41 | 18 | 44% | 1.08 |
+| 6 | Deck Kingdom | 45 | 17 | 38% | 1.03 |
+| 7 | Updown | 55 | 11 | 20% | 1.13 |
+| 8 | DeckSwap | 60 | 11 | 18% | 1.18 |
+| 9 | Stash | 114 | 11 | 10% | 1.23 |
+| 10 | Metagaming | 47 | 10 | 21% | 1.19 |
 | 11 | Terra TCG | 41 | 9 | 22% | 1.18 |
-| 12 | Drawn | 43 | 9 | 21% | 1.11 |
-| 13 | Mesa 1 | 48 | 9 | 19% | 1.16 |
-| 14 | Geekers | 17 | 8 | 47% | 1.00 |
-| 15 | Moiijuegos | 56 | 7 | 12% | 1.22 |
+| 12 | Drawn | 45 | 9 | 20% | 1.11 |
+| 13 | The Way | 48 | 9 | 19% | 1.18 |
+| 14 | Mesa 1 | 48 | 9 | 19% | 1.16 |
+| 15 | Geekers | 17 | 8 | 47% | 1.00 |
 
 ## Tiendas que más veces tienen el precio más bajo (CardPulse, 141 tiendas)
 
 | # | Tienda | Productos comparados | Veces más barata | Tasa |
 |---|---|---:|---:|---:|
-| 1 | TCG Match Sellados | 87 | 50 | 57% |
+| 1 | TCG Match Sellados | 89 | 52 | 58% |
 | 2 | Collector Center | 85 | 39 | 46% |
-| 3 | El Panteón | 54 | 31 | 57% |
-| 4 | Bigbang | 61 | 30 | 49% |
-| 5 | Drawn | 53 | 16 | 30% |
-| 6 | Deck Kingdom | 41 | 14 | 34% |
-| 7 | DeckSwap | 52 | 13 | 25% |
-| 8 | HunterCard TCG | 58 | 13 | 22% |
-| 9 | The Way | 43 | 11 | 26% |
+| 3 | El Panteón | 55 | 29 | 53% |
+| 4 | Bigbang | 61 | 29 | 48% |
+| 5 | Third Impact | 84 | 23 | 27% |
+| 6 | Drawn | 54 | 16 | 30% |
+| 7 | Deck Kingdom | 41 | 13 | 32% |
+| 8 | DeckSwap | 52 | 13 | 25% |
+| 9 | HunterCard TCG | 58 | 13 | 22% |
 | 10 | Updown | 53 | 11 | 21% |
-| 11 | Sidedeck | 29 | 10 | 34% |
+| 11 | Sidedeck | 30 | 10 | 33% |
 | 12 | Aogeekstore | 28 | 9 | 32% |
 | 13 | Moiijuegos | 46 | 9 | 20% |
 | 14 | Charizstore | 65 | 9 | 14% |
@@ -52,9 +52,9 @@ Productos con ≥2 tiendas con stock: **254**; productos sellados con stock: 731
 
 | Tipo | Productos comparables | CC más barato | Sobreprecio mediano | Sobreprecio promedio |
 |---|---:|---:|---:|---:|
-| Collection | 14 | 8 | 0.0% | 6.3% |
+| Collection | 14 | 8 | 0.0% | 8.2% |
 | Booster Box | 9 | 2 | 6.3% | 16.0% |
-| Tin | 9 | 8 | 0.0% | 0.9% |
+| Tin | 9 | 7 | 0.0% | 3.7% |
 | Booster Bundle | 8 | 2 | 3.5% | 8.3% |
 | Battle Deck | 8 | 4 | 5.0% | 11.0% |
 | Elite Trainer Box | 6 | 3 | 1.9% | 4.3% |
@@ -78,17 +78,17 @@ Productos con ≥2 tiendas con stock: **254**; productos sellados con stock: 731
 | Delta Reign Booster Box Inglés (36 Sobres) | $229.990 | $169.990 | DeckSwap | +35% |
 | Delta Reign Booster Pack Inglés | $5.990 | $4.490 | Sidedeck | +33% |
 | [PREVENTA ENERO 2027] POKEMON TCG DECK CRAFTER'S COLLECTION ENGLISH | $19.990 | $14.990 | Samuraitcg | +33% |
+| Pokémon: White Flare Binder Collection — INGLES | $79.990 | $60.000 | Third Impact | +33% |
 | Mega Lucario ex League Battle Deck INGLÉS | $29.990 | $22.990 | Bigbang | +30% |
 | Pokemon TCG 30th celebration- Ultra Premium Collection Español ESPEON | $299.990 | $249.990 | Tecitogames | +20% |
 | Delta Reign Elite Trainer Box Inglés | $64.990 | $54.990 | DeckSwap | +18% |
 | POKEMON TCG – 30 Aniversario – Binder Collection | $52.490 | $45.000 | Spells TCG | +17% |
+| Pokémon: Slashing Legends Tin — ESPAÑOL, Koraidon ex | $27.990 | $24.000 | Third Impact | +17% |
+| Pokémon: Slashing Legends Tin — ESPAÑOL, Zacian ex | $27.990 | $24.000 | Third Impact | +17% |
 | Pokémon 30th Celebration Ditto Premium Collection — Español Latino | $63.990 | $54.900 | Moiijuegos | +17% |
 | Pokémon TCG: Pitch Black Booster Box – Español [REMATE NAVIDEÑO] | $159.990 | $139.990 | HunterCard TCG | +14% |
 | Pokémon TCG: Chaos Rising – Booster Box – Español [REMATE NAVIDEÑO] | $159.990 | $139.990 | HunterCard TCG | +14% |
 | Pokemon TCG: 30th Celebration - Ultra Premium Collection (Umbreon)(Español) | $319.990 | $279.990 | Magic4ever | +14% |
-| Pokémon TCG: Chaos Rising – Booster Bundle – Español [REMATE NAVIDEÑO] | $26.990 | $23.990 | HunterCard TCG | +13% |
-| Pokemon TCG: 30th Celebration Figure Collection – Español (Mew) [REMATE NAVIDEÑO] | $44.990 | $39.990 | HunterCard TCG | +13% |
-| Pokémon 30th Celebration Battle Deck—Espeon ex — Inglés | $32.990 | $29.900 | Moiijuegos | +10% |
 
 ## Donde Collector Center sí es la mejor opción (ejemplos)
 
@@ -98,7 +98,7 @@ Productos con ≥2 tiendas con stock: **254**; productos sellados con stock: 731
 | Mega Evolution Perfect Order - Booster Box - Español | $159.990 | $165.000 | TCG Family |
 | Scarlet & Violet: Prismatic Evolutions Super Premium Collection - Ingles | $139.990 | $144.990 | DeckSwap |
 | Mega Evolution Chaos Rising - Elite Trainer Box - Ingles | $52.490 | $60.000 | Spells TCG |
-| Mega Evolution Chaos Rising - Elite Trainer Box - Español | $50.490 | $59.990 | DeckSwap |
+| Mega Evolution Chaos Rising - Elite Trainer Box - Español | $50.490 | $59.000 | Third Impact |
 | Mega Evolution Perfect Order - Elite Trainer Box - Ingles | $49.990 | $50.990 | Deck Kingdom |
 | Mega Evolution: Ascended Heroes - First Partners Deluxe Pin Collection – Ingles | $49.990 | $54.900 | Moiijuegos |
 | Scarlet & Violet – Black Bolt – Binder Collection – Español | $39.990 | $40.000 | Geekers |
@@ -119,5 +119,5 @@ Productos con ≥2 tiendas con stock: **254**; productos sellados con stock: 731
 ## Metodología
 
 - Scrapeo directo de todas las páginas de catálogo de cada tienda (WooCommerce Store API, Shopify products.json, HTML/JSON-LD), con clasificación por reglas de tipo/set/idioma y agrupación canónica; solo comparaciones con ≥2 tiendas con stock.
-- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,010 ofertas cotejadas, 300 precios y 525 estados de stock corregidos con el dato directo.
+- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,010 ofertas cotejadas, 300 precios y 418 estados de stock corregidos con el dato directo.
 - Verificación en vivo (2026-12-20): se revisaron los 1,766 links únicos del informe; 231 estaban sin stock y se corrigieron, 2 estaban muertos y se eliminaron, y 365 URLs de tiendas Bsale se reescribieron a la ficha real del producto. 5,296 publicaciones verificadas en vivo.
