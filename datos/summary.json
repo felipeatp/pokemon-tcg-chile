@@ -3,10 +3,10 @@
  "direct": {
   "stores_catalog": 63,
   "stores_in_stock": 60,
-  "rows_sealed": 5875,
-  "direct_rows_total": 13078,
+  "rows_sealed": 5872,
+  "direct_rows_total": 13075,
   "products_with_stock": 764,
-  "products_multi": 285,
+  "products_multi": 283,
   "cc": {
    "cc_n": 71,
    "cc_wins": 28,
@@ -26,10 +26,10 @@
   "offers": 6759,
   "refreshed_offers": 3012,
   "changed_price": 321,
-  "changed_stock": 431,
+  "changed_stock": 432,
   "cp_fecha": "2026-12-20",
   "stores": 141,
-  "products_with_stock": 1329,
+  "products_with_stock": 1328,
   "products_multi": 414,
   "cc": {
    "cc_n": 85,
@@ -56,11 +56,11 @@
   },
   {
    "name": "HunterCard TCG",
-   "wins": 34,
-   "stock": 94,
-   "rate": 36.17021276595745,
-   "median": 1.1000266742244746,
-   "top3": 65
+   "wins": 33,
+   "stock": 93,
+   "rate": 35.483870967741936,
+   "median": 1.1000333444481494,
+   "top3": 64
   },
   {
    "name": "Collector Center",
@@ -161,10 +161,10 @@
   {
    "name": "TCG Family",
    "wins": 8,
-   "stock": 75,
-   "rate": 10.666666666666668,
-   "median": 1.2224938875305624,
-   "top3": 29
+   "stock": 74,
+   "rate": 10.81081081081081,
+   "median": 1.2204486167967414,
+   "top3": 28
   }
  ],
  "top_cp": [
