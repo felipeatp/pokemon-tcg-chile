@@ -3,9 +3,9 @@
  "direct": {
   "stores_catalog": 63,
   "stores_in_stock": 60,
-  "rows_sealed": 5905,
-  "direct_rows_total": 13117,
-  "products_with_stock": 769,
+  "rows_sealed": 5873,
+  "direct_rows_total": 13076,
+  "products_with_stock": 763,
   "products_multi": 285,
   "cc": {
    "cc_n": 71,
@@ -24,12 +24,12 @@
  "cardpulse": {
   "products": 1694,
   "offers": 6759,
-  "refreshed_offers": 3021,
-  "changed_price": 315,
-  "changed_stock": 430,
+  "refreshed_offers": 3013,
+  "changed_price": 317,
+  "changed_stock": 432,
   "cp_fecha": "2026-12-20",
   "stores": 141,
-  "products_with_stock": 1324,
+  "products_with_stock": 1323,
   "products_multi": 414,
   "cc": {
    "cc_n": 85,
@@ -60,7 +60,7 @@
    "stock": 93,
    "rate": 33.33333333333333,
    "median": 1.102590407796871,
-   "top3": 64
+   "top3": 63
   },
   {
    "name": "Collector Center",
@@ -72,9 +72,9 @@
   },
   {
    "name": "Bigbang",
-   "wins": 26,
+   "wins": 25,
    "stock": 65,
-   "rate": 40.0,
+   "rate": 38.46153846153847,
    "median": 1.0910746812386156,
    "top3": 44
   },
@@ -92,7 +92,7 @@
    "stock": 45,
    "rate": 37.77777777777778,
    "median": 1.034494653328734,
-   "top3": 28
+   "top3": 29
   },
   {
    "name": "DeckSwap",
@@ -127,44 +127,44 @@
    "top3": 25
   },
   {
-   "name": "Mesa 1",
+   "name": "Updown",
    "wins": 9,
-   "stock": 47,
-   "rate": 19.148936170212767,
-   "median": 1.1479773814702043,
-   "top3": 26
+   "stock": 57,
+   "rate": 15.789473684210526,
+   "median": 1.1400280056011203,
+   "top3": 33
   },
   {
    "name": "Geekers",
    "wins": 8,
-   "stock": 17,
-   "rate": 47.05882352941176,
-   "median": 1.000250062515629,
-   "top3": 11
+   "stock": 18,
+   "rate": 44.44444444444444,
+   "median": 1.0274027181099694,
+   "top3": 12
   },
   {
-   "name": "The Way",
+   "name": "Mesa 1",
    "wins": 8,
-   "stock": 48,
-   "rate": 16.666666666666664,
-   "median": 1.1764492429862161,
-   "top3": 30
-  },
-  {
-   "name": "Updown",
-   "wins": 8,
-   "stock": 55,
-   "rate": 14.545454545454545,
-   "median": 1.1400280056011203,
-   "top3": 32
+   "stock": 47,
+   "rate": 17.02127659574468,
+   "median": 1.1479773814702043,
+   "top3": 26
   },
   {
    "name": "Moiijuegos",
    "wins": 8,
    "stock": 57,
    "rate": 14.035087719298245,
-   "median": 1.247811952988247,
-   "top3": 22
+   "median": 1.2560207484253427,
+   "top3": 21
+  },
+  {
+   "name": "TCG Family",
+   "wins": 8,
+   "stock": 74,
+   "rate": 10.81081081081081,
+   "median": 1.2045342655064561,
+   "top3": 29
   }
  ],
  "top_cp": [
@@ -213,7 +213,7 @@
    "wins": 16,
    "stock": 54,
    "rate": 29.629629629629626,
-   "median": 1.1216621004667058,
+   "median": 1.1327268391665655,
    "top3": 34
   },
   {
@@ -233,6 +233,14 @@
    "top3": 36
   },
   {
+   "name": "Updown",
+   "wins": 12,
+   "stock": 55,
+   "rate": 21.818181818181817,
+   "median": 1.1250390747108472,
+   "top3": 34
+  },
+  {
    "name": "HunterCard TCG",
    "wins": 12,
    "stock": 56,
@@ -241,20 +249,12 @@
    "top3": 33
   },
   {
-   "name": "Updown",
-   "wins": 11,
-   "stock": 53,
-   "rate": 20.754716981132077,
-   "median": 1.1250390747108472,
-   "top3": 32
-  },
-  {
    "name": "Sidedeck",
    "wins": 10,
    "stock": 30,
    "rate": 33.33333333333333,
    "median": 1.1210738768674169,
-   "top3": 20
+   "top3": 19
   },
   {
    "name": "Aogeekstore",
@@ -262,6 +262,14 @@
    "stock": 28,
    "rate": 32.142857142857146,
    "median": 1.0682545503823295,
+   "top3": 20
+  },
+  {
+   "name": "Geekers",
+   "wins": 9,
+   "stock": 30,
+   "rate": 30.0,
+   "median": 1.0784923434552736,
    "top3": 21
   },
   {
@@ -270,7 +278,7 @@
    "stock": 44,
    "rate": 20.454545454545457,
    "median": 1.1512052164550606,
-   "top3": 20
+   "top3": 19
   },
   {
    "name": "Charizstore",
@@ -279,14 +287,6 @@
    "rate": 13.846153846153847,
    "median": 1.250446588067167,
    "top3": 24
-  },
-  {
-   "name": "Geekers",
-   "wins": 8,
-   "stock": 26,
-   "rate": 30.76923076923077,
-   "median": 1.0657540239048675,
-   "top3": 18
   }
  ]
 }

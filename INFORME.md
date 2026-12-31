@@ -1,12 +1,12 @@
 # Pokémon TCG sellado en Chile — qué comprar y a qué precio (31-dic-2026)
 
-769 productos con stock en 60 tiendas. Precios CLP publicados, sin envío.
+763 productos con stock en 60 tiendas. Precios CLP publicados, sin envío.
 
 ## Ofertas destacadas (mejor precio ≥8% bajo la mediana, 3+ tiendas)
 
 - **Pokémon: Llamaradas Fantasmales Caja de Sobres de Refuerzo** — $200.000 en Third Impact (mediana $389.900, -49%, 3 tiendas)
 - **Delta Reign Booster Pack Español** — $3.490 en Sidedeck (mediana $5.990, -42%, 22 tiendas)
-- **Pokemon TCG: Delta Reign Build & Battle – Español [REMATE NAVIDEÑO]** — $17.990 en HunterCard TCG (mediana $29.990, -40%, 11 tiendas)
+- **Pokemon TCG: Delta Reign Build & Battle – Español [REMATE NAVIDEÑO]** — $17.990 en HunterCard TCG (mediana $29.990, -40%, 12 tiendas)
 - **Perfect Order 3-Pack Blister ESPAÑOL** — $11.990 en Bigbang (mediana $19.495, -38%, 4 tiendas)
 - **First Partner Illustration Collection Series 3 (Q3 2026) INGLÉS** — $24.990 en Bigbang (mediana $39.990, -38%, 9 tiendas)
 - **Chaos Rising Build & Battle Box INGLÉS** — $18.990 en Bigbang (mediana $29.990, -37%, 3 tiendas)
@@ -38,23 +38,23 @@ MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.022. Sobreprecio = precio m
 | Tipo | Productos | Mediana vs oficial | Rango típico (p25–p75) |
 |---|---|---|---|
 | Premium Collection | 3 | +62% | +34% a +71% |
-| Tin | 5 | +60% | +56% a +60% |
+| Tin | 3 | +51% | +51% a +56% |
 | Collection | 67 | +47% | +33% a +76% |
 | Battle Deck | 8 | +47% | +46% a +96% |
 | Display | 6 | +44% | −16% a +164% |
 | Booster Pack | 49 | +42% | +20% a +118% |
-| Ultra Premium Collection | 10 | +40% | +20% a +52% |
+| Ultra Premium Collection | 10 | +40% | +14% a +52% |
 | Mini Tin | 35 | +37% | +27% a +96% |
 | Booster Bundle | 43 | +34% | +13% a +82% |
 | Booster Box | 45 | +27% | +9% a +121% |
 | Elite Trainer Box | 41 | +25% | +12% a +96% |
-| Blister | 33 | +19% | +5% a +47% |
+| Blister | 32 | +19% | +5% a +54% |
 | Build & Battle | 26 | +11% | −2% a +33% |
 | Case | 29 | +9% | +1% a +32% |
 
-Mediana de todos los productos con referencia: **+34%** sobre el precio oficial.
+Mediana de todos los productos con referencia: **+33%** sobre el precio oficial.
 
-Tabla completa: 769 productos en informe/productos.html.
+Tabla completa: 763 productos en informe/productos.html.
 
 Fuentes de EV: TCGplayer (tasas de pull), RareTracker (EV por sobre), ThePriceDex/TCGROI (Prismatic Evolutions).
 Se excluye 30th Celebration por su tasa de SIR atípica (1/21).
