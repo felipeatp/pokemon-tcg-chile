@@ -26,8 +26,8 @@
 | Phantasmal Flames | 1/80 | Mega Charizard X ex SIR (US$534.44) | US$2.49 | Booster Box ES — Sidedeck ($194.990) | $5.416 | 47% |
 | Prismatic Evolutions | 1/45 | Umbreon ex SIR (US$1011.54) | US$3.29 | Booster Bundle EN — Deck Kingdom ($44.990) | $7.498 | 45% |
 | Pitch Black | 1/80 | Mega Darkrai ex SIR (US$135.93) | US$1.27 | Booster Box ES — HunterCard TCG ($139.990) | $3.889 | 33% |
+| Destined Rivals | 1/94 | Team Rocket's Mewtwo ex SIR (US$—) | US$1.90 | Booster Box ES — HunterCard TCG ($209.990) | $5.833 | 33% |
 | Perfect Order | 1/81 | Meowth ex SIR (US$78.52) | US$1.25 | Booster Bundle ES — Collector Center ($25.490) | $4.248 | 30% |
-| Destined Rivals | 1/94 | Team Rocket's Mewtwo ex SIR (US$—) | US$1.90 | Booster Box EN — DeckSwap ($249.990) | $6.944 | 28% |
 | Chaos Rising | 1/83 | Mega Greninja ex SIR (US$117.66) | US$1.07 | Booster Bundle EN — Bigbang ($24.990) | $4.165 | 26% |
 | Journey Together | 1/86 | Lillie's Clefairy ex SIR (US$—) | US$1.23 | Booster Box EN — HunterCard TCG ($174.990) | $4.861 | 26% |
 
