@@ -6,17 +6,17 @@
 
 ## Resumen
 
-Productos con ≥2 tiendas con stock: **286**; productos sellados con stock: 765; tiendas activas: 60.
+Productos con ≥2 tiendas con stock: **286**; productos sellados con stock: 766; tiendas activas: 60.
 
 ## Tiendas que más veces tienen el precio más bajo (scrapeo directo)
 
 | # | Tienda | Productos comparados | Veces más barata | Tasa | Mediana vs mejor |
 |---|---|---:|---:|---:|---:|
-| 1 | Third Impact | 84 | 35 | 42% | 1.07 |
+| 1 | Third Impact | 85 | 34 | 40% | 1.07 |
 | 2 | HunterCard TCG | 96 | 34 | 35% | 1.10 |
 | 3 | Collector Center | 71 | 28 | 39% | 1.05 |
 | 4 | Bigbang | 65 | 25 | 38% | 1.09 |
-| 5 | Sidedeck | 41 | 18 | 44% | 1.08 |
+| 5 | Sidedeck | 41 | 19 | 46% | 1.06 |
 | 6 | Deck Kingdom | 45 | 17 | 38% | 1.03 |
 | 7 | DeckSwap | 63 | 12 | 19% | 1.17 |
 | 8 | Metagaming | 47 | 10 | 21% | 1.20 |
@@ -36,7 +36,7 @@ Productos con ≥2 tiendas con stock: **286**; productos sellados con stock: 765
 | 2 | Collector Center | 85 | 39 | 46% |
 | 3 | El Panteón | 55 | 29 | 53% |
 | 4 | Bigbang | 61 | 29 | 48% |
-| 5 | Third Impact | 84 | 23 | 27% |
+| 5 | Third Impact | 86 | 23 | 27% |
 | 6 | Drawn | 54 | 16 | 30% |
 | 7 | Deck Kingdom | 41 | 13 | 32% |
 | 8 | DeckSwap | 54 | 13 | 24% |
@@ -119,5 +119,5 @@ Productos con ≥2 tiendas con stock: **286**; productos sellados con stock: 765
 ## Metodología
 
 - Scrapeo directo de todas las páginas de catálogo de cada tienda (WooCommerce Store API, Shopify products.json, HTML/JSON-LD), con clasificación por reglas de tipo/set/idioma y agrupación canónica; solo comparaciones con ≥2 tiendas con stock.
-- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,013 ofertas cotejadas, 318 precios y 426 estados de stock corregidos con el dato directo.
+- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,013 ofertas cotejadas, 321 precios y 431 estados de stock corregidos con el dato directo.
 - Verificación en vivo (2026-12-20): se revisaron los 1,766 links únicos del informe; 231 estaban sin stock y se corrigieron, 2 estaban muertos y se eliminaron, y 365 URLs de tiendas Bsale se reescribieron a la ficha real del producto. 5,296 publicaciones verificadas en vivo.

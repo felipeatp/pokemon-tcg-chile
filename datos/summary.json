@@ -5,7 +5,7 @@
   "stores_in_stock": 60,
   "rows_sealed": 5879,
   "direct_rows_total": 13082,
-  "products_with_stock": 765,
+  "products_with_stock": 766,
   "products_multi": 286,
   "cc": {
    "cc_n": 71,
@@ -25,11 +25,11 @@
   "products": 1694,
   "offers": 6759,
   "refreshed_offers": 3013,
-  "changed_price": 318,
-  "changed_stock": 426,
+  "changed_price": 321,
+  "changed_stock": 431,
   "cp_fecha": "2026-12-20",
   "stores": 141,
-  "products_with_stock": 1328,
+  "products_with_stock": 1329,
   "products_multi": 414,
   "cc": {
    "cc_n": 85,
@@ -48,10 +48,10 @@
  "top_direct": [
   {
    "name": "Third Impact",
-   "wins": 35,
-   "stock": 84,
-   "rate": 41.66666666666667,
-   "median": 1.0660173160173159,
+   "wins": 34,
+   "stock": 85,
+   "rate": 40.0,
+   "median": 1.0716199321307376,
    "top3": 57
   },
   {
@@ -80,10 +80,10 @@
   },
   {
    "name": "Sidedeck",
-   "wins": 18,
+   "wins": 19,
    "stock": 41,
-   "rate": 43.90243902439025,
-   "median": 1.08110300081103,
+   "rate": 46.34146341463415,
+   "median": 1.0639658848614073,
    "top3": 31
   },
   {
@@ -203,9 +203,9 @@
   {
    "name": "Third Impact",
    "wins": 23,
-   "stock": 84,
-   "rate": 27.380952380952383,
-   "median": 1.207599867385325,
+   "stock": 86,
+   "rate": 26.744186046511626,
+   "median": 1.21616806150235,
    "top3": 47
   },
   {
