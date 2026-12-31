@@ -1,6 +1,6 @@
 # Pokémon TCG sellado en Chile — qué comprar y a qué precio (31-dic-2026)
 
-763 productos con stock en 60 tiendas. Precios CLP publicados, sin envío.
+765 productos con stock en 60 tiendas. Precios CLP publicados, sin envío.
 
 ## Ofertas destacadas (mejor precio ≥8% bajo la mediana, 3+ tiendas)
 
@@ -28,7 +28,7 @@
 | Pitch Black | 1/80 | Mega Darkrai ex SIR (US$135.93) | US$1.27 | Booster Box ES — HunterCard TCG ($139.990) | $3.889 | 33% |
 | Destined Rivals | 1/94 | Team Rocket's Mewtwo ex SIR (US$—) | US$1.90 | Booster Box ES — HunterCard TCG ($209.990) | $5.833 | 33% |
 | Perfect Order | 1/81 | Meowth ex SIR (US$78.52) | US$1.25 | Booster Bundle ES — Collector Center ($25.490) | $4.248 | 30% |
-| Chaos Rising | 1/83 | Mega Greninja ex SIR (US$117.66) | US$1.07 | Booster Bundle EN — Bigbang ($24.990) | $4.165 | 26% |
+| Chaos Rising | 1/83 | Mega Greninja ex SIR (US$117.66) | US$1.07 | Booster Box ES — HunterCard TCG ($139.990) | $3.889 | 28% |
 | Journey Together | 1/86 | Lillie's Clefairy ex SIR (US$—) | US$1.23 | Booster Box EN — HunterCard TCG ($174.990) | $4.861 | 26% |
 
 ## Precio de lanzamiento (MSRP EE.UU.) vs mercado
@@ -41,20 +41,20 @@ MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.022. Sobreprecio = precio m
 | Tin | 3 | +51% | +51% a +56% |
 | Collection | 67 | +47% | +33% a +76% |
 | Battle Deck | 8 | +47% | +46% a +96% |
-| Display | 6 | +44% | −16% a +164% |
 | Booster Pack | 49 | +42% | +20% a +118% |
 | Ultra Premium Collection | 10 | +40% | +14% a +52% |
 | Mini Tin | 35 | +37% | +27% a +96% |
 | Booster Bundle | 43 | +34% | +13% a +82% |
 | Booster Box | 45 | +27% | +9% a +121% |
-| Elite Trainer Box | 41 | +25% | +12% a +96% |
+| Elite Trainer Box | 42 | +26% | +12% a +96% |
 | Blister | 32 | +19% | +5% a +54% |
+| Display | 7 | +17% | −16% a +164% |
 | Build & Battle | 26 | +11% | −2% a +33% |
 | Case | 29 | +9% | +1% a +32% |
 
 Mediana de todos los productos con referencia: **+33%** sobre el precio oficial.
 
-Tabla completa: 763 productos en informe/productos.html.
+Tabla completa: 765 productos en informe/productos.html.
 
 Fuentes de EV: TCGplayer (tasas de pull), RareTracker (EV por sobre), ThePriceDex/TCGROI (Prismatic Evolutions).
 Se excluye 30th Celebration por su tasa de SIR atípica (1/21).
