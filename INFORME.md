@@ -27,8 +27,8 @@
 | Prismatic Evolutions | 1/45 | Umbreon ex SIR (US$1011.54) | US$3.29 | Booster Bundle EN — Deck Kingdom ($44.990) | $7.498 | 45% |
 | Pitch Black | 1/80 | Mega Darkrai ex SIR (US$135.93) | US$1.27 | Booster Box ES — HunterCard TCG ($139.990) | $3.889 | 33% |
 | Perfect Order | 1/81 | Meowth ex SIR (US$78.52) | US$1.25 | Booster Bundle ES — Collector Center ($25.490) | $4.248 | 30% |
-| Chaos Rising | 1/83 | Mega Greninja ex SIR (US$117.66) | US$1.07 | Booster Box ES — HunterCard TCG ($139.990) | $3.889 | 28% |
 | Destined Rivals | 1/94 | Team Rocket's Mewtwo ex SIR (US$—) | US$1.90 | Booster Box EN — DeckSwap ($249.990) | $6.944 | 28% |
+| Chaos Rising | 1/83 | Mega Greninja ex SIR (US$117.66) | US$1.07 | Booster Bundle ES — HunterCard TCG ($23.990) | $3.998 | 27% |
 | Journey Together | 1/86 | Lillie's Clefairy ex SIR (US$—) | US$1.23 | Booster Box EN — HunterCard TCG ($174.990) | $4.861 | 26% |
 
 ## Precio de lanzamiento (MSRP EE.UU.) vs mercado

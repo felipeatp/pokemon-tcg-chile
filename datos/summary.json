@@ -3,22 +3,22 @@
  "direct": {
   "stores_catalog": 63,
   "stores_in_stock": 60,
-  "rows_sealed": 5902,
-  "direct_rows_total": 13114,
+  "rows_sealed": 5903,
+  "direct_rows_total": 13115,
   "products_with_stock": 769,
   "products_multi": 283,
   "cc": {
    "cc_n": 71,
    "cc_wins": 28,
-   "cc_top3": 55,
-   "cc_over10": 25,
+   "cc_top3": 56,
+   "cc_over10": 24,
    "cc_over20": 13,
-   "cc_mean": 11.379502279215819,
-   "cc_median": 5.001250312578143,
-   "cc_saving": 558066,
+   "cc_mean": 11.242723795860282,
+   "cc_median": 4.575462448526046,
+   "cc_saving": 545066,
    "cc_sum": 4372300,
-   "best_sum": 3814234,
-   "pct_saving": 12.763671294284473
+   "best_sum": 3827234,
+   "pct_saving": 12.466344944308483
   }
  },
  "cardpulse": {
@@ -26,10 +26,10 @@
   "offers": 6759,
   "refreshed_offers": 3021,
   "changed_price": 315,
-  "changed_stock": 427,
+  "changed_stock": 429,
   "cp_fecha": "2026-12-20",
   "stores": 141,
-  "products_with_stock": 1326,
+  "products_with_stock": 1325,
   "products_multi": 414,
   "cc": {
    "cc_n": 85,
@@ -56,19 +56,19 @@
   },
   {
    "name": "HunterCard TCG",
-   "wins": 32,
-   "stock": 94,
-   "rate": 34.04255319148936,
-   "median": 1.101395404299237,
-   "top3": 65
+   "wins": 31,
+   "stock": 93,
+   "rate": 33.33333333333333,
+   "median": 1.102590407796871,
+   "top3": 64
   },
   {
    "name": "Collector Center",
    "wins": 28,
    "stock": 71,
    "rate": 39.436619718309856,
-   "median": 1.0500125031257814,
-   "top3": 55
+   "median": 1.0457546244852605,
+   "top3": 56
   },
   {
    "name": "Bigbang",
@@ -104,9 +104,9 @@
   },
   {
    "name": "Metagaming",
-   "wins": 10,
+   "wins": 11,
    "stock": 47,
-   "rate": 21.27659574468085,
+   "rate": 23.404255319148938,
    "median": 1.2004008016032064,
    "top3": 25
   },
@@ -115,7 +115,7 @@
    "wins": 9,
    "stock": 41,
    "rate": 21.951219512195124,
-   "median": 1.198,
+   "median": 1.178551014575593,
    "top3": 20
   },
   {
@@ -155,8 +155,8 @@
    "wins": 8,
    "stock": 55,
    "rate": 14.545454545454545,
-   "median": 1.1428673476676905,
-   "top3": 31
+   "median": 1.1400280056011203,
+   "top3": 32
   },
   {
    "name": "Moiijuegos",
