@@ -1,25 +1,25 @@
-# Pokémon TCG sellado en Chile — informe de precios (30-dic-2026)
+# Pokémon TCG sellado en Chile — informe de precios (31-dic-2026)
 
-- Scrapeo directo: **63 tiendas chilenas**, 5,903 publicaciones selladas clasificadas, **283 productos con ≥2 tiendas con stock**.
+- Scrapeo directo: **63 tiendas chilenas**, 5,904 publicaciones selladas clasificadas, **284 productos con ≥2 tiendas con stock**.
 - Comparador CardPulse: 1,694 productos unificados, 141 tiendas (base del 2026-12-20), 3,021 ofertas refrescadas con scrapeo directo.
 - Precios en CLP, con stock, sin envío. Preventas incluidas (~1–2%). Excluidas tiendas no chilenas: Pokemillon, OnlyChases (EUR); KantoCards, ScorpionShop (MXN).
 
 ## Resumen
 
-Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 769; tiendas activas: 60.
+Productos con ≥2 tiendas con stock: **284**; productos sellados con stock: 769; tiendas activas: 60.
 
 ## Tiendas que más veces tienen el precio más bajo (scrapeo directo)
 
 | # | Tienda | Productos comparados | Veces más barata | Tasa | Mediana vs mejor |
 |---|---|---:|---:|---:|---:|
 | 1 | Third Impact | 84 | 35 | 42% | 1.07 |
-| 2 | HunterCard TCG | 93 | 31 | 33% | 1.10 |
-| 3 | Collector Center | 71 | 28 | 39% | 1.05 |
+| 2 | HunterCard TCG | 92 | 30 | 33% | 1.11 |
+| 3 | Collector Center | 71 | 29 | 41% | 1.04 |
 | 4 | Bigbang | 65 | 26 | 40% | 1.09 |
 | 5 | Sidedeck | 41 | 18 | 44% | 1.08 |
 | 6 | Deck Kingdom | 45 | 17 | 38% | 1.03 |
 | 7 | DeckSwap | 63 | 12 | 19% | 1.17 |
-| 8 | Metagaming | 47 | 11 | 23% | 1.20 |
+| 8 | Metagaming | 47 | 11 | 23% | 1.19 |
 | 9 | Terra TCG | 41 | 9 | 22% | 1.18 |
 | 10 | Drawn | 45 | 9 | 20% | 1.11 |
 | 11 | Mesa 1 | 47 | 9 | 19% | 1.15 |
@@ -55,7 +55,7 @@ Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 769
 | Collection | 14 | 7 | 1.9% | 8.5% |
 | Booster Box | 9 | 1 | 6.3% | 15.9% |
 | Tin | 9 | 5 | 0.0% | 4.7% |
-| Booster Bundle | 8 | 2 | 5.8% | 9.3% |
+| Booster Bundle | 8 | 3 | 2.7% | 7.7% |
 | Battle Deck | 8 | 4 | 5.0% | 11.0% |
 | Elite Trainer Box | 6 | 3 | 1.9% | 4.3% |
 | Blister | 6 | 4 | 0.0% | 1.4% |
@@ -88,7 +88,7 @@ Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 769
 | Pokémon: Slashing Legends Tin — ESPAÑOL, Zacian ex | $27.990 | $24.000 | Third Impact | +17% |
 | Pokémon 30th Celebration Ditto Premium Collection — Español Latino | $63.990 | $54.900 | Moiijuegos | +17% |
 | Pokémon TCG: Pitch Black Booster Box – Español [REMATE NAVIDEÑO] | $159.990 | $139.990 | HunterCard TCG | +14% |
-| Pokémon TCG: Chaos Rising – Booster Bundle – Español [REMATE NAVIDEÑO] | $26.990 | $23.990 | HunterCard TCG | +13% |
+| Pokemon TCG: 30th Celebration Figure Collection – Español (Mew) [REMATE NAVIDEÑO] | $44.990 | $39.990 | HunterCard TCG | +13% |
 
 ## Donde Collector Center sí es la mejor opción (ejemplos)
 
@@ -107,8 +107,8 @@ Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 769
 | 30th Celebration - Ex Battle Deck (Espeon) – Español | $29.990 | $29.990 | DeckSwap |
 | Team Rocket's Mewtwo Ex - League Battle Deck – Ingles | $29.990 | $30.990 | Arcadia Collects |
 | Team Rocket's Mewtwo Ex - League Battle Deck – Español | $29.990 | $32.000 | TCG Family |
+| Mega Evolution Chaos Rising - Booster Bundle - Español | $26.990 | $29.990 | Metagaming |
 | Pokemon TCG Mega Evolution - Ascended Heroes Mega Meganium ex Box - Español | $26.490 | $27.990 | Wargaming |
-| Pokemon TCG Mega Evolution - Ascended Heroes Mega Emboar ex Box - Español | $26.490 | $27.990 | Wargaming |
 
 ## Archivos
 
@@ -119,5 +119,5 @@ Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 769
 ## Metodología
 
 - Scrapeo directo de todas las páginas de catálogo de cada tienda (WooCommerce Store API, Shopify products.json, HTML/JSON-LD), con clasificación por reglas de tipo/set/idioma y agrupación canónica; solo comparaciones con ≥2 tiendas con stock.
-- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,021 ofertas cotejadas, 315 precios y 429 estados de stock corregidos con el dato directo.
+- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,021 ofertas cotejadas, 315 precios y 430 estados de stock corregidos con el dato directo.
 - Verificación en vivo (2026-12-20): se revisaron los 1,766 links únicos del informe; 231 estaban sin stock y se corrigieron, 2 estaban muertos y se eliminaron, y 365 URLs de tiendas Bsale se reescribieron a la ficha real del producto. 5,296 publicaciones verificadas en vivo.

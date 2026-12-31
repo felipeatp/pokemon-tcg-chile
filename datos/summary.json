@@ -1,24 +1,24 @@
 {
- "fecha": "2026-12-30",
+ "fecha": "2026-12-31",
  "direct": {
   "stores_catalog": 63,
   "stores_in_stock": 60,
-  "rows_sealed": 5903,
-  "direct_rows_total": 13115,
+  "rows_sealed": 5904,
+  "direct_rows_total": 13116,
   "products_with_stock": 769,
-  "products_multi": 283,
+  "products_multi": 284,
   "cc": {
    "cc_n": 71,
-   "cc_wins": 28,
+   "cc_wins": 29,
    "cc_top3": 56,
-   "cc_over10": 24,
+   "cc_over10": 23,
    "cc_over20": 13,
-   "cc_mean": 11.242723795860282,
-   "cc_median": 4.575462448526046,
-   "cc_saving": 545066,
+   "cc_mean": 11.066594070446525,
+   "cc_median": 4.000320025602044,
+   "cc_saving": 542066,
    "cc_sum": 4372300,
-   "best_sum": 3827234,
-   "pct_saving": 12.466344944308483
+   "best_sum": 3830234,
+   "pct_saving": 12.397731171237103
   }
  },
  "cardpulse": {
@@ -26,10 +26,10 @@
   "offers": 6759,
   "refreshed_offers": 3021,
   "changed_price": 315,
-  "changed_stock": 429,
+  "changed_stock": 430,
   "cp_fecha": "2026-12-20",
   "stores": 141,
-  "products_with_stock": 1325,
+  "products_with_stock": 1324,
   "products_multi": 414,
   "cc": {
    "cc_n": 85,
@@ -56,18 +56,18 @@
   },
   {
    "name": "HunterCard TCG",
-   "wins": 31,
-   "stock": 93,
-   "rate": 33.33333333333333,
-   "median": 1.102590407796871,
-   "top3": 64
+   "wins": 30,
+   "stock": 92,
+   "rate": 32.608695652173914,
+   "median": 1.1113192135022771,
+   "top3": 63
   },
   {
    "name": "Collector Center",
-   "wins": 28,
+   "wins": 29,
    "stock": 71,
-   "rate": 39.436619718309856,
-   "median": 1.0457546244852605,
+   "rate": 40.845070422535215,
+   "median": 1.0400032002560204,
    "top3": 56
   },
   {
@@ -107,7 +107,7 @@
    "wins": 11,
    "stock": 47,
    "rate": 23.404255319148938,
-   "median": 1.2004008016032064,
+   "median": 1.1876172607879925,
    "top3": 25
   },
   {
