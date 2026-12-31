@@ -3,10 +3,10 @@
  "direct": {
   "stores_catalog": 63,
   "stores_in_stock": 60,
-  "rows_sealed": 5879,
-  "direct_rows_total": 13082,
-  "products_with_stock": 766,
-  "products_multi": 286,
+  "rows_sealed": 5875,
+  "direct_rows_total": 13078,
+  "products_with_stock": 764,
+  "products_multi": 285,
   "cc": {
    "cc_n": 71,
    "cc_wins": 28,
@@ -24,7 +24,7 @@
  "cardpulse": {
   "products": 1694,
   "offers": 6759,
-  "refreshed_offers": 3013,
+  "refreshed_offers": 3012,
   "changed_price": 321,
   "changed_stock": 431,
   "cp_fecha": "2026-12-20",
@@ -49,18 +49,18 @@
   {
    "name": "Third Impact",
    "wins": 34,
-   "stock": 85,
-   "rate": 40.0,
-   "median": 1.0716199321307376,
+   "stock": 84,
+   "rate": 40.476190476190474,
+   "median": 1.0715242517796546,
    "top3": 57
   },
   {
    "name": "HunterCard TCG",
    "wins": 34,
-   "stock": 96,
-   "rate": 35.41666666666667,
-   "median": 1.1001168726248762,
-   "top3": 66
+   "stock": 94,
+   "rate": 36.17021276595745,
+   "median": 1.1000266742244746,
+   "top3": 65
   },
   {
    "name": "Collector Center",
@@ -214,7 +214,7 @@
    "stock": 54,
    "rate": 29.629629629629626,
    "median": 1.1327268391665655,
-   "top3": 34
+   "top3": 35
   },
   {
    "name": "Deck Kingdom",
@@ -243,10 +243,10 @@
   {
    "name": "HunterCard TCG",
    "wins": 12,
-   "stock": 56,
-   "rate": 21.428571428571427,
-   "median": 1.2183552504162232,
-   "top3": 33
+   "stock": 55,
+   "rate": 21.818181818181817,
+   "median": 1.2222716159146476,
+   "top3": 32
   },
   {
    "name": "Sidedeck",
