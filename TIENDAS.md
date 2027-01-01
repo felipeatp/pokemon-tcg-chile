@@ -1,12 +1,12 @@
 # Pokémon TCG sellado en Chile — informe de precios (31-dic-2026)
 
-- Scrapeo directo: **63 tiendas chilenas**, 5,872 publicaciones selladas clasificadas, **283 productos con ≥2 tiendas con stock**.
+- Scrapeo directo: **63 tiendas chilenas**, 5,869 publicaciones selladas clasificadas, **283 productos con ≥2 tiendas con stock**.
 - Comparador CardPulse: 1,694 productos unificados, 141 tiendas (base del 2026-12-20), 3,012 ofertas refrescadas con scrapeo directo.
 - Precios en CLP, con stock, sin envío. Preventas incluidas (~1–2%). Excluidas tiendas no chilenas: Pokemillon, OnlyChases (EUR); KantoCards, ScorpionShop (MXN).
 
 ## Resumen
 
-Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 764; tiendas activas: 60.
+Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 765; tiendas activas: 60.
 
 ## Tiendas que más veces tienen el precio más bajo (scrapeo directo)
 
@@ -14,19 +14,19 @@ Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 764
 |---|---|---:|---:|---:|---:|
 | 1 | Third Impact | 84 | 34 | 40% | 1.07 |
 | 2 | HunterCard TCG | 93 | 33 | 35% | 1.10 |
-| 3 | Collector Center | 71 | 28 | 39% | 1.05 |
+| 3 | Collector Center | 71 | 29 | 41% | 1.04 |
 | 4 | Bigbang | 65 | 25 | 38% | 1.09 |
 | 5 | Sidedeck | 41 | 19 | 46% | 1.06 |
 | 6 | Deck Kingdom | 45 | 17 | 38% | 1.03 |
-| 7 | DeckSwap | 63 | 12 | 19% | 1.17 |
+| 7 | DeckSwap | 63 | 12 | 19% | 1.16 |
 | 8 | Metagaming | 47 | 10 | 21% | 1.20 |
-| 9 | Terra TCG | 41 | 9 | 22% | 1.20 |
-| 10 | Drawn | 45 | 9 | 20% | 1.11 |
-| 11 | Updown | 57 | 9 | 16% | 1.14 |
+| 9 | Updown | 57 | 10 | 18% | 1.14 |
+| 10 | Terra TCG | 41 | 9 | 22% | 1.18 |
+| 11 | Drawn | 45 | 9 | 20% | 1.11 |
 | 12 | Geekers | 18 | 8 | 44% | 1.03 |
-| 13 | Mesa 1 | 47 | 8 | 17% | 1.15 |
-| 14 | Moiijuegos | 57 | 8 | 14% | 1.26 |
-| 15 | TCG Family | 74 | 8 | 11% | 1.22 |
+| 13 | Moiijuegos | 53 | 8 | 15% | 1.23 |
+| 14 | TCG Family | 74 | 8 | 11% | 1.20 |
+| 15 | Playset | 22 | 7 | 32% | 1.10 |
 
 ## Tiendas que más veces tienen el precio más bajo (CardPulse, 141 tiendas)
 
@@ -41,7 +41,7 @@ Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 764
 | 7 | Deck Kingdom | 41 | 13 | 32% |
 | 8 | DeckSwap | 54 | 13 | 24% |
 | 9 | Updown | 55 | 12 | 22% |
-| 10 | HunterCard TCG | 55 | 12 | 22% |
+| 10 | HunterCard TCG | 54 | 11 | 20% |
 | 11 | Sidedeck | 30 | 10 | 33% |
 | 12 | Aogeekstore | 28 | 9 | 32% |
 | 13 | Geekers | 30 | 9 | 30% |
@@ -55,8 +55,8 @@ Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 764
 | Collection | 14 | 7 | 1.9% | 8.5% |
 | Booster Box | 9 | 1 | 8.6% | 17.0% |
 | Tin | 9 | 5 | 0.0% | 4.7% |
-| Booster Bundle | 8 | 2 | 5.8% | 9.3% |
-| Battle Deck | 8 | 4 | 5.0% | 11.0% |
+| Booster Bundle | 8 | 2 | 5.8% | 9.5% |
+| Battle Deck | 8 | 5 | 0.0% | 9.7% |
 | Elite Trainer Box | 6 | 3 | 1.9% | 4.3% |
 | Blister | 6 | 4 | 0.0% | 1.4% |
 | Premium Collection | 4 | 1 | 7.4% | 7.8% |
@@ -103,12 +103,12 @@ Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 764
 | Scarlet & Violet – Black Bolt – Binder Collection – Español | $39.990 | $40.000 | Geekers |
 | Pokémon Chaos Rising Mega Greninja ex - Premium Collection - Inglés | $39.990 | $49.990 | Safari Zone |
 | Mega Evolution: Ascended Heroes - Booster Bundle - Español | $34.990 | $41.990 | Stash |
+| 30th Celebration - Ex Battle Deck (Espeon) – Inglés | $32.990 | $32.990 | Magic4ever |
 | 30th Celebration - Ex Battle Deck (Umbreon) – Español | $29.990 | $29.990 | DeckSwap |
 | 30th Celebration - Ex Battle Deck (Espeon) – Español | $29.990 | $29.990 | DeckSwap |
 | Team Rocket's Mewtwo Ex - League Battle Deck – Ingles | $29.990 | $30.990 | Arcadia Collects |
 | Team Rocket's Mewtwo Ex - League Battle Deck – Español | $29.990 | $32.000 | TCG Family |
 | Pokemon TCG Mega Evolution - Ascended Heroes Mega Meganium ex Box - Español | $26.490 | $27.990 | Wargaming |
-| Pokemon TCG Mega Evolution - Ascended Heroes Mega Emboar ex Box - Español | $26.490 | $27.990 | Wargaming |
 
 ## Archivos
 
@@ -119,5 +119,5 @@ Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 764
 ## Metodología
 
 - Scrapeo directo de todas las páginas de catálogo de cada tienda (WooCommerce Store API, Shopify products.json, HTML/JSON-LD), con clasificación por reglas de tipo/set/idioma y agrupación canónica; solo comparaciones con ≥2 tiendas con stock.
-- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,012 ofertas cotejadas, 321 precios y 432 estados de stock corregidos con el dato directo.
+- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,012 ofertas cotejadas, 321 precios y 433 estados de stock corregidos con el dato directo.
 - Verificación en vivo (2026-12-20): se revisaron los 1,766 links únicos del informe; 231 estaban sin stock y se corrigieron, 2 estaban muertos y se eliminaron, y 365 URLs de tiendas Bsale se reescribieron a la ficha real del producto. 5,296 publicaciones verificadas en vivo.

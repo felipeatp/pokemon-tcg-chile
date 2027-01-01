@@ -3,22 +3,22 @@
  "direct": {
   "stores_catalog": 63,
   "stores_in_stock": 60,
-  "rows_sealed": 5872,
-  "direct_rows_total": 13075,
-  "products_with_stock": 764,
+  "rows_sealed": 5869,
+  "direct_rows_total": 13072,
+  "products_with_stock": 765,
   "products_multi": 283,
   "cc": {
    "cc_n": 71,
-   "cc_wins": 28,
+   "cc_wins": 29,
    "cc_top3": 55,
-   "cc_over10": 25,
+   "cc_over10": 24,
    "cc_over20": 13,
-   "cc_mean": 11.379502279215819,
-   "cc_median": 5.001250312578143,
-   "cc_saving": 558066,
+   "cc_mean": 11.254190940825945,
+   "cc_median": 4.000320025602044,
+   "cc_saving": 555414,
    "cc_sum": 4372300,
-   "best_sum": 3814234,
-   "pct_saving": 12.763671294284473
+   "best_sum": 3816886,
+   "pct_saving": 12.703016718889371
   }
  },
  "cardpulse": {
@@ -26,7 +26,7 @@
   "offers": 6759,
   "refreshed_offers": 3012,
   "changed_price": 321,
-  "changed_stock": 432,
+  "changed_stock": 433,
   "cp_fecha": "2026-12-20",
   "stores": 141,
   "products_with_stock": 1328,
@@ -64,10 +64,10 @@
   },
   {
    "name": "Collector Center",
-   "wins": 28,
+   "wins": 29,
    "stock": 71,
-   "rate": 39.436619718309856,
-   "median": 1.0500125031257814,
+   "rate": 40.845070422535215,
+   "median": 1.0400032002560204,
    "top3": 55
   },
   {
@@ -99,7 +99,7 @@
    "wins": 12,
    "stock": 63,
    "rate": 19.047619047619047,
-   "median": 1.1669449081803005,
+   "median": 1.1553333333333333,
    "top3": 37
   },
   {
@@ -111,11 +111,19 @@
    "top3": 25
   },
   {
+   "name": "Updown",
+   "wins": 10,
+   "stock": 57,
+   "rate": 17.543859649122805,
+   "median": 1.1428673476676905,
+   "top3": 32
+  },
+  {
    "name": "Terra TCG",
    "wins": 9,
    "stock": 41,
    "rate": 21.951219512195124,
-   "median": 1.198,
+   "median": 1.178551014575593,
    "top3": 20
   },
   {
@@ -123,16 +131,8 @@
    "wins": 9,
    "stock": 45,
    "rate": 20.0,
-   "median": 1.1128426944850836,
+   "median": 1.1112347052280311,
    "top3": 25
-  },
-  {
-   "name": "Updown",
-   "wins": 9,
-   "stock": 57,
-   "rate": 15.789473684210526,
-   "median": 1.1428673476676905,
-   "top3": 32
   },
   {
    "name": "Geekers",
@@ -143,19 +143,11 @@
    "top3": 12
   },
   {
-   "name": "Mesa 1",
-   "wins": 8,
-   "stock": 47,
-   "rate": 17.02127659574468,
-   "median": 1.1479773814702043,
-   "top3": 26
-  },
-  {
    "name": "Moiijuegos",
    "wins": 8,
-   "stock": 57,
-   "rate": 14.035087719298245,
-   "median": 1.2560207484253427,
+   "stock": 53,
+   "rate": 15.09433962264151,
+   "median": 1.2259853436324024,
    "top3": 21
   },
   {
@@ -163,8 +155,16 @@
    "wins": 8,
    "stock": 74,
    "rate": 10.81081081081081,
-   "median": 1.2204486167967414,
+   "median": 1.2045342655064561,
    "top3": 28
+  },
+  {
+   "name": "Playset",
+   "wins": 7,
+   "stock": 22,
+   "rate": 31.818181818181817,
+   "median": 1.0964647596557686,
+   "top3": 14
   }
  ],
  "top_cp": [
@@ -242,11 +242,11 @@
   },
   {
    "name": "HunterCard TCG",
-   "wins": 12,
-   "stock": 55,
-   "rate": 21.818181818181817,
-   "median": 1.2222716159146476,
-   "top3": 32
+   "wins": 11,
+   "stock": 54,
+   "rate": 20.37037037037037,
+   "median": 1.22519090534283,
+   "top3": 31
   },
   {
    "name": "Sidedeck",
