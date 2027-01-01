@@ -45,7 +45,7 @@ MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.022. Sobreprecio = precio m
 | Mini Tin | 31 | +37% | +18% a +96% |
 | Booster Bundle | 43 | +34% | +13% a +82% |
 | Blister | 33 | +33% | +12% a +47% |
-| Elite Trainer Box | 44 | +28% | +16% a +96% |
+| Elite Trainer Box | 43 | +27% | +16% a +96% |
 | Build & Battle | 26 | +24% | +7% a +33% |
 | Booster Box | 46 | +24% | +9% a +121% |
 | Display | 7 | +17% | −16% a +164% |
