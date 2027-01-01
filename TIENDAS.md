@@ -6,7 +6,7 @@
 
 ## Resumen
 
-Productos con ≥2 tiendas con stock: **278**; productos sellados con stock: 764; tiendas activas: 59.
+Productos con ≥2 tiendas con stock: **278**; productos sellados con stock: 760; tiendas activas: 59.
 
 ## Tiendas que más veces tienen el precio más bajo (scrapeo directo)
 
