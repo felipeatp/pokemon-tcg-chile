@@ -1,31 +1,31 @@
 # Pokémon TCG sellado en Chile — informe de precios (01-ene-2027)
 
-- Scrapeo directo: **63 tiendas chilenas**, 5,870 publicaciones selladas clasificadas, **283 productos con ≥2 tiendas con stock**.
-- Comparador CardPulse: 1,694 productos unificados, 141 tiendas (base del 2026-12-20), 3,012 ofertas refrescadas con scrapeo directo.
+- Scrapeo directo: **63 tiendas chilenas**, 5,830 publicaciones selladas clasificadas, **281 productos con ≥2 tiendas con stock**.
+- Comparador CardPulse: 1,694 productos unificados, 141 tiendas (base del 2026-12-20), 2,996 ofertas refrescadas con scrapeo directo.
 - Precios en CLP, con stock, sin envío. Preventas incluidas (~1–2%). Excluidas tiendas no chilenas: Pokemillon, OnlyChases (EUR); KantoCards, ScorpionShop (MXN).
 
 ## Resumen
 
-Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 763; tiendas activas: 60.
+Productos con ≥2 tiendas con stock: **281**; productos sellados con stock: 767; tiendas activas: 60.
 
 ## Tiendas que más veces tienen el precio más bajo (scrapeo directo)
 
 | # | Tienda | Productos comparados | Veces más barata | Tasa | Mediana vs mejor |
 |---|---|---:|---:|---:|---:|
-| 1 | Third Impact | 84 | 34 | 40% | 1.07 |
-| 2 | HunterCard TCG | 93 | 33 | 35% | 1.10 |
-| 3 | Collector Center | 71 | 29 | 41% | 1.04 |
-| 4 | Bigbang | 65 | 25 | 38% | 1.09 |
-| 5 | Sidedeck | 41 | 19 | 46% | 1.06 |
-| 6 | Deck Kingdom | 45 | 17 | 38% | 1.03 |
-| 7 | DeckSwap | 63 | 12 | 19% | 1.16 |
-| 8 | Metagaming | 47 | 10 | 21% | 1.20 |
-| 9 | Updown | 57 | 10 | 18% | 1.14 |
-| 10 | Terra TCG | 41 | 9 | 22% | 1.18 |
-| 11 | Drawn | 45 | 9 | 20% | 1.11 |
-| 12 | Geekers | 18 | 8 | 44% | 1.03 |
-| 13 | Moiijuegos | 53 | 8 | 15% | 1.23 |
-| 14 | TCG Family | 74 | 8 | 11% | 1.20 |
+| 1 | HunterCard TCG | 92 | 37 | 40% | 1.08 |
+| 2 | Third Impact | 80 | 35 | 44% | 1.04 |
+| 3 | Collector Center | 59 | 22 | 37% | 1.05 |
+| 4 | Deck Kingdom | 45 | 18 | 40% | 1.03 |
+| 5 | Metagaming | 44 | 16 | 36% | 1.07 |
+| 6 | Bigbang | 63 | 15 | 24% | 1.19 |
+| 7 | Updown | 57 | 13 | 23% | 1.13 |
+| 8 | DeckSwap | 63 | 13 | 21% | 1.16 |
+| 9 | Sidedeck | 32 | 12 | 38% | 1.09 |
+| 10 | Mesa 1 | 47 | 11 | 23% | 1.12 |
+| 11 | Moiijuegos | 53 | 10 | 19% | 1.22 |
+| 12 | The Way | 46 | 9 | 20% | 1.14 |
+| 13 | Geekers | 17 | 8 | 47% | 1.00 |
+| 14 | Terra TCG | 40 | 8 | 20% | 1.17 |
 | 15 | Playset | 22 | 7 | 32% | 1.10 |
 
 ## Tiendas que más veces tienen el precio más bajo (CardPulse, 141 tiendas)
@@ -33,55 +33,50 @@ Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 763
 | # | Tienda | Productos comparados | Veces más barata | Tasa |
 |---|---|---:|---:|---:|
 | 1 | TCG Match Sellados | 88 | 50 | 57% |
-| 2 | Collector Center | 85 | 39 | 46% |
-| 3 | El Panteón | 55 | 29 | 53% |
-| 4 | Bigbang | 61 | 29 | 48% |
-| 5 | Third Impact | 86 | 23 | 27% |
-| 6 | Drawn | 54 | 16 | 30% |
-| 7 | Deck Kingdom | 41 | 13 | 32% |
-| 8 | DeckSwap | 54 | 13 | 24% |
-| 9 | Updown | 55 | 12 | 22% |
-| 10 | HunterCard TCG | 54 | 11 | 20% |
-| 11 | Sidedeck | 30 | 10 | 33% |
-| 12 | Aogeekstore | 28 | 9 | 32% |
-| 13 | Geekers | 30 | 9 | 30% |
-| 14 | Moiijuegos | 44 | 9 | 20% |
-| 15 | Charizstore | 65 | 9 | 14% |
+| 2 | Collector Center | 85 | 43 | 51% |
+| 3 | El Panteón | 55 | 28 | 51% |
+| 4 | Third Impact | 86 | 23 | 27% |
+| 5 | Drawn | 54 | 16 | 30% |
+| 6 | Bigbang | 60 | 15 | 25% |
+| 7 | Deck Kingdom | 41 | 14 | 34% |
+| 8 | DeckSwap | 54 | 12 | 22% |
+| 9 | HunterCard TCG | 54 | 12 | 22% |
+| 10 | Metagaming | 47 | 11 | 23% |
+| 11 | Updown | 55 | 11 | 20% |
+| 12 | Aogeekstore | 28 | 10 | 36% |
+| 13 | Sidedeck | 28 | 10 | 36% |
+| 14 | Geekers | 30 | 9 | 30% |
+| 15 | Moiijuegos | 44 | 9 | 20% |
 
 ## Collector Center: por tipo de producto (scrapeo directo)
 
 | Tipo | Productos comparables | CC más barato | Sobreprecio mediano | Sobreprecio promedio |
 |---|---:|---:|---:|---:|
-| Collection | 14 | 7 | 1.9% | 8.5% |
+| Collection | 9 | 3 | 9.8% | 12.1% |
 | Booster Box | 9 | 1 | 8.6% | 17.0% |
-| Tin | 9 | 5 | 0.0% | 4.7% |
-| Booster Bundle | 8 | 2 | 5.8% | 9.5% |
-| Battle Deck | 8 | 5 | 0.0% | 9.7% |
-| Elite Trainer Box | 6 | 3 | 1.9% | 4.3% |
-| Blister | 6 | 4 | 0.0% | 1.4% |
-| Premium Collection | 4 | 1 | 7.4% | 7.8% |
-| Booster Pack | 3 | 0 | 40.1% | 48.4% |
+| Booster Bundle | 8 | 3 | 3.4% | 8.5% |
+| Tin | 8 | 4 | 1.4% | 5.2% |
+| Battle Deck | 7 | 5 | 0.0% | 2.7% |
+| Elite Trainer Box | 5 | 2 | 3.8% | 5.2% |
+| Blister | 4 | 3 | 0.0% | 1.9% |
+| Premium Collection | 4 | 1 | 4.8% | 6.6% |
+| Booster Pack | 3 | 0 | 40.1% | 51.9% |
 | Ultra Premium Collection | 2 | 0 | 41.0% | 41.0% |
-| Super Premium Collection | 1 | 1 | 0.0% | 0.0% |
-| Mini Tin | 1 | 0 | 39.9% | 39.9% |
 
 ## Donde Collector Center está más caro (scrapeo directo)
 
 | Producto | CC | Mejor precio | Mejor tienda | Diferencia |
 |---|---:|---:|---|---:|
-| Delta Reign Booster Pack Español | $5.990 | $3.490 | Sidedeck | +72% |
+| Delta Reign Booster Pack Español | $5.990 | $3.290 | Sidedeck | +82% |
 | Pokemon TCG: Delta Reign Booster Box – Español [REMATE NAVIDEÑO] | $217.990 | $134.990 | HunterCard TCG | +61% |
 | 30th Celebration Ultra Premium Collection Día Espeon ex Español | $299.990 | $209.990 | DeckSwap | +43% |
 | Pitch Black - Booster Pack — Spanish | $6.990 | $4.990 | Stash | +40% |
-| POKEMON TCG – 30 Aniversario – Mini Tins | $27.990 | $20.000 | Spells TCG | +40% |
 | 30th Celebration Ultra Premium Collection Noche Umbreon ex Español | $319.990 | $229.990 | DeckSwap | +39% |
 | [PREVENTA] Scarlet & Violet - Bundle White Flare | $54.990 | $39.990 | Deck Kingdom | +38% |
-| Mega Lucario ex League Battle Deck ESPAÑOL | $31.500 | $22.990 | Bigbang | +37% |
 | Delta Reign Booster Box Inglés (36 Sobres) | $229.990 | $169.990 | DeckSwap | +35% |
 | Delta Reign Booster Pack Inglés | $5.990 | $4.490 | Sidedeck | +33% |
 | [PREVENTA ENERO 2027] POKEMON TCG DECK CRAFTER'S COLLECTION ENGLISH | $19.990 | $14.990 | Samuraitcg | +33% |
 | Pokémon: White Flare Binder Collection — INGLES | $79.990 | $60.000 | Third Impact | +33% |
-| Mega Lucario ex League Battle Deck INGLÉS | $29.990 | $22.990 | Bigbang | +30% |
 | Delta Reign Elite Trainer Box Inglés | $64.990 | $54.990 | DeckSwap | +18% |
 | POKEMON TCG – 30 Aniversario – Binder Collection | $52.490 | $45.000 | Spells TCG | +17% |
 | Pokémon: Slashing Legends Tin — ESPAÑOL, Koraidon ex | $27.990 | $24.000 | Third Impact | +17% |
@@ -89,26 +84,29 @@ Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 763
 | Pokémon 30th Celebration Ditto Premium Collection — Español Latino | $63.990 | $54.900 | Moiijuegos | +17% |
 | Pokémon TCG: Pitch Black Booster Box – Español [REMATE NAVIDEÑO] | $159.990 | $139.990 | HunterCard TCG | +14% |
 | Pokémon TCG: Chaos Rising – Booster Box – Español [REMATE NAVIDEÑO] | $159.990 | $139.990 | HunterCard TCG | +14% |
+| Pokémon Tcg- League Battle Deck Mega Lucario ex (Ing) | $29.990 | $26.392 | Mesa 1 | +14% |
+| Pokémon TCG: Chaos Rising – Booster Bundle – Español [REMATE NAVIDEÑO] | $26.990 | $23.990 | HunterCard TCG | +13% |
+| Pokemon TCG: 30th Celebration Figure Collection – Español (Mew) [REMATE NAVIDEÑO] | $44.990 | $39.990 | HunterCard TCG | +13% |
 
 ## Donde Collector Center sí es la mejor opción (ejemplos)
 
 | Producto | Precio CC | 2º mejor | 2ª tienda |
 |---|---:|---:|---|
 | Mega Evolution Perfect Order - Booster Box - Español | $159.990 | $165.000 | TCG Family |
-| Scarlet & Violet: Prismatic Evolutions Super Premium Collection - Ingles | $139.990 | $144.990 | DeckSwap |
-| Mega Evolution Chaos Rising - Elite Trainer Box - Ingles | $52.490 | $60.000 | Spells TCG |
+| Mega Evolution Chaos Rising - Elite Trainer Box - Ingles | $52.490 | $57.990 | Metagaming |
 | Mega Evolution Chaos Rising - Elite Trainer Box - Español | $50.490 | $59.000 | Third Impact |
-| Mega Evolution Perfect Order - Elite Trainer Box - Ingles | $49.990 | $50.990 | Deck Kingdom |
-| Mega Evolution: Ascended Heroes - First Partners Deluxe Pin Collection – Ingles | $49.990 | $54.900 | Moiijuegos |
 | Scarlet & Violet – Black Bolt – Binder Collection – Español | $39.990 | $40.000 | Geekers |
 | Pokémon Chaos Rising Mega Greninja ex - Premium Collection - Inglés | $39.990 | $49.990 | Safari Zone |
 | Mega Evolution: Ascended Heroes - Booster Bundle - Español | $34.990 | $41.990 | Stash |
 | 30th Celebration - Ex Battle Deck (Espeon) – Inglés | $32.990 | $32.990 | Magic4ever |
 | 30th Celebration - Ex Battle Deck (Umbreon) – Español | $29.990 | $29.990 | DeckSwap |
-| 30th Celebration - Ex Battle Deck (Espeon) – Español | $29.990 | $29.990 | DeckSwap |
 | Team Rocket's Mewtwo Ex - League Battle Deck – Ingles | $29.990 | $30.990 | Arcadia Collects |
 | Team Rocket's Mewtwo Ex - League Battle Deck – Español | $29.990 | $32.000 | TCG Family |
-| Pokemon TCG Mega Evolution - Ascended Heroes Mega Meganium ex Box - Español | $26.490 | $27.990 | Wargaming |
+| Mega Evolution Chaos Rising - Booster Bundle - Ingles | $26.990 | $28.990 | HunterCard TCG |
+| Mega Evolution Perfect Order - Booster Bundle - Español | $25.490 | $27.900 | Third Impact |
+| Pokémon: Mega Moonlit Tin (MEGA CLEFABLE) - Inglés | $24.990 | $25.000 | Third Impact |
+| Mega Forces Tin (MEGA DRAGONITE) - ESPAÑOL | $24.990 | $31.990 | Wargaming |
+| Mega Forces Tin (MEGA DARKRAI) - ESPAÑOL | $24.990 | $29.990 | Updown |
 
 ## Archivos
 
@@ -119,5 +117,5 @@ Productos con ≥2 tiendas con stock: **283**; productos sellados con stock: 763
 ## Metodología
 
 - Scrapeo directo de todas las páginas de catálogo de cada tienda (WooCommerce Store API, Shopify products.json, HTML/JSON-LD), con clasificación por reglas de tipo/set/idioma y agrupación canónica; solo comparaciones con ≥2 tiendas con stock.
-- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,012 ofertas cotejadas, 325 precios y 433 estados de stock corregidos con el dato directo.
+- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 2,996 ofertas cotejadas, 332 precios y 437 estados de stock corregidos con el dato directo.
 - Verificación en vivo (2026-12-20): se revisaron los 1,766 links únicos del informe; 231 estaban sin stock y se corrigieron, 2 estaban muertos y se eliminaron, y 365 URLs de tiendas Bsale se reescribieron a la ficha real del producto. 5,296 publicaciones verificadas en vivo.

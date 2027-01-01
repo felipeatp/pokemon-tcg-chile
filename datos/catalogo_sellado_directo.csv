@@ -25,9 +25,9 @@ AFK Store,Mini Tin ME: 30th Celebration (30C) — Ingles [Umbreon],28000,False,M
 AFK Store,Mini Tin ME: 30th Celebration (30C) — Ingles [Mew],28000,False,Mini Tin,30th Celebration,EN,https://afkstore.cl/products/mini-tin-me-30th-celebration-30c?variant=52631358341415
 AFK Store,Mini Tin ME: 30th Celebration (30C) — Ingles [Day Pikachu],25000,True,Mini Tin,30th Celebration,EN,https://afkstore.cl/products/mini-tin-me-30th-celebration-30c?variant=52631358079271
 AFK Store,Mini Tin ME: 30th Celebration (30C) — Ingles [Mewtwo],25000,True,Mini Tin,30th Celebration,EN,https://afkstore.cl/products/mini-tin-me-30th-celebration-30c?variant=52631358144807
-AFK Store,Mini Tin ME: 30th Celebration (30C) — Ingles [Lapras],25000,True,Mini Tin,30th Celebration,EN,https://afkstore.cl/products/mini-tin-me-30th-celebration-30c?variant=52631358177575
+AFK Store,Mini Tin ME: 30th Celebration (30C) — Ingles [Lapras],25000,False,Mini Tin,30th Celebration,EN,https://afkstore.cl/products/mini-tin-me-30th-celebration-30c?variant=52631358177575
 AFK Store,Mini Tin ME: 30th Celebration (30C) — Ingles [Night Pikachu],25000,True,Mini Tin,30th Celebration,EN,https://afkstore.cl/products/mini-tin-me-30th-celebration-30c?variant=52631358210343
-AFK Store,Mini Tin ME: 30th Celebration (30C) — Ingles [Zapdos],25000,True,Mini Tin,30th Celebration,EN,https://afkstore.cl/products/mini-tin-me-30th-celebration-30c?variant=52631358243111
+AFK Store,Mini Tin ME: 30th Celebration (30C) — Ingles [Zapdos],25000,False,Mini Tin,30th Celebration,EN,https://afkstore.cl/products/mini-tin-me-30th-celebration-30c?variant=52631358243111
 AFK Store,Mini Tin ME: 30th Celebration (30C) — Ingles [Moltres],25000,False,Mini Tin,30th Celebration,EN,https://afkstore.cl/products/mini-tin-me-30th-celebration-30c?variant=52631358275879
 AFK Store,Mini Tin ME: 30th Celebration (30C) — Ingles [Espeon],25000,True,Mini Tin,30th Celebration,EN,https://afkstore.cl/products/mini-tin-me-30th-celebration-30c?variant=52631358308647
 AFK Store,Mini Tin ME: 30th Celebration (30C) — Ingles [Greninja],25000,True,Mini Tin,30th Celebration,EN,https://afkstore.cl/products/mini-tin-me-30th-celebration-30c?variant=52631358374183
@@ -245,7 +245,7 @@ Bastión Goblin,Pokémon TCG 30th Celebration — Figure Collection — En Espa�
 Bastión Goblin,Pokémon TCG 30th Celebration — Figure Collection — En Español — Mewtwo,65990,False,Collection,30th Celebration,ES,https://bastiongoblin.com/products/pokemon-tcg-30th-celebration-figure-collection-en-espanol?variant=51054768455899
 Bastión Goblin,Pokémon TCG 30th Celebration — Figure Collection — En Inglés — Mew,65990,False,Collection,30th Celebration,EN,https://bastiongoblin.com/products/pokemon-tcg-30th-celebration-figure-collection-en-ingles?variant=48950795927771
 Bastión Goblin,Pokémon TCG 30th Celebration — Figure Collection — En Inglés — Mewtwo,65990,False,Collection,30th Celebration,EN,https://bastiongoblin.com/products/pokemon-tcg-30th-celebration-figure-collection-en-ingles?variant=51054768259291
-Bastión Goblin,Pokémon TCG — Mega Rayquaza ex Premium Tournament Collection (Inglés),64990,True,Premium Collection,Mega Evolution,EN,https://bastiongoblin.com/products/pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection
+Bastión Goblin,Pokémon TCG — Mega Rayquaza ex Premium Tournament Collection (Inglés),64990,False,Premium Collection,Mega Evolution,EN,https://bastiongoblin.com/products/pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection
 Bastión Goblin,Pokémon TCG 30th Celebration — Booster Bundle — En Español,62990,False,Booster Bundle,30th Celebration,ES,https://bastiongoblin.com/products/pokemon-tcg-30th-celebration-booster-bundle-en-espanol
 Bastión Goblin,Pokémon TCG Astral Radiance — Pokemon Center Elite Trainer Box (Exclusive) — En Inglés,61990,False,Elite Trainer Box,Astral Radiance,EN,https://bastiongoblin.com/products/pokemon-tcg-astral-radiance-pokemon-center-elite-trainer-box-exclusive-en-ingles
 Bastión Goblin,Pokémon TCG Astral Radiance — Elite Trainer Box — En Inglés,61990,False,Elite Trainer Box,Astral Radiance,EN,https://bastiongoblin.com/products/pokemon-tcg-astral-radiance-elite-trainer-box-en-ingles
@@ -467,27 +467,32 @@ Bigbang,Delta Reign Elite Trainer Box INGLÉS,69990,True,Elite Trainer Box,Delta
 Bigbang,Pitch Black Elite Trainer Box INGLÉS,69990,True,Elite Trainer Box,Pitch Black,EN,https://bigbang.cl/products/pitch-black-elite-trainer-box-ingles
 Bigbang,Chaos Rising Elite Trainer Box INGLÉS,69990,True,Elite Trainer Box,Chaos Rising,EN,https://bigbang.cl/products/chaos-rising-elite-trainer-box-ingles
 Bigbang,Delta Reign Elite Trainer Box ESPAÑOL,65990,True,Elite Trainer Box,Delta Reign,ES,https://bigbang.cl/products/delta-reign-elite-trainer-box-espanol
+Bigbang,Pitch Black Elite Trainer Box ESPAÑOL – SEGUNDA SELECCIÓN,65990,True,Elite Trainer Box,Pitch Black,ES,https://bigbang.cl/products/pitch-black-elite-trainer-box-espanol
 Bigbang,30th Celebration Ditto Premium Collection ESPAÑOL,63990,True,Premium Collection,30th Celebration,ES,https://bigbang.cl/products/30th-celebration-ditto-premium-collection-espanol
-Bigbang,Iono's Bellibolt ex Premium Collection ESPAÑOL – SEGUNDA SELECCIÓN,59990,True,Premium Collection,,ES,https://bigbang.cl/products/ionos-bellibolt-ex-premium-collection-espanol
+Bigbang,Iono's Bellibolt ex Premium Collection ESPAÑOL – SEGUNDA SELECCIÓN,59990,False,Premium Collection,,ES,https://bigbang.cl/products/ionos-bellibolt-ex-premium-collection-espanol
+Bigbang,Mega Venusaur ex Premium Collection ESPAÑOL,55990,True,Premium Collection,Mega Evolution,ES,https://bigbang.cl/products/mega-venusaur-ex-premium-collection-espanol
 Bigbang,30th Celebration Binder Collection INGLÉS,52990,True,Collection,30th Celebration,EN,https://bigbang.cl/products/30th-celebration-binder-collection-ingles
 Bigbang,30th Celebration Binder Collection ESPAÑOL,52990,True,Collection,30th Celebration,ES,https://bigbang.cl/products/30th-celebration-binder-collection-espanol
+Bigbang,Mega Greninja ex Premium Collection INGLÉS,51990,True,Premium Collection,Mega Evolution,EN,https://bigbang.cl/products/mega-greninja-ex-premium-collection-ingles
 Bigbang,30th Celebration Figure Collection INGLÉS,49990,True,Collection,30th Celebration,EN,https://bigbang.cl/products/30th-celebration-figure-collection-ingles
 Bigbang,30th Celebration Figure Collection ESPAÑOL,48990,True,Collection,30th Celebration,ES,https://bigbang.cl/products/30th-celebration-figure-collection-espanol
 Bigbang,Mega Greninja ex Premium Collection ESPAÑOL,45990,True,Premium Collection,Mega Evolution,ES,https://bigbang.cl/products/mega-greninja-ex-premium-collection-espanol
 Bigbang,30th Celebration Binder Collection INGLÉS – SEGUNDA SELECCIÓN,42990,False,Collection,30th Celebration,EN,https://bigbang.cl/products/30th-celebration-binder-collection-ingles-segunda-seleccion
 Bigbang,30th Celebration Binder Collection ESPAÑOL – SEGUNDA SELECCIÓN,42990,True,Collection,30th Celebration,ES,https://bigbang.cl/products/30th-celebration-binder-collection-espanol-segunda-seleccion
-Bigbang,Pitch Black Elite Trainer Box ESPAÑOL – SEGUNDA SELECCIÓN,42990,True,Elite Trainer Box,Pitch Black,ES,https://bigbang.cl/products/pitch-black-elite-trainer-box-espanol
-Bigbang,Mega Venusaur ex Premium Collection ESPAÑOL,40990,True,Premium Collection,Mega Evolution,ES,https://bigbang.cl/products/mega-venusaur-ex-premium-collection-espanol
-Bigbang,Mega Greninja ex Premium Collection INGLÉS,38990,True,Premium Collection,Mega Evolution,EN,https://bigbang.cl/products/mega-greninja-ex-premium-collection-ingles
+Bigbang,Mega Lucario ex League Battle Deck INGLÉS,41990,True,Battle Deck,Mega Evolution,EN,https://bigbang.cl/products/mega-lucario-ex-league-battle-deck-ingles
+Bigbang,Mega Lucario ex League Battle Deck ESPAÑOL,41990,True,Battle Deck,Mega Evolution,ES,https://bigbang.cl/products/mega-lucario-ex-league-battle-deck-espanol
+Bigbang,Team Rocket's Mewtwo ex League Battle Deck INGLÉS,40990,True,Battle Deck,,EN,https://bigbang.cl/products/team-rockets-mewtwo-ex-league-battle-deck-ingles
+Bigbang,Pitch Black Booster Bundle ESPAÑOL,37990,True,Booster Bundle,Pitch Black,ES,https://bigbang.cl/products/pitch-black-booster-bundle-espanol
 Bigbang,Delta Reign Booster Bundle INGLÉS,36990,True,Booster Bundle,Delta Reign,EN,https://bigbang.cl/products/delta-reign-booster-bundle-ingles
 Bigbang,Delta Reign Booster Bundle ESPAÑOL,36990,True,Booster Bundle,Delta Reign,ES,https://bigbang.cl/products/delta-reign-booster-bundle-espanol
 Bigbang,Perfect Order Booster Bundle ESPAÑOL,36990,True,Booster Bundle,Perfect Order,ES,https://bigbang.cl/products/perfect-order-booster-bundle-espanol
+Bigbang,Chaos Rising Booster Bundle INGLÉS,36990,True,Booster Bundle,Chaos Rising,EN,https://bigbang.cl/products/chaos-rising-booster-bundle-ingles
 Bigbang,30th Celebration ex Tin INGLÉS,35990,True,Tin,30th Celebration,EN,https://bigbang.cl/products/30th-celebration-ex-tin-ingles
 Bigbang,Mega Battle Deck Gengar ex / Diancie ex ESPAÑOL – SEGUNDA SELECCIÓN,35990,True,Battle Deck,,ES,https://bigbang.cl/products/mega-battle-deck-gengar-ex-diancie-ex-espanol
 Bigbang,30th Celebration ex Box ESPAÑOL,35990,True,Collection,30th Celebration,ES,https://bigbang.cl/products/30th-celebration-ex-box-espanol
 Bigbang,30th Celebration ex Box INGLÉS,35990,True,Collection,30th Celebration,EN,https://bigbang.cl/products/30th-celebration-ex-box-ingles
 Bigbang,30th Celebration Battle Deck INGLÉS,34990,True,Battle Deck,30th Celebration,EN,https://bigbang.cl/products/30th-celebration-battle-deck-ingles
-Bigbang,Team Rocket's Mewtwo ex League Battle Deck INGLÉS,32990,True,Battle Deck,,EN,https://bigbang.cl/products/team-rockets-mewtwo-ex-league-battle-deck-ingles
+Bigbang,First Partner Illustration Collection (Q2 2026) INGLÉS,31990,False,Collection,,EN,https://bigbang.cl/products/first-partner-illustration-collection-q2-2026-ingles
 Bigbang,30th Celebration Battle Deck ESPAÑOL,31990,True,Battle Deck,30th Celebration,ES,https://bigbang.cl/products/30th-celebration-battle-deck-espanol
 Bigbang,Slashing Legends Tin INGLÉS – SEGUNDA SELECCIÓN,31990,False,Tin,,EN,https://bigbang.cl/products/slashing-legends-tin-ingles
 Bigbang,30th Celebration Tech Sticker Collection INGLÉS,30490,True,Collection,30th Celebration,EN,https://bigbang.cl/products/30th-celebration-tech-sticker-collection-ingles
@@ -496,35 +501,30 @@ Bigbang,Delta Reign Build & Battle Box ESPAÑOL,29990,True,Build & Battle,Delta 
 Bigbang,Delta Reign Build & Battle Box INGLÉS,29990,True,Build & Battle,Delta Reign,EN,https://bigbang.cl/products/delta-reign-build-battle-box-ingles
 Bigbang,Mega Forces Tin (Q3 2026) ESPAÑOL,29990,True,Tin,Mega Evolution,ES,https://bigbang.cl/products/mega-forces-tin-q3-2026-espanol
 Bigbang,Mega Charizard Tin (2026) ESPAÑOL,29990,True,Tin,Mega Evolution,ES,https://bigbang.cl/products/mega-charizard-tin-2026-espanol
+Bigbang,Pitch Black Build & Battle Box INGLÉS,29990,True,Build & Battle,Pitch Black,EN,https://bigbang.cl/products/pitch-black-build-battle-box-ingles
+Bigbang,Chaos Rising Build & Battle Box INGLÉS,29990,True,Build & Battle,Chaos Rising,EN,https://bigbang.cl/products/chaos-rising-build-battle-box-ingles
+Bigbang,Perfect Order Build & Battle Box INGLÉS,29990,True,Build & Battle,Perfect Order,EN,https://bigbang.cl/products/perfect-order-build-battle-box-ingles
 Bigbang,SV10.5 Black Bolt & White Flare - Unova Poster Collection INGLÉS,26990,True,Collection,Black Bolt,EN,https://bigbang.cl/products/sv10-5-black-bolt-white-flare-unova-poster-collection-ingles
 Bigbang,30th Celebration Mini Tin INGLÉS,25990,True,Mini Tin,30th Celebration,EN,https://bigbang.cl/products/30th-celebration-mini-tin-ingles
-Bigbang,Pitch Black Booster Bundle ESPAÑOL,25990,True,Booster Bundle,Pitch Black,ES,https://bigbang.cl/products/pitch-black-booster-bundle-espanol
 Bigbang,First Partner Illustration Collection Series 3 (Q3 2026) ESPAÑOL,24990,True,Collection,,ES,https://bigbang.cl/products/first-partner-illustration-collection-series-3-q3-2026-espanol
 Bigbang,First Partner Illustration Collection Series 3 (Q3 2026) INGLÉS,24990,True,Collection,,EN,https://bigbang.cl/products/first-partner-illustration-collection-series-3-q3-2026-ingles
 Bigbang,First Partner Illustration Collection Series 2 (Q2 2026) ESPAÑOL,24990,True,Collection,,ES,https://bigbang.cl/products/first-partner-illustration-collection-series-2-q2-2026-espanol
 Bigbang,Mega Moonlit Tin ESPAÑOL,24990,True,Tin,,ES,https://bigbang.cl/products/mega-moonlit-tin-espanol
-Bigbang,Chaos Rising Booster Bundle INGLÉS,24990,True,Booster Bundle,Chaos Rising,EN,https://bigbang.cl/products/chaos-rising-booster-bundle-ingles
 Bigbang,30th Celebration Tech Sticker Collection ESPAÑOL,24490,True,Collection,30th Celebration,ES,https://bigbang.cl/products/30th-celebration-tech-sticker-collection-espanol
-Bigbang,Mega Lucario ex League Battle Deck INGLÉS,22990,True,Battle Deck,Mega Evolution,EN,https://bigbang.cl/products/mega-lucario-ex-league-battle-deck-ingles
-Bigbang,Mega Lucario ex League Battle Deck ESPAÑOL,22990,True,Battle Deck,Mega Evolution,ES,https://bigbang.cl/products/mega-lucario-ex-league-battle-deck-espanol
-Bigbang,Pitch Black Build & Battle Box INGLÉS,21990,True,Build & Battle,Pitch Black,EN,https://bigbang.cl/products/pitch-black-build-battle-box-ingles
-Bigbang,Perfect Order Build & Battle Box INGLÉS,20990,True,Build & Battle,Perfect Order,EN,https://bigbang.cl/products/perfect-order-build-battle-box-ingles
-Bigbang,First Partner Illustration Collection (Q2 2026) INGLÉS,19990,False,Collection,,EN,https://bigbang.cl/products/first-partner-illustration-collection-q2-2026-ingles
 Bigbang,Deck Crafter's Collection ESPAÑOL,19990,True,Collection,,ES,https://bigbang.cl/products/deck-crafters-collection-espanol
 Bigbang,Deck Crafter's Collection INGLÉS,19990,True,Collection,,EN,https://bigbang.cl/products/deck-crafters-collection-ingles
 Bigbang,Delta Reign 3-Pack Blister ESPAÑOL,18990,True,Blister,Delta Reign,ES,https://bigbang.cl/products/delta-reign-3-pack-blister-espanol
 Bigbang,Delta Reign 3-Pack Blister INGLÉS,18990,True,Blister,Delta Reign,EN,https://bigbang.cl/products/delta-reign-3-pack-blister-ingles
-Bigbang,Chaos Rising Build & Battle Box INGLÉS,18990,True,Build & Battle,Chaos Rising,EN,https://bigbang.cl/products/chaos-rising-build-battle-box-ingles
+Bigbang,Pitch Black 3-Pack Blister INGLÉS,18990,False,Blister,Pitch Black,EN,https://bigbang.cl/products/pitch-black-3-pack-blister-ingles
+Bigbang,Pitch Black 3-Pack Blister ESPAÑOL,18990,True,Blister,Pitch Black,ES,https://bigbang.cl/products/pitch-black-3-pack-blister-espanol
+Bigbang,Chaos Rising 3-Pack Blister INGLÉS,18990,True,Blister,Chaos Rising,EN,https://bigbang.cl/products/chaos-rising-3-pack-blister-ingles
+Bigbang,Chaos Rising 3-Pack Blister ESPAÑOL,18990,True,Blister,Chaos Rising,ES,https://bigbang.cl/products/chaos-rising-3-pack-blister-espanol
+Bigbang,Perfect Order 3-Pack Blister INGLÉS,18990,True,Blister,Perfect Order,EN,https://bigbang.cl/products/perfect-order-3-pack-blister-ingles
+Bigbang,Perfect Order 3-Pack Blister ESPAÑOL,18990,True,Blister,Perfect Order,ES,https://bigbang.cl/products/perfect-order-3-pack-blister-espanol
 Bigbang,Mega Heroes Mini Tin ESPAÑOL,14990,True,Mini Tin,,ES,https://bigbang.cl/products/mega-heroes-mini-tin-espanol
-Bigbang,Chaos Rising 3-Pack Blister INGLÉS,13990,True,Blister,Chaos Rising,EN,https://bigbang.cl/products/chaos-rising-3-pack-blister-ingles
-Bigbang,Chaos Rising 3-Pack Blister ESPAÑOL,13990,True,Blister,Chaos Rising,ES,https://bigbang.cl/products/chaos-rising-3-pack-blister-espanol
 Bigbang,Enhanced 2-Pack Blister (Oct 2025) INGLÉS,13990,True,Blister,,EN,https://bigbang.cl/products/enhanced-2-pack-blister-oct-2025-ingles
-Bigbang,Pitch Black 3-Pack Blister INGLÉS,12990,False,Blister,Pitch Black,EN,https://bigbang.cl/products/pitch-black-3-pack-blister-ingles
-Bigbang,Pitch Black 3-Pack Blister ESPAÑOL,12990,True,Blister,Pitch Black,ES,https://bigbang.cl/products/pitch-black-3-pack-blister-espanol
-Bigbang,Perfect Order 3-Pack Blister INGLÉS,12990,True,Blister,Perfect Order,EN,https://bigbang.cl/products/perfect-order-3-pack-blister-ingles
-Bigbang,Perfect Order 3-Pack Blister ESPAÑOL,11990,True,Blister,Perfect Order,ES,https://bigbang.cl/products/perfect-order-3-pack-blister-espanol
+Bigbang,Pitch Black Checklane Blister INGLÉS,8990,True,Blister,Pitch Black,EN,https://bigbang.cl/products/pitch-black-checklane-blister-ingles
 Bigbang,Delta Reign Checklane Blister INGLÉS,7990,True,Blister,Delta Reign,EN,https://bigbang.cl/products/delta-reign-checklane-blister-ingles
-Bigbang,Pitch Black Checklane Blister INGLÉS,6990,True,Blister,Pitch Black,EN,https://bigbang.cl/products/pitch-black-checklane-blister-ingles
 Bigbang,Obsidian Flames Booster ESPAÑOL,6990,True,Booster Pack,Obsidian Flames,ES,https://bigbang.cl/products/obsidian-flames-booster-espanol
 Bigbang,Journey Together Booster INGLÉS,6990,True,Booster Pack,Journey Together,EN,https://bigbang.cl/products/journey-together-booster-ingles
 Bigbang,Delta Reign Sleeved Booster ESPAÑOL,5990,True,Booster Pack,Delta Reign,ES,https://bigbang.cl/products/delta-reign-sleeved-booster-espanol
@@ -541,7 +541,7 @@ Bigbang,Chaos Rising Booster ESPAÑOL,5990,True,Booster Pack,Chaos Rising,ES,htt
 Bigbang,Perfect Order Sleeved Booster INGLÉS,5990,True,Booster Pack,Perfect Order,EN,https://bigbang.cl/products/perfect-order-sleeved-booster-ingles
 Bigbang,Perfect Order Sleeved Booster ESPAÑOL,5990,True,Booster Pack,Perfect Order,ES,https://bigbang.cl/products/perfect-order-sleeved-booster-espanol
 Bigbang,Perfect Order Booster ESPAÑOL,5990,True,Booster Pack,Perfect Order,ES,https://bigbang.cl/products/perfect-order-booster-espanol
-Bigbang,Perfect Order Booster INGLÉS,5990,True,Booster Pack,Perfect Order,EN,https://bigbang.cl/products/perfect-order-booster-ingles
+Bigbang,Perfect Order Booster INGLÉS,5990,False,Booster Pack,Perfect Order,EN,https://bigbang.cl/products/perfect-order-booster-ingles
 Bigbang,Mega Evolution - Sleeved Booster Español,5000,True,Booster Pack,Mega Evolution,ES,https://bigbang.cl/products/mega-evolution-sleeved-booster-espanol
 CardNexus,Black Bolt Booster Bundle [Inglés],79990,True,Booster Bundle,Black Bolt,EN,https://cardnexus.cl/product/black-bolt-booster-bundle-ingles/
 CardNexus,Delta Reign Elite Trainer Box [Inglés],59990,True,Elite Trainer Box,Delta Reign,EN,https://cardnexus.cl/product/delta-reign-elite-trainer-box-ingles/
@@ -574,7 +574,6 @@ Collector Center,Mega Evolution Perfect Order - Booster Box - Español,159990,Tr
 Collector Center,Mega Evolution Pitch Black- Booster Box - Español,159990,True,Booster Box,Pitch Black,ES,https://collectorcenter.cl/products/preventa-17-07-26-mega-evolution-pitch-black-booster-box-espanol
 Collector Center,Premium Figure Collection Pokémon TCG: Prismatic Evolutions - Ingles,149990,True,Premium Collection,Prismatic Evolutions,EN,https://collectorcenter.cl/products/preventa-26-09-2025-premium-figure-collection-pokemon-tcg-prismatic-evolutions-ingles
 Collector Center,Mega Dream Booster Box - M2.5 - Japonés,149990,True,Booster Box,Mega Dream ex,JP,https://collectorcenter.cl/products/llegada-23-01-26-mega-dream-booster-box-m2-5-japones
-Collector Center,Scarlet & Violet: Prismatic Evolutions Super Premium Collection - Ingles,139990,True,Super Premium Collection,Prismatic Evolutions,EN,https://collectorcenter.cl/products/preventa-16-05-25-scarlet-violet-prismatic-evolutions-ultra-premium-collection-ingles
 Collector Center,Storm Emeralda Booster Box -ME6 - Japonés,139990,True,Booster Box,,JP,https://collectorcenter.cl/products/abyss-eye-booster-box-me6-japones
 Collector Center,Mega Evolution: Ascended Heroes - Elite Trainer Box - Ingles,129990,True,Elite Trainer Box,Ascended Heroes,EN,https://collectorcenter.cl/products/preventa-30-01-2026-mega-evolution-ascended-heroes-elite-trainer-box-ingles
 Collector Center,Abyss Eye Booster Box -ME5 - Japonés,124990,True,Booster Box,,JP,https://collectorcenter.cl/products/abyss-eye-booster-box-me5m-japones
@@ -590,9 +589,6 @@ Collector Center,Mega Evolution Chaos Rising - Elite Trainer Box - Ingles,52490,
 Collector Center,30th Celebration – Binder Collection – Inglés,52490,True,Collection,30th Celebration,EN,https://collectorcenter.cl/products/preventa-02-10-26-30th-celebration-binder-collection-ingles
 Collector Center,Mega Evolution Chaos Rising - Elite Trainer Box - Español,50490,True,Elite Trainer Box,Chaos Rising,ES,https://collectorcenter.cl/products/preventa-18-05-26-mega-evolution-chaos-rising-elite-trainer-box-espanol
 Collector Center,Mega Evolution (Base Set) - Booster Bundle - Ingles,49990,True,Booster Bundle,Mega Evolution,EN,https://collectorcenter.cl/products/preventa-26-09-25-mega-evolution-booster-bundle-ingles
-Collector Center,Mega Evolution Perfect Order - Elite Trainer Box - Ingles,49990,True,Elite Trainer Box,Perfect Order,EN,https://collectorcenter.cl/products/mega-evolution-perfect-order-elite-trainer-box-ingles
-Collector Center,Mega Evolution: Ascended Heroes - First Partners Deluxe Pin Collection – Ingles,49990,True,Collection,Ascended Heroes,EN,https://collectorcenter.cl/products/preventa-20-03-2026-mega-evolution-ascended-heroes-first-partners-deluxe-pin-ingles
-Collector Center,30th Celebration - Figure Collection (Mewtwo) - Inglés,48990,True,Collection,30th Celebration,EN,https://collectorcenter.cl/products/preventa-16-09-26-30th-celebration-figure-collection-mew-ingles
 Collector Center,30th Celebration - Figure Collection (Mew) - Español,44990,True,Collection,30th Celebration,ES,https://collectorcenter.cl/products/preventa-16-09-26-30th-celebration-figure-collection-mewtwo-espanol
 Collector Center,30th Celebration - Figure Collection (Mewtwo) - Español,44990,True,Collection,30th Celebration,ES,https://collectorcenter.cl/products/preventa-06-11-26-30th-celebration-figure-collection-mewtwo-espanol
 Collector Center,Mega Venusaur ex Premium Collection - Español,44990,True,Premium Collection,Mega Evolution,ES,https://collectorcenter.cl/products/mega-venusaur-ex-premium-collection-espanol
@@ -609,17 +605,13 @@ Collector Center,Mega Lucario ex - League Battle Deck – Ingles,29990,True,Batt
 Collector Center,Team Rocket's Mewtwo Ex - League Battle Deck – Español,29990,True,Battle Deck,,ES,https://collectorcenter.cl/products/preventa-7-11-2025-team-rockets-mewtwo-ex-league-battle-deck-ingles-copia
 Collector Center,Team Rocket's Mewtwo Ex - League Battle Deck – Ingles,29990,True,Battle Deck,,EN,https://collectorcenter.cl/products/preventa-7-11-2025-team-rockets-mewtwo-ex-league-battle-deck-ingles
 Collector Center,30th Celebration - Ex Battle Deck (Umbreon) – Español,29990,True,Battle Deck,30th Celebration,ES,https://collectorcenter.cl/products/preventa-30-10-26-30th-celebration-ex-battle-deck-umbreon-espanol
-Collector Center,30th Celebration - Ex Battle Deck (Espeon) – Español,29990,True,Battle Deck,30th Celebration,ES,https://collectorcenter.cl/products/preventa-30-10-26-30th-celebration-ex-battle-deck-espeon-espanol
 Collector Center,Pokémon TCG Mega Evolution - Delta Reign - Booster Bundle - Español,29990,True,Booster Bundle,Delta Reign,ES,https://collectorcenter.cl/products/preventa-06-11-2026-pokemon-tcg-mega-evolution-delta-reign-booster-bundle-espanol
 Collector Center,Mega Evolution Perfect Order - Booster Bundle - Ingles,28990,True,Booster Bundle,Perfect Order,EN,https://collectorcenter.cl/products/mega-evolution-perfect-order-booster-bundle-ingles
 Collector Center,Mega Evolution: Ascended Heroes - First Partners Deluxe Pin Collection – Español,27990,True,Collection,Ascended Heroes,ES,https://collectorcenter.cl/products/preventa-20-03-2026-mega-evolution-ascended-heroes-first-partners-deluxe-pin-espanol
-Collector Center,"30th Celebration – Mini Tin (1 unidad, diseño al azar) - Inglés",27990,True,Mini Tin,30th Celebration,EN,https://collectorcenter.cl/products/preventa-02-10-26-30th-celebration-mini-tin-diseno-al-azar-ingles
 Collector Center,Slashing Legends – Tin - Español (Koraidon Ex),27990,True,Tin,,ES,https://collectorcenter.cl/products/slashing-legends-tin-espanol-koraidon-ex-1
 Collector Center,Slashing Legends – Tin - Español (Zacian ex),27990,True,Tin,,ES,https://collectorcenter.cl/products/slashing-legends-tin-espanol-zacian-ex
 Collector Center,Mega Evolution Chaos Rising - Booster Bundle - Ingles,26990,True,Booster Bundle,Chaos Rising,EN,https://collectorcenter.cl/products/preventa-18-05-26-mega-evolution-chaos-rising-booster-bundle-ingles
 Collector Center,Mega Evolution Chaos Rising - Booster Bundle - Español,26990,True,Booster Bundle,Chaos Rising,ES,https://collectorcenter.cl/products/preventa-18-05-26-mega-evolution-chaos-rising-booster-bundle-ingles-copia
-Collector Center,Pokemon TCG Mega Evolution - Ascended Heroes Mega Meganium ex Box - Español,26490,True,Collection,Ascended Heroes,ES,https://collectorcenter.cl/products/pokemon-tcg-mega-evolution-ascended-heroes-mega-meganium-ex-box-espanol
-Collector Center,Pokemon TCG Mega Evolution - Ascended Heroes Mega Emboar ex Box - Español,26490,True,Collection,Ascended Heroes,ES,https://collectorcenter.cl/products/pokemon-tcg-mega-evolution-ascended-heroes-mega-emboar-ex-box-espanol
 Collector Center,Mega Evolution Perfect Order - Booster Bundle - Español,25490,True,Booster Bundle,Perfect Order,ES,https://collectorcenter.cl/products/preventa-23-03-26-mega-evolution-perfect-order-booster-bundle-espanol
 Collector Center,Pokémon: Mega Moonlit Tin (MEGA CLEFABLE) - Inglés,24990,True,Tin,Mega Evolution,EN,https://collectorcenter.cl/products/preventa-05-06-2026-pokemon-mega-moonlit-tin-mega-clefable-copia
 Collector Center,Mega Forces Tin (MEGA DRAGONITE) - ESPAÑOL,24990,True,Tin,Mega Evolution,ES,https://collectorcenter.cl/products/mega-forces-tin-mega-dragonite-espanol
@@ -631,12 +623,9 @@ Collector Center,Deck Crafter's Collection - Español,19990,True,Collection,,ES,
 Collector Center,Deck Crafter's Collection - Inglés,19990,True,Collection,,EN,https://collectorcenter.cl/products/deck-crafters-collection-ingles
 Collector Center,Mega Dream Booster Pack - M2.5 - Japonés,19990,True,Booster Pack,Mega Dream ex,JP,https://collectorcenter.cl/products/llegada-23-01-26-mega-dream-booster-pack-m2-5-japones
 Collector Center,"Enhanced 2 Pack Blister ""Ghost"" - inglés",19990,True,Blister,,EN,https://collectorcenter.cl/products/enhanced-2-pack-blister-ghost-ingles
-Collector Center,Pokemon TCG Pokeball Tin (Q4 2025) (Español),18990,True,Tin,,ES,https://collectorcenter.cl/products/pokemon-tcg-pokeball-tin-q4-2025-espanol
-Collector Center,Mega Evolution (Base Set) - 3 Pack Blister - Español (Psyduck),16990,True,Blister,Mega Evolution,ES,https://collectorcenter.cl/products/preventa-26-09-25-mega-evolution-3-pack-blister-espanol-psyduck
 Collector Center,Pokémon TCG Mega Evolution - Delta Reign - 3 pack blister - Inglés,16990,True,Blister,Delta Reign,EN,https://collectorcenter.cl/products/preventa-06-11-2026-pokemon-tcg-mega-evolution-delta-reign-3-pack-blister-ingles
 Collector Center,Mega Evolution (Base Set) - 3 Pack Blister - Español (Golduck),15990,True,Blister,Mega Evolution,ES,https://collectorcenter.cl/products/preventa-26-09-25-mega-evolution-3-pack-blister-espanol-golduck
 Collector Center,Pokémon TCG Mega Evolution - Delta Reign - 3 pack blister - Español,15990,True,Blister,Delta Reign,ES,https://collectorcenter.cl/products/preventa-06-11-2026-pokemon-tcg-mega-evolution-delta-reign-3-pack-blister-espanol
-Collector Center,Scarlet & Violet: White Flare - Tech Sticker Collection - Español,14990,True,Collection,White Flare,ES,https://collectorcenter.cl/products/scarlet-violet-white-flare-tech-sticker-collection-espanol
 Collector Center,Scarlet & Violet: Surging Sparks - 3 Pack Blister - Español (Quagsire),14990,True,Blister,Surging Sparks,ES,https://collectorcenter.cl/products/scarlet-violet-surgin-sparks-3-pack-blister-espanol-quagsire
 Collector Center,Mega Evolution Phantasmal Flames - 3 Pack Blister - Español (Weavile),14990,True,Blister,Phantasmal Flames,ES,https://collectorcenter.cl/products/preventa-14-11-25-mega-evolution-phantasmal-flames-3-pack-blister-espanol-weavile
 Collector Center,Mega Evolution Perfect Order - 3 Pack Blister - Inglés (Chikorita),13990,True,Blister,Perfect Order,EN,https://collectorcenter.cl/products/mega-evolution-perfect-order-3-pack-blister-ingles-chikorita
@@ -649,12 +638,10 @@ Collector Center,Scarlet & Violet Black Bolt & White Flare – Unova Collection 
 Collector Center,Scarlet & Violet Black Bolt & White Flare – Unova Collection – Mini Tin x1 (envío al azar) – Español,13990,True,Mini Tin,Black Bolt,ES,https://collectorcenter.cl/products/scarlet-violet-prismatic-evolutions-mini-tin-x1-envio-al-azar-espanol-copia
 Collector Center,Mega Evolution: Ascended Heroes - Collection (Erika’s Tangela )- Español,13490,True,Collection,Ascended Heroes,ES,https://collectorcenter.cl/products/preventa-30-01-2026-mega-evolution-ascended-heroes-collection-erika-s-tangela-espanol
 Collector Center,Mega Evolution: Ascended Heroes - Collection (Larry’s Komala)- Español,13490,True,Collection,Ascended Heroes,ES,https://collectorcenter.cl/products/mega-evolution-ascended-heroe-collection-ingles-copia
-Collector Center,Enhanced 2 Pack Blister - inglés,12990,True,Blister,,EN,https://collectorcenter.cl/products/scarlet-violet-brecha-paradojica-3-pack-blister-espanol-arctibax-copia
 Collector Center,Mega Evolution Pitch Black- 3 Pack Blister - Español,12990,True,Blister,Pitch Black,ES,https://collectorcenter.cl/products/preventa-18-05-26-mega-evolution-pitch-black-3-pack-blister-espanol
 Collector Center,Mega Evolution Chaos Rising - 3 Pack Blister (Charmeleon) - Español,12490,True,Blister,Chaos Rising,ES,https://collectorcenter.cl/products/preventa-18-05-26-mega-evolution-chaos-rising-3-pack-blister-charmeleon-espanol
 Collector Center,Pokémon TCG: Chaos Rising - Checklane Blister (Toxel) - Inglés,8490,True,Blister,Chaos Rising,EN,https://collectorcenter.cl/products/pokemon-tcg-chaos-rising-checklane-blister-toxel-ingles
 Collector Center,Pokémon TCG: Paradox Rift - Checklane Blister (Sinistea) - Inglés,8490,True,Blister,Paradox Rift,EN,https://collectorcenter.cl/products/pokemon-tcg-paradox-rift-checklane-blister-sinistea-ingles
-Collector Center,Scarlet & Violet: Stellar Crown - Coin Blister - Inglés (Porygon2),7990,True,Blister,Stellar Crown,EN,https://collectorcenter.cl/products/scarlet-violet-stellar-crown-coin-blister-ingles-porygon2
 Collector Center,Pokémon TCG: Delta Reignt - Checklane Blister (Spritzee) - Inglés,7990,True,Blister,Delta Reign,EN,https://collectorcenter.cl/products/pokemon-tcg-delta-reignt-checklane-blister-spritzee-ingles
 Collector Center,Mega Evolution Pitch Black- Sleeved Booster Pack - Español,6990,True,Booster Pack,Pitch Black,ES,https://collectorcenter.cl/products/preventa-17-07-26-mega-evolution-pitch-black-sleeved-booster-pack-espanol
 Collector Center,Pokémon TCG Mega Evolution - Delta Reign - Booster Pack - Inglés,5990,True,Booster Pack,Delta Reign,EN,https://collectorcenter.cl/products/preventa-23-10-2026-pokemon-tcg-mega-evolution-delta-reign-booster-pack-ingles
@@ -822,7 +809,6 @@ DeckSwap,Pokémon TCG: Journey Together Booster Pack – Español,6990,True,Boos
 DeckSwap,Pokémon TCG – Pitch Black Sleeved Booster Pack – Español,5990,True,Booster Pack,Pitch Black,ES,https://deckswap.cl/pokemon-tcg/pokmon-tcg-pitch-black-sleeved-booster-pack-espaol/
 DeckSwap,Pokémon TCG: Chaos Rising Booster Pack – Español,5990,True,Booster Pack,Chaos Rising,ES,https://deckswap.cl/chaos-rising/pokmon-tcg-chaos-rising-booster-pack-espaol/
 DeckSwap,Pokémon TCG: Chaos Rising Sleeved Booster – Español,5990,True,Booster Pack,Chaos Rising,ES,https://deckswap.cl/chaos-rising/pokemon-tcg-chaos-rising-sleeved-booster-espanol/
-Drawn,30th Celebration Night Out Ultra-Premium Collection INGLES,299990,True,Ultra Premium Collection,30th Celebration,EN,https://drawn.cl/products/30th-celebration-night-out-ultra-premium-collection-ingles
 Drawn,Figure Collection - Prismatic Evolutions INGLES,179990,True,Collection,Prismatic Evolutions,EN,https://drawn.cl/products/figure-collection-prismatic-evolutions
 Drawn,Booster Box - PITCH BLACK INGLES,159990,True,Booster Box,Pitch Black,EN,https://drawn.cl/products/booster-box-pitch-black-ingles
 Drawn,Super Premium Collection - Prismatic Evolutions INGLES,159990,True,Super Premium Collection,Prismatic Evolutions,EN,https://drawn.cl/products/super-premium-collection-prismatic-evolutions
@@ -830,7 +816,6 @@ Drawn,Booster Box - Obsidian Flames ESPAÑOL,149990,True,Booster Box,Obsidian Fl
 Drawn,Booster Box - PITCH BLACK ESPAÑOL,139990,False,Booster Box,Pitch Black,ES,https://drawn.cl/products/preventa-booster-box-pitch-black-espanol
 Drawn,Elite Trainer Box - Ascended Heroes INGLES,124990,True,Elite Trainer Box,Ascended Heroes,EN,https://drawn.cl/products/elite-trainer-box-ascended-heroes-ingles
 Drawn,Premium Poster Collection Ascended Heroes INGLES (Diseño al azar),119990,True,Collection,Ascended Heroes,EN,https://drawn.cl/products/premium-poster-collection-ascended-heroes-espanol-diseno-al-azar
-Drawn,Elite Trainer Box - Destined Rivals INGLES,109990,True,Elite Trainer Box,Destined Rivals,EN,https://drawn.cl/products/elite-trainer-box-destined-rivals
 Drawn,Booster Pack Destined Rivals x10 - INGLES,99990,True,Case,Destined Rivals,EN,https://drawn.cl/products/booster-pack-destined-rivals-x10-ingles
 Drawn,Booster Pack Mega Evolution x10 - INGLES,89990,True,Case,Mega Evolution,EN,https://drawn.cl/products/booster-pack-mega-evolution-x10-ingles
 Drawn,Elite Trainer Box - Ascended Heroes ESPAÑOL,79990,True,Elite Trainer Box,Ascended Heroes,ES,https://drawn.cl/products/elite-trainer-box-ascended-heroes
@@ -863,7 +848,6 @@ Drawn,Booster Bundle - PITCH BLACK ESPAÑOL,29990,True,Booster Bundle,Pitch Blac
 Drawn,Booster Bundle Delta Reign - ESPAÑOL,29990,True,Booster Bundle,Delta Reign,ES,https://drawn.cl/products/preventa-booster-bundle-delta-reign-espanol
 Drawn,30th Celebration - Tech Sticker Collection INGLES,29990,True,Collection,30th Celebration,EN,https://drawn.cl/products/30th-celebration-tech-sticker-collection-ingles
 Drawn,Pokemon TCG - First Partner Illustration Collection Q3 ESPAÑOL,29990,True,Collection,,ES,https://drawn.cl/products/pokemon-tcg-first-partner-illustration-collection-q3-espanol
-Drawn,30th Celebtration - Poster Collection INGLES,25990,True,Collection,30th Celebration,EN,https://drawn.cl/products/30th-celebtration-poster-collection
 Drawn,30th Celebtration - Poster Collection ESPAÑOL,24990,True,Collection,30th Celebration,ES,https://drawn.cl/products/30th-celebtration-poster-collection-espanol
 Drawn,30th Celebration - Tech Sticker Collection (Diseño al azar) ESPAÑOL,24990,True,Collection,30th Celebration,ES,https://drawn.cl/products/30th-celebration-tech-sticker-collection-espanol
 Drawn,Build & Battle kit - Perfect Order INGLES,22990,True,Build & Battle,Perfect Order,EN,https://drawn.cl/products/build-battle-kit-perfect-order-ingles
@@ -874,7 +858,6 @@ Drawn,Blister Pack - Delta Reign INGLES,19990,True,Blister,Delta Reign,EN,https:
 Drawn,Blister Pack - Delta Reign ESPAÑOL,17990,True,Blister,Delta Reign,ES,https://drawn.cl/products/preventa-blister-pack-delta-reign-espanol
 Drawn,Mini Tin - Prismatic Evolutions ESPAÑOL,17990,True,Mini Tin,Prismatic Evolutions,ES,https://drawn.cl/products/mini-tin-prismatic-evolutions
 Drawn,Pokémon TCG: Mega Evolution – Ascended Heroes Booster Pack Inglés,11990,True,Booster Pack,Ascended Heroes,EN,https://drawn.cl/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-pack-ingles
-Drawn,Mini Tin - Mega Heroes (Diseño al Azar) ESPAÑOL,11990,True,Mini Tin,,ES,https://drawn.cl/products/mini-tin-mega-heroes-diseno-al-azar
 Drawn,Booster Pack : 30th Celebtration - Ingles,9990,True,Booster Pack,30th Celebration,EN,https://drawn.cl/products/booster-pack-30th-celebtration-ingles
 Drawn,Scarlet & Violet: Destined Rivals - Booster Pack - Inglés,9990,True,Booster Pack,Destined Rivals,EN,https://drawn.cl/products/scarlet-violet-destined-rivals-booster-pack-ingles
 Drawn,Pokémon TCG: Mega Evolution – Ascended Heroes Booster Pack Español,7990,True,Booster Pack,Ascended Heroes,ES,https://drawn.cl/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-pack-espanol
@@ -1025,7 +1008,6 @@ Dyskeu,Pokémon Colección Ascenso Heroico – Erika- Español,13490,False,Colle
 Dyskeu,Pokémon TCG: 30th Celebretion | Sobre | Ingles,8000,False,Booster Pack,30th Celebration,EN,https://dyskeu.cl/producto/pokemon-tcg-30th-celebretion-sobre-ingles/
 Dyskeu,Pokemon | Mazo Tinieblas Umbrías | Español,8000,True,Battle Deck,,ES,https://dyskeu.cl/producto/pokemon-mazo-tinieblas-umbrias-espanol/
 Dyskeu,Pokemon | Mazo Caos Creciente (al Azar) | Español,8000,True,Battle Deck,Chaos Rising,ES,https://dyskeu.cl/producto/pokemon-mazo-caos-creciente-al-azar-espanol/
-Dyskeu,Mazo Prelanzamiento (Al Azar) Llamarada Fantasmal Español,8000,False,Battle Deck,,ES,https://dyskeu.cl/producto/mazo-prelanzamiento-al-azar-llamarada-fantasmal-espanol/
 Dyskeu,Pokémon TCG: Surging Spark | Sobre Blister | Español,7000,True,Blister,Surging Sparks,ES,https://dyskeu.cl/producto/pokemon-tcg-surging-spark-sobre-blister-ingles/
 Dyskeu,Pokémon TCG: Llamas Obsidianas | Sobre | Español,6000,False,Booster Pack,Obsidian Flames,ES,https://dyskeu.cl/producto/pokemon-tcg-llamas-obsidiana-sobre-espanol/
 Dyskeu,Pokémon TCG: Delta Reign | Sobre | Ingles,6000,True,Booster Pack,Delta Reign,EN,https://dyskeu.cl/producto/sobres-pokemon-mega-evolucion-delta-reign-ingles/
@@ -1181,7 +1163,7 @@ Falabella,Colección de torneos premium Pokémon TCG Lillie,229679,True,Collecti
 Falabella,Juego de cartas Pokémon Mega Brave Booster Box 30 paquetes,197679,True,Booster Box,,?,https://www.falabella.com/falabella-cl/product/158469560/juego-de-cartas-pokemon-mega-brave-booster-box-30-paquetes
 Falabella,Cofre coleccionista Pokémon Scream Tail Iron Valiant,186033,True,Collection,,?,https://www.falabella.com/falabella-cl/product/158469304/cofre-coleccionista-pokemon-scream-tail-iron-valiant
 Falabella,Colección Pokémon TCG con 6 paquetes de refuerzo,178111,True,Collection,,?,https://www.falabella.com/falabella-cl/product/158469265/coleccion-pokemon-tcg-con-6-paquetes-de-refuerzo
-Falabella,Juego de cartas Pokémon Reshiram ex con 4 sobres booster,148845,True,Booster Pack,,?,https://www.falabella.com/falabella-cl/product/158468590/juego-de-cartas-pokemon-reshiram-ex-con-4-sobres-booster
+Falabella,Juego de cartas Pokémon Reshiram ex con 4 sobres booster,148845,True,Collection,,?,https://www.falabella.com/falabella-cl/product/158468590/juego-de-cartas-pokemon-reshiram-ex-con-4-sobres-booster
 Falabella,Pokémon TCG - Caja Sellada Japonesa M4 Ninja Spinner (Giro Ninja) - 30 Sobres -,144990,True,Case,,JP,https://www.falabella.com/falabella-cl/product/158940022/pokemon-tcg-caja-sellada-japonesa-m4-ninja-spinner-giro-ninja-30-sobres
 Falabella,Pokémon TCG Delta Reing Elite Trainer Box Ingles,119990,True,Elite Trainer Box,,EN,https://www.falabella.com/falabella-cl/product/161242068/pokemon-tcg-delta-reing-elite-trainer-box-ingles
 Falabella,Paquete Booster Pokémon Mega Symphonia 5 cartas,105752,True,Booster Pack,,?,https://www.falabella.com/falabella-cl/product/158468680/paquete-booster-pokemon-mega-symphonia-5-cartas
@@ -1217,7 +1199,7 @@ Geekers,[NAVIDAD 2025] Pokémon TCG: Mega Evolution Phantasmal Flames – Elite 
 Geekers,Pokémon TCG 30th Celebration Ditto Premium Collection Español | Cartas Pokémon Originales Chile PRE VENTA,59990,False,Premium Collection,30th Celebration,ES,https://www.geekers.cl/pokemon-tcg-30th-celebration-figure-collection-espanol-cartas-pokemon-originales-chile-pre-venta-copia
 Geekers,Pokémon TCG 30th Celebration Figure Collection Inglés | Cartas Pokémon Originales Chile,59990,True,Collection,30th Celebration,EN,https://www.geekers.cl/pokemon-tcg-30th-celebration-figure-collection-ingles-cartas-pokemon-originales-chile-pre-venta-copia-2
 Geekers,Pokémon Delta Reign Elite Trainer Box | Cartas Pokémon Originales Chile,57990,True,Elite Trainer Box,Delta Reign,?,https://www.geekers.cl/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box
-Geekers,Pokémon TCG Mega Evolution – Delta Reign Booster Pack de 10 Sobres | Cartas Pokémon Originales Chile,56967,True,Booster Pack,Delta Reign,?,https://www.geekers.cl/meta-link-pokemon-tcg-delta-reign-pack-10-sobres-preventa
+Geekers,Pokémon TCG Mega Evolution – Delta Reign Booster Pack de 10 Sobres | Cartas Pokémon Originales Chile,56967,True,Case,Delta Reign,?,https://www.geekers.cl/meta-link-pokemon-tcg-delta-reign-pack-10-sobres-preventa
 Geekers,Pokémon TCG: Scarlet & Violet— Shrouded Fable — Elite Trainer Box Inglés,55990,False,Elite Trainer Box,Shrouded Fable,EN,https://www.geekers.cl/pokemon-tcg-scarlet-violet-shrouded-fable-elite-trainer-box
 Geekers,Pokémon TCG Scarlet & Violet – Prismatic Evolutions Booster Bundle Inglés | PREVENTA,46990,False,Booster Bundle,Prismatic Evolutions,EN,https://www.geekers.cl/pokemon-tcg-prismatic-evolutions-booster-bundle
 Geekers,Pokémon TCG 30th Celebration Binder Collection | Cartas Pokémon Originales Chile,44990,False,Collection,30th Celebration,?,https://www.geekers.cl/pokemon-30th-celebration-binder-collection
@@ -1268,7 +1250,7 @@ Geekers,Cartas Pokémon TCG Mega Evolution – Chaos Rising Chaos Rising Booster
 Geekers,Pokémon TCG Mega Evolution – Delta Reign Sleeved Booster | Cartas Pokémon Originales Chile PRE VENTA,4990,False,Booster Pack,Delta Reign,?,https://www.geekers.cl/pokemon-tcg-mega-evolution-delta-reign-sleeved-booster
 Goldsilver,Pokemon 30 Aniversario: Ultra Premium Collection Espeon Day - Umbreon Night / (Ingles) — Umbreon Night - Ingles,349990,False,Ultra Premium Collection,30th Celebration,EN,https://goldsilver.cl/products/preventa-pokemon-30-aniversario-ultra-premium-collection-espeon-day-umbreon-night-ingles?variant=48146331041969
 Goldsilver,Pokemon 30 Aniversario: Ultra Premium Collection Espeon Day - Umbreon Night / (Ingles) — Espeon Day - Ingles,299990,True,Ultra Premium Collection,30th Celebration,EN,https://goldsilver.cl/products/preventa-pokemon-30-aniversario-ultra-premium-collection-espeon-day-umbreon-night-ingles?variant=48146331074737
-Goldsilver,Pokémon Delta Reign: Booster Box (Ingles / Español) — Ingles,189990,True,Booster Box,Delta Reign,EN,https://goldsilver.cl/products/preventa-pokemon-delta-reign-booster-box-ingles-espanol?variant=48072572010673
+Goldsilver,Pokémon Delta Reign: Booster Box (Ingles / Español) — Ingles,189990,False,Booster Box,Delta Reign,EN,https://goldsilver.cl/products/preventa-pokemon-delta-reign-booster-box-ingles-espanol?variant=48072572010673
 Goldsilver,Pokémon Delta Reign: Booster Box (Ingles / Español) — Español,189990,True,Booster Box,Delta Reign,ES,https://goldsilver.cl/products/preventa-pokemon-delta-reign-booster-box-ingles-espanol?variant=48072572043441
 Goldsilver,[Preventa] Pokemon Destined Rivals - Elite Trainer Box Ingles,69990,True,Elite Trainer Box,Destined Rivals,EN,https://goldsilver.cl/products/preventa-pokemon-destined-rivals-elite-trainer-box-ingles
 Goldsilver,Pokémon Perfect Order - Elite Trainer Box (Español / Ingles) — Español,59990,True,Elite Trainer Box,Perfect Order,ES,https://goldsilver.cl/products/pokemon-perfect-order-elite-trainer-box-espanol-e-ingles?variant=47372113019057
@@ -1434,7 +1416,7 @@ Juegos Enroque,Pokemon TCG Scarlet and Violet Black Bolt & White Flare - Unova I
 Juegos Enroque,Pokemon TCG Scarlet and Violet Black Bolt & White Flare - Unova Illustration Collection — Español,30000,False,Collection,Black Bolt,ES,https://juegosenroque.cl/products/pokemon-tcg-scarlet-and-violet-black-bolt-white-flare-unova-illustration-collection?variant=54591890817097
 Juegos Enroque,Pokemon TCG Scarlet and Violet Destined Rivals - Build & Battle / Ingles,30000,False,Build & Battle,Destined Rivals,EN,https://juegosenroque.cl/products/pokemon-tcg-scarlet-and-violet-destined-rivals-build-battle-ingles
 Juegos Enroque,Pokemon TCG Scarlet and Violet Destined Rivals - Booster Bundle / Español,30000,False,Booster Bundle,Destined Rivals,ES,https://juegosenroque.cl/products/pokemon-tcg-scarlet-and-violet-destined-rivals-booster-bundle-espanol
-Juegos Enroque,Pokemon TCG - Mega Forces Tin Q3 2026 - Ingles — Mega Darkrai ex,30000,True,Tin,Mega Evolution,EN,https://juegosenroque.cl/products/pokemon-tcg-mega-force-tin-q3-2026-ingles?variant=42094887141449
+Juegos Enroque,Pokemon TCG - Mega Forces Tin Q3 2026 - Ingles — Mega Darkrai ex,30000,False,Tin,Mega Evolution,EN,https://juegosenroque.cl/products/pokemon-tcg-mega-force-tin-q3-2026-ingles?variant=42094887141449
 Juegos Enroque,Pokemon TCG - Mega Forces Tin Q3 2026 - Ingles — Mega Zeraora ex,30000,True,Tin,Mega Evolution,EN,https://juegosenroque.cl/products/pokemon-tcg-mega-force-tin-q3-2026-ingles?variant=42094887174217
 Juegos Enroque,Pokemon TCG - Mega Forces Tin Q3 2026 - Ingles — Mega Dragonite ex,30000,False,Tin,Mega Evolution,EN,https://juegosenroque.cl/products/pokemon-tcg-mega-force-tin-q3-2026-ingles?variant=42094887206985
 Juegos Enroque,Pokemon Tcg - Scarlet & Violet - Booster Bundle Ingles,30000,False,Booster Bundle,Scarlet & Violet,EN,https://juegosenroque.cl/products/pokemon-tcg-scarlet-violet-booster-bundle-ingles-poktcgs-vbbing
@@ -1444,7 +1426,7 @@ Juegos Enroque,Pokemon TCG Mega Evolution - Build & Battle Box — Inglés,29000
 Juegos Enroque,Pokemon TCG Mega Evolution - Build & Battle Box — Español,29000,False,Build & Battle,Mega Evolution,ES,https://juegosenroque.cl/products/pokemon-tcg-mega-evolution-build-battle-box?variant=54775087464521
 Juegos Enroque,Pokemon TCG Scarlet and Violet Journey Together - Build & Battle Box / Inglés,29000,False,Build & Battle,Journey Together,EN,https://juegosenroque.cl/products/pokemon-tcg-scarlet-and-violet-journey-together-build-battle-box-ingles
 Juegos Enroque,Pokemon TCG Team Rockets Mewtwo EX Box - Ingles,28500,False,Collection,,EN,https://juegosenroque.cl/products/pokemon-tcg-team-rockets-mewtwo-ex-box-ingles
-Juegos Enroque,Pokemon TCG Mega Evolution - Pitch Black - Build & Battle Box — Español,28000,True,Build & Battle,Pitch Black,ES,https://juegosenroque.cl/products/pokemon-tcg-mega-evolution-pitch-black-build-battle-box?variant=55798029975625
+Juegos Enroque,Pokemon TCG Mega Evolution - Pitch Black - Build & Battle Box — Español,28000,False,Build & Battle,Pitch Black,ES,https://juegosenroque.cl/products/pokemon-tcg-mega-evolution-pitch-black-build-battle-box?variant=55798029975625
 Juegos Enroque,Pokemon TCG Mega Kangaskhan ex Box — Inglés,28000,False,Collection,Mega Evolution,EN,https://juegosenroque.cl/products/pokemon-tcg-mega-kangaskhan-ex-box?variant=54698561339465
 Juegos Enroque,Pokemon TCG Mega Kangaskhan ex Box — Español,28000,False,Collection,Mega Evolution,ES,https://juegosenroque.cl/products/pokemon-tcg-mega-kangaskhan-ex-box?variant=54698561372233
 Juegos Enroque,Pokemon TCG Scarlet and Violet Journey Together - Booster Bundle / Español,28000,False,Booster Bundle,Journey Together,ES,https://juegosenroque.cl/products/pokemon-tcg-scarlet-and-violet-journey-together-booster-bundle-espanol
@@ -1856,81 +1838,77 @@ Metagame,Mega Forces Tin (Q3 2026) Assortment EN,29990,False,Tin,Mega Evolution,
 Metagame,POKEMON TCG MEGA FORCES TIN (Q3 2026) ESPAÑOL,26990,True,Tin,Mega Evolution,ES,https://metagame.cl/products/pokemon-tcg-mega-forces-tin-q3-2026-espanol
 Metagame,Pokémon TCG - Poke Ball TIN 2025,19990,True,Tin,,?,https://metagame.cl/products/pokemon-tcg-poke-ball-tin-2025
 Metagame,Poke Ball Tin (24Q4) ES Assortment,19990,False,Tin,,ES,https://metagame.cl/products/poke-ball-tin-24q4-es-assortment
-Metagame,Best of 2021 Poke Ball Tin Reprint ES,19990,False,Tin,,ES,https://metagame.cl/products/best-of-2021-poke-ball-tin-reprint-es
+Metagame,Best of 2021 Poke Ball Tin Reprint ES,19990,True,Tin,,ES,https://metagame.cl/products/best-of-2021-poke-ball-tin-reprint-es
 Metagame,30th Knockout Collection EN,19990,True,Collection,30th Celebration,EN,https://metagame.cl/products/30th-knockout-collection-bulk-en
 Metagame,Enhanced 2-Pack Blister EN,17990,False,Blister,,EN,https://metagame.cl/products/enhanced-2-pack-blister-en
 Metagame,Pokémon TCG Mega Evolution - Delta Reign - Booster Inglés,8000,True,Booster Pack,Delta Reign,EN,https://metagame.cl/products/pokemon-tcg-mega-evolution-delta-reign-booster-ingles
-Metagaming,Ultra Premium Collection Night Pokemon 30th INGLES,349990,True,Ultra Premium Collection,30th Celebration,EN,https://metagaming.cl/products/pre-venta-ultra-premium-collection-night-pokemon-30th-ingles
-Metagaming,Ultra Premium Collection Day Pokemon 30th INGLES,319990,True,Ultra Premium Collection,30th Celebration,EN,https://metagaming.cl/products/pre-venta-ultra-premium-collection-day-pokemon-30th-ingles
-Metagaming,Booster Box SV09 Journey Together Inglés,239990,True,Booster Box,Journey Together,EN,https://metagaming.cl/products/booster-box-sv09-journey-together-ingles
-Metagaming,Booster Display Delta Reign INGLÉS,209990,True,Booster Box,Delta Reign,EN,https://metagaming.cl/products/pre-venta-booster-display-delta-reign-ingles
+Metagaming,Ultra Premium Collection Night Pokemon 30th INGLES,279990,True,Ultra Premium Collection,30th Celebration,EN,https://metagaming.cl/products/pre-venta-ultra-premium-collection-night-pokemon-30th-ingles
+Metagaming,Ultra Premium Collection Day Pokemon 30th INGLES,269990,True,Ultra Premium Collection,30th Celebration,EN,https://metagaming.cl/products/pre-venta-ultra-premium-collection-day-pokemon-30th-ingles
+Metagaming,Booster Box SV09 Journey Together Inglés,215990,True,Booster Box,Journey Together,EN,https://metagaming.cl/products/booster-box-sv09-journey-together-ingles
 Metagaming,Booster Box Pitch Black,199990,True,Booster Box,Pitch Black,?,https://metagaming.cl/products/pre-venta-booster-box-pitch-black
 Metagaming,*PRE VENTA* Booster Display Flowing Fists ESPAÑOL,189990,True,Booster Box,Flowing Fists,ES,https://metagaming.cl/products/pre-venta-booster-display-flowing-fist-espanol
-Metagaming,Booster Display Delta Reign ESPAÑOL,189990,True,Booster Box,Delta Reign,ES,https://metagaming.cl/products/pre-venta-booster-display-delta-reign-espanol
 Metagaming,Booster Box Perfect Order,189990,True,Booster Box,Perfect Order,?,https://metagaming.cl/products/pre-venta-booster-box-perfect-order
 Metagaming,Mega Charizard X ex Ultra-Premium Collection INGLÉS,189990,True,Ultra Premium Collection,Mega Evolution,EN,https://metagaming.cl/products/pre-venta-mega-charizard-x-ex-ultra-premium-collection
-Metagaming,Super Premium Collection Prismatic Evolutions,169990,True,Super Premium Collection,Prismatic Evolutions,?,https://metagaming.cl/products/pre-venta-super-premium-collection-prismatic-evolutions-1
+Metagaming,Booster Display Delta Reign INGLÉS,179990,True,Booster Box,Delta Reign,EN,https://metagaming.cl/products/pre-venta-booster-display-delta-reign-ingles
+Metagaming,Booster Display Delta Reign ESPAÑOL,169990,True,Booster Box,Delta Reign,ES,https://metagaming.cl/products/pre-venta-booster-display-delta-reign-espanol
 Metagaming,Booster Box Chaos Rising ESPAÑOL,152990,True,Booster Box,Chaos Rising,ES,https://metagaming.cl/products/pre-venta-booster-box-chaos-rising-espanol
-Metagaming,ETB Delta Reign INGLÉS,63990,True,Elite Trainer Box,Delta Reign,EN,https://metagaming.cl/products/pre-venta-etb-delta-reign-ingles
-Metagaming,ETB Pitch Black,63990,True,Elite Trainer Box,Pitch Black,?,https://metagaming.cl/products/pre-venta-etb-pitch-black
-Metagaming,ETB Chaos Rising Ingles,63990,True,Elite Trainer Box,Chaos Rising,EN,https://metagaming.cl/products/pre-venta-etb-chaos-rising
-Metagaming,ETB Perfect Order,62990,True,Elite Trainer Box,Perfect Order,?,https://metagaming.cl/products/pre-venta-etb-perfect-order
+Metagaming,Super Premium Collection Prismatic Evolutions,152990,True,Super Premium Collection,Prismatic Evolutions,?,https://metagaming.cl/products/pre-venta-super-premium-collection-prismatic-evolutions-1
 Metagaming,*PRE VENTA* ETB Flowing Fists ESPAÑOL,59990,True,Elite Trainer Box,Flowing Fists,ES,https://metagaming.cl/products/pre-venta-etb-flowing-fist-espanol
-Metagaming,ETB Delta Reign ESPAÑOL,59990,True,Elite Trainer Box,Delta Reign,ES,https://metagaming.cl/products/pre-venta-etb-delta-reign-espanol
-Metagaming,Figure Collection Pokémon 30th MEW INGLES,58800,True,Collection,30th Celebration,EN,https://metagaming.cl/products/pre-venta-figure-collection-pokemom-30th-mew-ingles
-Metagaming,Figure Collection Pokémon 30th MEWTWO INGLES,58800,True,Collection,30th Celebration,EN,https://metagaming.cl/products/pre-venta-figure-collection-pokemom-30th-mewtwo-ingles
-Metagaming,Binder Collection Pokémon 30th INGLES,57990,True,Collection,30th Celebration,EN,https://metagaming.cl/products/binder-collection-pokemon-30th-ingles
-Metagaming,ETB Phantasmal Flames ESPAÑOL,55990,True,Elite Trainer Box,Phantasmal Flames,ES,https://metagaming.cl/products/pre-venta-etb-phantasmal-flames-espanol
+Metagaming,ETB Delta Reign INGLÉS,57990,True,Elite Trainer Box,Delta Reign,EN,https://metagaming.cl/products/pre-venta-etb-delta-reign-ingles
+Metagaming,ETB Pitch Black,57990,True,Elite Trainer Box,Pitch Black,?,https://metagaming.cl/products/pre-venta-etb-pitch-black
+Metagaming,ETB Chaos Rising Ingles,57990,True,Elite Trainer Box,Chaos Rising,EN,https://metagaming.cl/products/pre-venta-etb-chaos-rising
+Metagaming,ETB Perfect Order,56990,True,Elite Trainer Box,Perfect Order,?,https://metagaming.cl/products/pre-venta-etb-perfect-order
 Metagaming,ETB Pitch Black ESPAÑOL,54990,True,Elite Trainer Box,Pitch Black,ES,https://metagaming.cl/products/pre-venta-etb-pitch-black-espanol
+Metagaming,ETB Delta Reign ESPAÑOL,53990,True,Elite Trainer Box,Delta Reign,ES,https://metagaming.cl/products/pre-venta-etb-delta-reign-espanol
+Metagaming,Binder Collection Pokémon 30th INGLES,51990,True,Collection,30th Celebration,EN,https://metagaming.cl/products/binder-collection-pokemon-30th-ingles
+Metagaming,Figure Collection Pokémon 30th MEW INGLES,49990,True,Collection,30th Celebration,EN,https://metagaming.cl/products/pre-venta-figure-collection-pokemom-30th-mew-ingles
+Metagaming,Figure Collection Pokémon 30th MEWTWO INGLES,49990,True,Collection,30th Celebration,EN,https://metagaming.cl/products/pre-venta-figure-collection-pokemom-30th-mewtwo-ingles
+Metagaming,ETB Phantasmal Flames ESPAÑOL,49990,True,Elite Trainer Box,Phantasmal Flames,ES,https://metagaming.cl/products/pre-venta-etb-phantasmal-flames-espanol
 Metagaming,Booster Bundle Delta Reign INGLÉS,41990,True,Booster Bundle,Delta Reign,EN,https://metagaming.cl/products/pre-venta-booster-bundle-delta-reign-ingles
 Metagaming,Pokemon TCG Cynthia's Garchomp ex Premium Collection,40990,True,Premium Collection,,?,https://metagaming.cl/products/pre-venta-pokemon-tcg-cynthias-garchomp-ex-premium-collection
 Metagaming,Booster Bundle SV09 Journey Together Inglés,39990,True,Booster Bundle,Journey Together,EN,https://metagaming.cl/products/booster-bundle-sv09-journey-together-ingles
 Metagaming,Pokemon TCG Cynthia's Garchomp ex Premium Collection ESPAÑOL,38990,True,Premium Collection,,ES,https://metagaming.cl/products/pre-venta-pokemon-tcg-cynthias-garchomp-ex-premium-collection-espanol
 Metagaming,First Partner Illustration Collection (Series 2) - 2026,37990,True,Collection,,?,https://metagaming.cl/products/pre-venta-first-partner-illustration-collection-series-2-2026
-Metagaming,Pokemon TCG 2025 Trainer’s Toolkit ESPAÑOL,34990,True,Toolkit,,ES,https://metagaming.cl/products/pre-venta-pokemon-tcg-2025-trainer-s-toolkit-espanol
 Metagaming,Black Bolt & White Flare – Poster Collection,34990,True,Collection,Black Bolt,?,https://metagaming.cl/products/pre-venta-black-bolt-white-flare-poster-collection
 Metagaming,*PRE VENTA* Booster Bundle Flowing Fists ESPAÑOL,33990,True,Booster Bundle,Flowing Fists,ES,https://metagaming.cl/products/pre-venta-booster-bundle-flowing-fist-espanol
-Metagaming,Booster Bundle Delta Reign ESPAÑOL,33990,True,Booster Bundle,Delta Reign,ES,https://metagaming.cl/products/pre-venta-booster-bundle-delta-reign-espanol
-Metagaming,Poster Collection Pokémon 30th INGLÉS,32990,True,Collection,30th Celebration,EN,https://metagaming.cl/products/pre-venta-poster-collection-pokemon-30th
 Metagaming,Umbreon ex Battle Deck Pokémon 30th INGLES,29990,True,Battle Deck,30th Celebration,EN,https://metagaming.cl/products/umbreon-ex-battle-deck-pokemon-30th-ingles
 Metagaming,Mega Forces Tin INGLES — DARKRAI,29990,True,Tin,Mega Evolution,EN,https://metagaming.cl/products/mega-forces-tin?variant=67636919861430
 Metagaming,Mega Forces Tin INGLES — DRAGONITE,29990,False,Tin,Mega Evolution,EN,https://metagaming.cl/products/mega-forces-tin?variant=67636919894198
 Metagaming,Mega Forces Tin INGLES — ZERAORA,29990,True,Tin,Mega Evolution,EN,https://metagaming.cl/products/mega-forces-tin?variant=67636923302070
+Metagaming,Poster Collection Pokémon 30th INGLÉS,29990,True,Collection,30th Celebration,EN,https://metagaming.cl/products/pre-venta-poster-collection-pokemon-30th
 Metagaming,Build & Battle Pitch Black,29990,True,Build & Battle,Pitch Black,?,https://metagaming.cl/products/build-battle-pitch-black
 Metagaming,Booster Bundle Chaos Rising ESPAÑOL,29990,True,Booster Bundle,Chaos Rising,ES,https://metagaming.cl/products/pre-venta-booster-bundle-chaos-rising-espanol
-Metagaming,*PRE VENTA* Booster Bundle Pitch Black ESPAÑOL,29990,True,Booster Bundle,Pitch Black,ES,https://metagaming.cl/products/pre-venta-booster-bundle-pitch-black-espanol
 Metagaming,Black Bolt & White Flare – Poster Collection ESPAÑOL,28990,True,Collection,Black Bolt,ES,https://metagaming.cl/products/black-bolt-white-flare-poster-collection-espanol
+Metagaming,Booster Bundle Delta Reign ESPAÑOL,27990,True,Booster Bundle,Delta Reign,ES,https://metagaming.cl/products/pre-venta-booster-bundle-delta-reign-espanol
 Metagaming,Mega Moonlit Tin — M GENGAR,26990,False,Tin,,?,https://metagaming.cl/products/mega-moonlit-tin?variant=44477050978346
 Metagaming,Mega Moonlit Tin — M CLEFABLE,26990,True,Tin,,?,https://metagaming.cl/products/mega-moonlit-tin?variant=44477051011114
 Metagaming,Pokemon TCG: Mega Battle Deck — MEGA GENGAR,26990,False,Battle Deck,Mega Evolution,?,https://metagaming.cl/products/pokemon-tcg-mega-battle-deck?variant=43507531022378
 Metagaming,Black Bolt & White Flare: Unova Illustration Collection ESPAÑOL,25990,True,Collection,Black Bolt,ES,https://metagaming.cl/products/black-bolt-white-flare-unova-illustration-collection-espanol
-Metagaming,Rocket Tin Destined Rivals ESPAÑOL — MEWTWO,24990,True,Tin,Destined Rivals,ES,https://metagaming.cl/products/rocket-tin-destined-rivals-espanol?variant=44852099088426
-Metagaming,Rocket Tin Destined Rivals ESPAÑOL — NIDOKING,24990,True,Tin,Destined Rivals,ES,https://metagaming.cl/products/rocket-tin-destined-rivals-espanol?variant=44852099121194
-Metagaming,Rocket Tin Destined Rivals ESPAÑOL — PERSIAN,24990,True,Tin,Destined Rivals,ES,https://metagaming.cl/products/rocket-tin-destined-rivals-espanol?variant=44852099153962
 Metagaming,Pokemon TCG: Mega Battle Deck — MEGA DIANCIE,24990,True,Battle Deck,Mega Evolution,?,https://metagaming.cl/products/pokemon-tcg-mega-battle-deck?variant=43507530465322
 Metagaming,Pokemon TCG: Mega Battle Deck — MEGA DIANCIE ESP,22990,False,Battle Deck,Mega Evolution,ES,https://metagaming.cl/products/pokemon-tcg-mega-battle-deck?variant=43979365023786
 Metagaming,POKEMON TCG HOP'S ZACIAN EX BOX ESPAÑOL,22990,True,Collection,,ES,https://metagaming.cl/products/pokemon-tcg-hops-zacian-ex-box-espanol
+Metagaming,Rocket Tin Destined Rivals ESPAÑOL — MEWTWO,19990,True,Tin,Destined Rivals,ES,https://metagaming.cl/products/rocket-tin-destined-rivals-espanol?variant=44852099088426
+Metagaming,Rocket Tin Destined Rivals ESPAÑOL — NIDOKING,19990,True,Tin,Destined Rivals,ES,https://metagaming.cl/products/rocket-tin-destined-rivals-espanol?variant=44852099121194
+Metagaming,Rocket Tin Destined Rivals ESPAÑOL — PERSIAN,19990,True,Tin,Destined Rivals,ES,https://metagaming.cl/products/rocket-tin-destined-rivals-espanol?variant=44852099153962
 Metagaming,Lucario ex League Battle Deck INGLÉS,19990,True,Battle Deck,,EN,https://metagaming.cl/products/pre-venta-lucario-ex-league-battle-deck-ingles
 Metagaming,World Championship Deck Ancient Toolbox,19990,True,Battle Deck,,?,https://metagaming.cl/products/world-championship-deck-ancient-toolbox
 Metagaming,*PRE VENTA* 3-Pack Blister Flowing Fists ESPAÑOL,18990,True,Blister,Flowing Fists,ES,https://metagaming.cl/products/pre-venta-3-pack-blister-flowing-fist-espanol
 Metagaming,3-Pack Blister Delta Reign ESPAÑOL,18990,True,Blister,Delta Reign,ES,https://metagaming.cl/products/pre-venta-3-pack-blister-delta-reign-ingles
-Metagaming,Mini Tin Prismatic Evolutions (1 Unidad Al Azar) ESPAÑOL,16990,True,Mini Tin,Prismatic Evolutions,ES,https://metagaming.cl/products/mini-tin-prismatic-evolutions-1-unidad-al-azar-espanol
-Metagaming,3-Pack Blister Phantasmal Flames ESPAÑOL — SNEASEL,15990,False,Blister,Phantasmal Flames,ES,https://metagaming.cl/products/pre-venta-3-pack-blister-phantasmal-flames-espanol?variant=43507401621546
-Metagaming,3-Pack Blister Phantasmal Flames ESPAÑOL — WEAVILE,15990,True,Blister,Phantasmal Flames,ES,https://metagaming.cl/products/pre-venta-3-pack-blister-phantasmal-flames-espanol?variant=43507401654314
 Metagaming,3-Pack Blister Chaos Rising ESPAÑOL,14990,True,Blister,Chaos Rising,ES,https://metagaming.cl/products/pre-venta-3-pack-blister-chaos-rising-espanol
-Metagaming,Pokemon TCG: Mini Tin Luminose City (1 unidad) — SALAMANCE,13990,True,Mini Tin,,?,https://metagaming.cl/products/pokemon-tcg-mini-tin-luminose-city?variant=44407125409834
-Metagaming,Pokemon TCG: Mini Tin Luminose City (1 unidad) — MEGANIUM,13990,True,Mini Tin,,?,https://metagaming.cl/products/pokemon-tcg-mini-tin-luminose-city?variant=44407136485418
-Metagaming,Pokemon TCG: Mini Tin Luminose City (1 unidad) — EMBOAR,13990,True,Mini Tin,,?,https://metagaming.cl/products/pokemon-tcg-mini-tin-luminose-city?variant=44407136518186
-Metagaming,Pokemon TCG: Mini Tin Luminose City (1 unidad) — FERALIGATR,13990,True,Mini Tin,,?,https://metagaming.cl/products/pokemon-tcg-mini-tin-luminose-city?variant=44407136550954
-Metagaming,Pokemon TCG: Mini Tin Luminose City (1 unidad) — GALLADE,13990,True,Mini Tin,,?,https://metagaming.cl/products/pokemon-tcg-mini-tin-luminose-city?variant=44407136583722
+Metagaming,Mini Tin Prismatic Evolutions (1 Unidad Al Azar) ESPAÑOL,14990,True,Mini Tin,Prismatic Evolutions,ES,https://metagaming.cl/products/mini-tin-prismatic-evolutions-1-unidad-al-azar-espanol
 Metagaming,Pokemon TCG: Mini Tin Luminose City (1 unidad) ESPAÑOL — SALAMANCE,11990,False,Mini Tin,,ES,https://metagaming.cl/products/pokemon-tcg-mini-tin-luminose-city-1-unidad-espanol?variant=44477045735466
 Metagaming,Pokemon TCG: Mini Tin Luminose City (1 unidad) ESPAÑOL — MEGANIUM,11990,False,Mini Tin,,ES,https://metagaming.cl/products/pokemon-tcg-mini-tin-luminose-city-1-unidad-espanol?variant=44477045768234
 Metagaming,Pokemon TCG: Mini Tin Luminose City (1 unidad) ESPAÑOL — EMBOAR,11990,True,Mini Tin,,ES,https://metagaming.cl/products/pokemon-tcg-mini-tin-luminose-city-1-unidad-espanol?variant=44477045801002
 Metagaming,Pokemon TCG: Mini Tin Luminose City (1 unidad) ESPAÑOL — FERALIGATR,11990,True,Mini Tin,,ES,https://metagaming.cl/products/pokemon-tcg-mini-tin-luminose-city-1-unidad-espanol?variant=44477045833770
-Metagaming,Pokemon TCG: Mini Tin Luminose City (1 unidad) ESPAÑOL — GALLADE,11990,True,Mini Tin,,ES,https://metagaming.cl/products/pokemon-tcg-mini-tin-luminose-city-1-unidad-espanol?variant=44477045866538
+Metagaming,Pokemon TCG: Mini Tin Luminose City (1 unidad) ESPAÑOL — GALLADE,11990,False,Mini Tin,,ES,https://metagaming.cl/products/pokemon-tcg-mini-tin-luminose-city-1-unidad-espanol?variant=44477045866538
+Metagaming,Pokemon TCG: Mini Tin Luminose City (1 unidad) — SALAMANCE,11990,True,Mini Tin,,?,https://metagaming.cl/products/pokemon-tcg-mini-tin-luminose-city?variant=44407125409834
+Metagaming,Pokemon TCG: Mini Tin Luminose City (1 unidad) — MEGANIUM,11990,True,Mini Tin,,?,https://metagaming.cl/products/pokemon-tcg-mini-tin-luminose-city?variant=44407136485418
+Metagaming,Pokemon TCG: Mini Tin Luminose City (1 unidad) — EMBOAR,11990,True,Mini Tin,,?,https://metagaming.cl/products/pokemon-tcg-mini-tin-luminose-city?variant=44407136518186
+Metagaming,Pokemon TCG: Mini Tin Luminose City (1 unidad) — FERALIGATR,11990,True,Mini Tin,,?,https://metagaming.cl/products/pokemon-tcg-mini-tin-luminose-city?variant=44407136550954
+Metagaming,Pokemon TCG: Mini Tin Luminose City (1 unidad) — GALLADE,11990,True,Mini Tin,,?,https://metagaming.cl/products/pokemon-tcg-mini-tin-luminose-city?variant=44407136583722
 Metagaming,Sleeved Booster Pack Delta Reign INGLÉS,6990,True,Booster Pack,Delta Reign,EN,https://metagaming.cl/products/pre-venta-4-x-sleeved-booster-pack-delta-reign-espanol
-Metagaming,Sleeved Booster Pack Delta Reign ESPAÑOL,5990,True,Booster Pack,Delta Reign,ES,https://metagaming.cl/products/pre-venta-sleeved-booster-pack-delta-reign-espanol
 Metagaming,Sleeved Booster Pack Pitch Black ESPAÑOL,5990,True,Booster Pack,Pitch Black,ES,https://metagaming.cl/products/pre-venta-sleeved-booster-pack-pitch-black-espanol
+Metagaming,Sleeved Booster Pack Delta Reign ESPAÑOL,5490,True,Booster Pack,Delta Reign,ES,https://metagaming.cl/products/pre-venta-sleeved-booster-pack-delta-reign-espanol
 Moiijuegos,Pokémon Mega Evolution - Phantasmal Flames Booster Display Box (ESP) — Inglés,389900,True,Booster Box,Phantasmal Flames,EN,https://www.moiijuegos.cl/product/pokemon-mega-evolution-phantasmal-flames-booster-display-box-esp
 Moiijuegos,Pokémon Scarlet & Violet — Obsidian Flames Booster Display Box — Inglés,379900,True,Booster Box,Obsidian Flames,EN,https://www.moiijuegos.cl/product/pokemon-scarlet-violet-obsidian-flames-booster-display-box
 Moiijuegos,Pokémon 30th Celebration Ultra-Premium Collection—Day — Inglés,349900,True,Ultra Premium Collection,30th Celebration,EN,https://www.moiijuegos.cl/product/pokemon-30th-celebration-ultra-premium-collection-day
@@ -2023,8 +2001,6 @@ Oasis Games,"Pokemon: 30th Celebration: ""Figure Collection"" — Mew - Español
 Oasis Games,"Pokemon: 30th Celebration: ""Figure Collection"" — Mewtwo - Español",74990,True,Collection,30th Celebration,ES,https://oasisgames.cl/products/pokemon-30th-celebration-figure-collection?variant=52583837204775
 Oasis Games,"Pokemon: Mega Evolution - Delta Reign: ""Elite Trainer Box"" — Elite Trainer Box - Ingles",69990,False,Elite Trainer Box,Delta Reign,EN,https://oasisgames.cl/products/pokemon-mega-evolution-delta-reign-elite-trainer-box?variant=52453857067303
 Oasis Games,"Pokemon: Mega Evolution - Delta Reign: ""Elite Trainer Box"" — Elite Trainer Box - Español",68990,True,Elite Trainer Box,Delta Reign,ES,https://oasisgames.cl/products/pokemon-mega-evolution-delta-reign-elite-trainer-box?variant=52453857034535
-Oasis Games,"Pokemon: Mega Evolution - Delta Reign: ""Booster Bundle"" — Booster Bundle - Ingles",38990,False,Booster Bundle,Delta Reign,EN,https://oasisgames.cl/products/pokemon-mega-evolution-delta-reign-booster-bundle-copy?variant=52453876072743
-Oasis Games,"Pokemon: Mega Evolution - Delta Reign: ""Booster Bundle"" — Booster Bundle - Español",35990,False,Booster Bundle,Delta Reign,ES,https://oasisgames.cl/products/pokemon-mega-evolution-delta-reign-booster-bundle-copy?variant=52453876105511
 Paris,Pokémon TCG 30th Celebration Pack Ultra Premium Collection Día + Noche Inglés,838990,True,Ultra Premium Collection,30th Celebration,EN,https://www.paris.cl/pokemon-tcg-30th-celebration-pack-ultra-premium-collection-dia-noche-ingles-MKIKXBME2B.html
 Paris,Pokémon TCG 30th Celebration Ultra Premium Collection Día Espeon ex Inglés,504990,True,Ultra Premium Collection,30th Celebration,EN,https://www.paris.cl/pokemon-tcg-30th-celebration-ultra-premium-collection-dia-espeon-ex-ingles-MK15F2SWFQ.html
 Paris,Pokemon Tcg 30th Celebration Ultra Premium Collection Ing,471414,True,Ultra Premium Collection,30th Celebration,EN,https://www.paris.cl/pokemon-tcg-30th-celebration-ultra-premium-collection-ing-MK20API57F.html
@@ -2103,12 +2079,10 @@ Paris,Pokemon Tcg Delta Reign Sleeved Booster Ing,5990,True,Booster Pack,Delta R
 Paris,Pokemon Tcg Pitch Black Sleeved Booster Esp,5990,True,Booster Pack,Pitch Black,ES,https://www.paris.cl/pokemon-tcg-pitch-black-sleeved-booster-esp-MKIVZP01X5.html
 Piedrabruja,Pokemon TCG 30th Celebration - Umbreon Ultra Premium Collection ING,349990,True,Ultra Premium Collection,30th Celebration,EN,https://piedrabruja.cl/products/pokemon-tcg-30th-celebration-umbreon-ultra-premium-collection-ing
 Piedrabruja,Pokemon TCG 30th Celebration - Espeon Ultra Premium Collection ING,289990,True,Ultra Premium Collection,30th Celebration,EN,https://piedrabruja.cl/products/pokemon-tcg-30th-celebration-espeon-ultra-premium-collection-ing
-Piedrabruja,Mega Evolution Delta Reign Booster Display ING,270990,False,Booster Box,Delta Reign,EN,https://piedrabruja.cl/products/mega-evolution-delta-reign-booster-display-ing
 Piedrabruja,Scarlet & Violet Destined Rivals Elite Trainer Box ING,118990,True,Elite Trainer Box,Destined Rivals,EN,https://piedrabruja.cl/products/scarlet-violet-destined-rivals-elite-trainer-box-ing
 Piedrabruja,Pokemon TCG - Mega Rayquaza ex Premium Tournament Collection ING,79990,False,Premium Collection,Mega Evolution,EN,https://piedrabruja.cl/products/pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection-ing
-Piedrabruja,Pokemon TCG 30th Celebration - Ditto Premium Collection ING,74990,False,Premium Collection,30th Celebration,EN,https://piedrabruja.cl/products/pokemon-tcg-30th-ditto-premium-collection-ing
 Piedrabruja,Pokemon TCG 30th Celebration - Mewtwo Figure Collection ING,69990,False,Collection,30th Celebration,EN,https://piedrabruja.cl/products/pokemon-tcg-30th-celebration-mewtwo-figure-collection-ing
-Piedrabruja,Pokemon TCG 30th Celebration - Mew Figure Collection ING,64990,True,Collection,30th Celebration,EN,https://piedrabruja.cl/products/pokemon-tcg-30th-celebration-mew-figure-collection-ing
+Piedrabruja,Pokemon TCG 30th Celebration - Mew Figure Collection ING,64990,False,Collection,30th Celebration,EN,https://piedrabruja.cl/products/pokemon-tcg-30th-celebration-mew-figure-collection-ing
 Piedrabruja,Pokemon TCG 30th Celebration - Binder Collection ING,59990,True,Collection,30th Celebration,EN,https://piedrabruja.cl/products/pokemon-tcg-30th-celebration-binder-collection-ing
 Piedrabruja,Scarlet & Violet Prismatic Evolutions Booster Bundle ING,53990,True,Booster Bundle,Prismatic Evolutions,EN,https://piedrabruja.cl/products/scarlet-violet-prismatic-evolutions-booster-bundle-ing
 Piedrabruja,Mega Greninja ex League Battle Deck ING,48990,True,Battle Deck,Mega Evolution,EN,https://piedrabruja.cl/products/mega-greninja-ex-league-battle-deck-ing
@@ -2129,7 +2103,7 @@ Piedrabruja,Pokemon TCG 30th Celebration - Knock Out Collection ING,21990,False,
 Piedrabruja,Deck Crafter's Collection ING,21990,False,Collection,,EN,https://piedrabruja.cl/products/deck-crafters-collection-ing
 Piedrabruja,Enhanced 2-Pack Blister (Q4 2026) ING,18990,True,Blister,,EN,https://piedrabruja.cl/products/enhanced-2-pack-blister-q4-2026-ing
 Piedrabruja,Scarlet & Violet Temporal Forces Sleeved Booster ESP,8990,True,Booster Pack,Temporal Forces,ES,https://piedrabruja.cl/products/scarlet-violet-temporal-forces-sleeved-booster-esp
-Piedrabruja,Mega Evolution Delta Reign Sleeved Booster ING,7990,True,Booster Pack,Delta Reign,EN,https://piedrabruja.cl/products/mega-evolution-delta-reign-sleeved-booster-ing
+Piedrabruja,Mega Evolution Delta Reign Sleeved Booster ING,7990,False,Booster Pack,Delta Reign,EN,https://piedrabruja.cl/products/mega-evolution-delta-reign-sleeved-booster-ing
 Piedrabruja,Mega Evolution Delta Reign Booster Pack ING,7990,False,Booster Pack,Delta Reign,EN,https://piedrabruja.cl/products/mega-evolution-delta-reign-booster-pack-ing
 Piedrabruja,Mega Evolution Delta Reign Booster Pack ESP,5990,True,Booster Pack,Delta Reign,ES,https://piedrabruja.cl/products/mega-evolution-delta-reign-booster-pack-esp
 Playset,[ING] 30th Celebration - Ultra Premium Collection (day),329990,True,Ultra Premium Collection,30th Celebration,EN,https://www.playset.cl/producto/30th-celebration-ultra-premium-collection-day-ingles/
@@ -2154,13 +2128,6 @@ Playset,[ESP] First Partner Illustration Collection Series 2,26990,True,Collecti
 Playset,[ESP] First Partner Illustration Collection Series 3,26990,True,Collection,,ES,https://www.playset.cl/producto/esp-first-partner-illustration-collection-series-3/
 Playset,[ESP] Combina y Combate Caos Creciente,22990,True,Build & Battle,Chaos Rising,ES,https://www.playset.cl/producto/esp-combina-y-combate-caos-creciente/
 Playset,"[ESP] 30th Celebration – Mini Tin (1 unidad, diseño al azar)",20990,True,Mini Tin,30th Celebration,ES,https://www.playset.cl/producto/esp-30th-celebration-mini-tin-1-unidad-diseno-al-azar/
-Playset,Mini Mazo Sellado Prelanzamiento Chispa Fulgurante - Chien-Pao,7990,True,Battle Deck,,?,https://www.playset.cl/producto/mini-mazo-sellado-prelanzamiento-chispa-fulgurante-chien-pao/
-Playset,Mini Mazo Sellado Prelanzamiento Chispa Fulgurante - Indeedee,7990,True,Battle Deck,,?,https://www.playset.cl/producto/mini-mazo-sellado-prelanzamiento-chispa-fulgurante-indeedee/
-Playset,Mini Mazo Sellado Prelanzamiento Corona Astral - Bouffalant,7990,True,Battle Deck,Stellar Crown,?,https://www.playset.cl/producto/mini-mazo-sellado-prelanzamiento-corona-astral-bouffalant/
-Playset,Mini Mazo Sellado Prelanzamiento Corona Astral - Crabominable,7990,True,Battle Deck,Stellar Crown,?,https://www.playset.cl/producto/mini-mazo-sellado-prelanzamiento-corona-astral-crabominable/
-Playset,Mini Mazo Sellado Prelanzamiento Corona Astral - Drifblim,7990,True,Battle Deck,Stellar Crown,?,https://www.playset.cl/producto/mini-mazo-sellado-prelanzamiento-corona-astral-drifblim/
-Playset,Mini Mazo Sellado Prelanzamiento Corona Astral - Ledian,7990,True,Battle Deck,Stellar Crown,?,https://www.playset.cl/producto/mini-mazo-sellado-prelanzamiento-corona-astral-ledian/
-Playset,Mini Mazo Sellado Prelanzamiento Llamarada Fantasmal - Ceruledge,7990,True,Battle Deck,,?,https://www.playset.cl/producto/mini-mazo-sellado-prelanzamiento-llamarada-fantasmal-ceruledge/
 Playset,[ING] ME - Perfect Order - Sleeved Booster,6000,True,Booster Pack,Perfect Order,EN,https://www.playset.cl/producto/ing-me-perfect-order-sleeved-booster/
 Pokestop,"Ultra Premium Collection 30th Celebration (Inglés, Espeon)",399990,True,Ultra Premium Collection,30th Celebration,EN,https://pokestop.cl/productos/ultra-premium-collection-30th-celebration/?entry_path=category&entry_category_id=21146729&variant=1633419620
 Pokestop,Booster Box Perfect Order · Español,179990,True,Booster Box,Perfect Order,ES,https://pokestop.cl/productos/booster-box-perfect-order/?variant=1632915356
@@ -2622,7 +2589,6 @@ Safari Zone,Pokémon TCG: Mega Evolution – Pitch Black Booster Box — Inlges,
 Safari Zone,Pokémon TCG: Mega Evolution – Perfect Order Booster Box — Ingles,199990,True,Booster Box,Perfect Order,EN,https://safarizone.cl/products/pokemon-tcg-mega-evolution-perfect-order-booster-box?variant=67995783790868
 Safari Zone,Pokémon TCG: Mega Evolution – Chaos Rising Booster Box — Ingles,199990,True,Booster Box,Chaos Rising,EN,https://safarizone.cl/products/pokemon-tcg-mega-evolution-chaos-rising-booster-box?variant=67993117524244
 Safari Zone,Pokémon TCG: Mega Evolution – Delta Reign Booster Box — Español,199990,True,Booster Box,Delta Reign,ES,https://safarizone.cl/products/pokemon-tcg-mega-evolution-delta-reign-booster-box?variant=67981382517012
-Safari Zone,Scarlet & Violet: Evoluciones Prismáticas Super Premium Collection - Ingles,189990,True,Super Premium Collection,Prismatic Evolutions,EN,https://safarizone.cl/products/scarlet-violet-evoluciones-prismaticas-ultra-premium-collection-espanol
 Safari Zone,Pokémon TCG: Mega Evolution – Pitch Black Booster Box — Español,179990,False,Booster Box,Pitch Black,ES,https://safarizone.cl/products/pokemon-tcg-mega-evolution-pitch-black-booster-box?variant=68030607819028
 Safari Zone,Pokémon TCG: Mega Evolution – Perfect Order Booster Box — Español,179990,True,Booster Box,Perfect Order,ES,https://safarizone.cl/products/pokemon-tcg-mega-evolution-perfect-order-booster-box?variant=67995783823636
 Safari Zone,Pokémon TCG: Mega Evolution – Chaos Rising Booster Box — Español,179990,False,Booster Box,Chaos Rising,ES,https://safarizone.cl/products/pokemon-tcg-mega-evolution-chaos-rising-booster-box?variant=67993117557012
@@ -2631,7 +2597,6 @@ Safari Zone,Premium Figure Collection Pokémon TCG: Prismatic Evolutions - Espa�
 Safari Zone,Pokémon TCG: Gem Pack Vol. 7 Booster Box,70000,True,Booster Box,,?,https://safarizone.cl/products/pokemon-tcg-gem-pack-vol-7-booster-box
 Safari Zone,Pokémon TCG: Mega Evolution – Delta Reign Elite Trainer Box — Ingles,68990,True,Elite Trainer Box,Delta Reign,EN,https://safarizone.cl/products/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box?variant=67981352010004
 Safari Zone,Pokémon TCG: Caja de entrenador Élite (Elite Trainer Box - ETB) de 9 sobres + accesorios Chaos Rising — Inglés,68990,False,Elite Trainer Box,Chaos Rising,EN,https://safarizone.cl/products/pokemon-tcg-caja-de-entrenador-elite-elite-trainer-box-etb-de-9-sobres-accesorios-chaos-rising?variant=52505210552596
-Safari Zone,Pokémon TCG: Colección Premium Ditto de Celebración – 30 Aniversario ESPAÑOL,65990,True,Premium Collection,30th Celebration,ES,https://safarizone.cl/products/pokemon-tcg-coleccion-premium-ditto-de-celebracion-30-aniversario
 Safari Zone,Pokémon TCG: Mega Evolution – Delta Reign Elite Trainer Box — Español,64990,True,Elite Trainer Box,Delta Reign,ES,https://safarizone.cl/products/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box?variant=67981352042772
 Safari Zone,Pokémon TCG: Caja de entrenador Élite (Elite Trainer Box - ETB) de 9 sobres + accesorios Chaos Rising — Español,63990,True,Elite Trainer Box,Chaos Rising,ES,https://safarizone.cl/products/pokemon-tcg-caja-de-entrenador-elite-elite-trainer-box-etb-de-9-sobres-accesorios-chaos-rising?variant=52505210519828
 Safari Zone,Pokémon Chaos Rising Mega Greninja ex - Premium Collection — Ingles,49990,True,Premium Collection,Chaos Rising,EN,https://safarizone.cl/products/pokemon-chaos-rising-mega-greninja-ex-premium-collection?variant=54059590877460
@@ -2656,7 +2621,7 @@ Safari Zone,2025 World Championships Decks — GHOLDENGO,21990,True,Battle Deck,
 Safari Zone,Pokémon TCG: Mega Evolution – Chaos Rising 3-Pack Blister Charmeleon — Ingles,19990,True,Blister,Chaos Rising,EN,https://safarizone.cl/products/pokemon-tcg-mega-evolution-chaos-rising-3-pack-blister-charmeleon?variant=67995756921108
 Safari Zone,Deck Crafter's Collection Meowth ex Pokémon TCG (Inglés),18990,True,Collection,,EN,https://safarizone.cl/products/deck-crafters-collection-meowth-ex-pokemon-tcg-ingles
 Safari Zone,Pokémon TCG: Mega Evolution – Chaos Rising 3-Pack Blister Charmeleon — Español,17990,False,Blister,Chaos Rising,ES,https://safarizone.cl/products/pokemon-tcg-mega-evolution-chaos-rising-3-pack-blister-charmeleon?variant=67995756953876
-Samuraitcg,POKEMON TCG DESTINED RIVALS CASE ETB INGLES (X10 UNIDADES),679990,True,Elite Trainer Box,Destined Rivals,EN,https://www.samuraitcg.com/pokemon-tcg-destined-rivals-case-etb-ingles-x10-unidades
+Samuraitcg,POKEMON TCG DESTINED RIVALS CASE ETB INGLES (X10 UNIDADES),679990,True,Case,Destined Rivals,EN,https://www.samuraitcg.com/pokemon-tcg-destined-rivals-case-etb-ingles-x10-unidades
 Samuraitcg,POKEMON TCG DELTA REIGN - ELITE TRAINER BOX INGLES CASE (X10 UNIDADES),619990,False,Case,Delta Reign,EN,https://www.samuraitcg.com/pokemon-tcg-delta-reign-elite-trainer-box-ingles-case-x10-unidades
 Samuraitcg,POKEMON TCG DELTA REIGN - ELITE TRAINER BOX ESPAÑOL CASE (X10 UNIDADES),549990,False,Case,Delta Reign,ES,https://www.samuraitcg.com/pokemon-tcg-delta-reign-elite-trainer-box-espanol-case-x10-unidades
 Samuraitcg,POKEMON TCG MEGA CHARIZARD X EX ULTRA PREMIUM COLLECTION ENGLISH UPC,249990,True,Ultra Premium Collection,Mega Evolution,EN,https://www.samuraitcg.com/pokemon-tcg-mega-charizard-x-ex-ultra-premium-collection-english
@@ -2742,17 +2707,17 @@ Sidedeck,Surging Sparks Booster Box Inglés,209990,False,Booster Box,Surging Spa
 Sidedeck,Perfect Order - Booster Box Inglés,199990,False,Booster Box,Perfect Order,EN,https://sidedeck.cl/products/perfect-order-booster-box-ingles
 Sidedeck,Mega Evolution Phantasmal Flames Booster Box Inglés,199990,False,Booster Box,Phantasmal Flames,EN,https://sidedeck.cl/products/mega-evolution-phantasmal-flames-booster-box-ingles
 Sidedeck,Mega Evolution Phantasmal Flames Booster Box Español,194990,True,Booster Box,Phantasmal Flames,ES,https://sidedeck.cl/products/mega-evolution-phantasmal-flames-booster-box-espanol
-Sidedeck,Delta Reign - Booster Box Inglés,179990,False,Booster Box,Delta Reign,EN,https://sidedeck.cl/products/delta-reign-booster-box-ingles
+Sidedeck,Delta Reign - Booster Box Inglés,179990,True,Booster Box,Delta Reign,EN,https://sidedeck.cl/products/delta-reign-booster-box-ingles
 Sidedeck,Prismatic Evolutions Super Premium Collection Inglés,168990,False,Super Premium Collection,Prismatic Evolutions,EN,https://sidedeck.cl/products/prismatic-evolutions-super-premium-collection-ingles
 Sidedeck,Destined Rivals Booster Box Español,159990,False,Booster Box,Destined Rivals,ES,https://sidedeck.cl/products/destined-rivals-booster-box-espanol
 Sidedeck,Perfect Order - Booster Box Español,159990,False,Booster Box,Perfect Order,ES,https://sidedeck.cl/products/perfect-order-booster-box-espanol
 Sidedeck,Obsidian Flames ETB Inglés,159990,False,Elite Trainer Box,Obsidian Flames,EN,https://sidedeck.cl/products/obsidian-flames-etb-ingles
 Sidedeck,Mega Charizard X EX Ultra Premium Collection Inglés,159990,False,Ultra Premium Collection,Mega Evolution,EN,https://sidedeck.cl/products/mega-charizard-x-ex-ultra-premium-collection-ingles
-Sidedeck,Delta Reign - Booster Box Español,149990,False,Booster Box,Delta Reign,ES,https://sidedeck.cl/products/delta-reign-booster-box-espanol
+Sidedeck,Delta Reign - Booster Box Español,149990,True,Booster Box,Delta Reign,ES,https://sidedeck.cl/products/delta-reign-booster-box-espanol
 Sidedeck,Colección Superpremium de Evoluciones Prismáticas Español,149990,False,Super Premium Collection,Prismatic Evolutions,ES,https://sidedeck.cl/products/preventa-prismatic-evolutions-super-premium-collection-espanol
 Sidedeck,Mega Charizard X EX Ultra Premium Collection Español,139990,False,Ultra Premium Collection,Mega Evolution,ES,https://sidedeck.cl/products/mega-charizard-x-ex-ultra-premium-collection-espanol
 Sidedeck,Blooming Waters Premium Collection 151 Inglés,129990,False,Premium Collection,Pokémon 151,EN,https://sidedeck.cl/products/blooming-waters
-Sidedeck,30th Celebration Elite Trainer Box Inglés,119990,False,Elite Trainer Box,30th Celebration,EN,https://sidedeck.cl/products/preventa-2-16-09-26-30th-celebration-elite-trainer-box-ingles
+Sidedeck,30th Celebration Elite Trainer Box Inglés,119990,True,Elite Trainer Box,30th Celebration,EN,https://sidedeck.cl/products/preventa-2-16-09-26-30th-celebration-elite-trainer-box-ingles
 Sidedeck,Display Sellado Luminose City Mini Tin Inglés,119990,False,Display,,EN,https://sidedeck.cl/products/display-sellado-luminose-city-mini-tin-ingles
 Sidedeck,(Preventa 12 Mayo) Ascended Heroes - Elite Trainer Box Inglés,119990,False,Elite Trainer Box,Ascended Heroes,EN,https://sidedeck.cl/products/preventa-30-01-2026-ascended-heroes-elite-trainer-box-ingles
 Sidedeck,Ascended Heroes Premium Poster Collection Lucario Inglés,109990,False,Collection,Ascended Heroes,EN,https://sidedeck.cl/products/ascended-heroes-premium-poster-collection-lucario-ingles
@@ -2783,7 +2748,7 @@ Sidedeck,Perfect Order - Elite Trainer Box Inglés,64990,False,Elite Trainer Box
 Sidedeck,White Flare Elite Trainer Box Inglés,64990,False,Elite Trainer Box,White Flare,EN,https://sidedeck.cl/products/white-flare-elite-trainer-box-ingles
 Sidedeck,Black Bolt Elite Trainer Box Inglés,64990,False,Elite Trainer Box,Black Bolt,EN,https://sidedeck.cl/products/black-bolt-elite-trainer-box-ingles
 Sidedeck,Evoluciones Prismaticas (Prismatic Evolutions) ETB Español,64990,False,Elite Trainer Box,Prismatic Evolutions,ES,https://sidedeck.cl/products/prismatic-evolutions-etb-espanol
-Sidedeck,Delta Reign - Elite Trainer Box Inglés,62990,True,Elite Trainer Box,Delta Reign,EN,https://sidedeck.cl/products/delta-reign-elite-trainer-box-ingles
+Sidedeck,Delta Reign - Elite Trainer Box Inglés,62990,False,Elite Trainer Box,Delta Reign,EN,https://sidedeck.cl/products/delta-reign-elite-trainer-box-ingles
 Sidedeck,Delta Reign - Elite Trainer Box Español,62990,True,Elite Trainer Box,Delta Reign,ES,https://sidedeck.cl/products/delta-reign-elite-trainer-box-espanol
 Sidedeck,Shrouded Fable (Fabula Sombría) Elite Trainer Box Español,59990,True,Elite Trainer Box,Shrouded Fable,ES,https://sidedeck.cl/products/shrouded-fable-fabula-sombria-elite-trainer-box-espanol
 Sidedeck,Fulgor Negro (Black Bolt) Elite Trainer Box Español,59990,False,Elite Trainer Box,Black Bolt,ES,https://sidedeck.cl/products/fulgor-negro-black-bolt-elite-trainer-box-espanol
@@ -2806,7 +2771,7 @@ Sidedeck,Mega Greninja ex Premium Collection Inglés,55990,False,Premium Collect
 Sidedeck,Twilight Masquerade Elite Trainer Box Inglés,55990,False,Elite Trainer Box,Twilight Masquerade,EN,https://sidedeck.cl/products/twilight-masquerade-elite-trainer-box-ingles
 Sidedeck,30th Celebration Figure Collection Mewtwo Inglés,52990,True,Collection,30th Celebration,EN,https://sidedeck.cl/products/preventa-2-06-11-26-30th-celebration-figure-collection-mewtwo-ingles
 Sidedeck,30th Celebration Figure Collection Mew Inglés,52990,True,Collection,30th Celebration,EN,https://sidedeck.cl/products/preventa-2-06-11-26-30th-celebration-figure-collection-mew-ingles
-Sidedeck,30th Celebration Binder Collection Inglés,49990,True,Collection,30th Celebration,EN,https://sidedeck.cl/products/preventa-2-02-10-26-30th-celebration-binder-collection-ingles
+Sidedeck,30th Celebration Binder Collection Inglés,49990,False,Collection,30th Celebration,EN,https://sidedeck.cl/products/preventa-2-02-10-26-30th-celebration-binder-collection-ingles
 Sidedeck,Perfect Order Mega Zygarde - ex Premium Collection Inglés,49990,False,Premium Collection,Perfect Order,EN,https://sidedeck.cl/products/pokemon-tcg-mega-zygarde-ex-premium-collection-ingles
 Sidedeck,Ascended Heroes First Partners Deluxe Pin Collection Inglés,49990,False,Collection,Ascended Heroes,EN,https://sidedeck.cl/products/ascended-heroes-first-partners-deluxe-pin-collection-ingles
 Sidedeck,Mega Venusaur ex Premium Collection Inglés,49990,False,Premium Collection,Mega Evolution,EN,https://sidedeck.cl/products/mega-venusaur-ex-premium-collection-ingles
@@ -2816,16 +2781,16 @@ Sidedeck,Perfect Order - Elite Trainer Box Español,47990,False,Elite Trainer Bo
 Sidedeck,Trainer's Toolkit (2025) Inglés,47990,False,Toolkit,,EN,https://sidedeck.cl/products/pokemon-tcg-trainers-toolkit-2025-english
 Sidedeck,Cynthia's Garchomp Ex Premium Collection Inglés,45990,False,Premium Collection,,EN,https://sidedeck.cl/products/cynthias-garchomp-ex-premium-collection-ingles
 Sidedeck,Mazo Combate de Liga Dragapult Ex Español,45990,False,Battle Deck,,ES,https://sidedeck.cl/products/mazo-combate-de-liga-dragapult-ex
-Sidedeck,30th Celebration Figure Collection Mewtwo Español,42990,True,Collection,30th Celebration,ES,https://sidedeck.cl/products/30th-celebration-figure-collection-mewtwo-espanol
-Sidedeck,30th Celebration Figure Collection Mew Español,42990,False,Collection,30th Celebration,ES,https://sidedeck.cl/products/30th-celebration-figure-collection-mew-espanol
+Sidedeck,30th Celebration Figure Collection Mewtwo Español,42990,False,Collection,30th Celebration,ES,https://sidedeck.cl/products/30th-celebration-figure-collection-mewtwo-espanol
+Sidedeck,30th Celebration Figure Collection Mew Español,42990,True,Collection,30th Celebration,ES,https://sidedeck.cl/products/30th-celebration-figure-collection-mew-espanol
 Sidedeck,Black Bolt Binder Collection Inglés,42990,False,Collection,Black Bolt,EN,https://sidedeck.cl/products/black-bolt-binder-collection-ingles
 Sidedeck,White Flare Binder Collection Inglés,42990,False,Collection,White Flare,EN,https://sidedeck.cl/products/preventa-white-flare-binder-collection-ingles
 Sidedeck,Bundle Prismatic Evolutions Español,40000,False,Booster Bundle,Prismatic Evolutions,ES,https://sidedeck.cl/products/bundle-prismatic-evolutions-espanol
-Sidedeck,30th Celebration Greninja Ex Box Inglés,39990,True,Collection,30th Celebration,EN,https://sidedeck.cl/products/preventa-2-16-09-26-30th-celebration-greninja-ex-box-ingles
-Sidedeck,Ascended Heroes Mega ex Box Mega Meganium ex Inglés,39990,True,Collection,Ascended Heroes,EN,https://sidedeck.cl/products/ascended-heroes-mega-ex-box-mega-meganium-ex-ingles
+Sidedeck,30th Celebration Greninja Ex Box Inglés,39990,False,Collection,30th Celebration,EN,https://sidedeck.cl/products/preventa-2-16-09-26-30th-celebration-greninja-ex-box-ingles
+Sidedeck,Ascended Heroes Mega ex Box Mega Meganium ex Inglés,39990,False,Collection,Ascended Heroes,EN,https://sidedeck.cl/products/ascended-heroes-mega-ex-box-mega-meganium-ex-ingles
 Sidedeck,Ascended Heroes Mega ex Box Mega Emboar Inglés,39990,True,Collection,Ascended Heroes,EN,https://sidedeck.cl/products/ascended-heroes-mega-ex-box-mega-emboar-ingles
-Sidedeck,Ascended Heroes Mega ex Box Mega Feraligatr Inglés,39990,True,Collection,Ascended Heroes,EN,https://sidedeck.cl/products/ascended-heroes-mega-ex-box-mega-feraligatr-ingles
-Sidedeck,30th Celebration Sylveon Ex Box Inglés,39990,True,Collection,30th Celebration,EN,https://sidedeck.cl/products/preventa-2-16-09-26-30th-celebration-sylveon-ex-box-ingles
+Sidedeck,Ascended Heroes Mega ex Box Mega Feraligatr Inglés,39990,False,Collection,Ascended Heroes,EN,https://sidedeck.cl/products/ascended-heroes-mega-ex-box-mega-feraligatr-ingles
+Sidedeck,30th Celebration Sylveon Ex Box Inglés,39990,False,Collection,30th Celebration,EN,https://sidedeck.cl/products/preventa-2-16-09-26-30th-celebration-sylveon-ex-box-ingles
 Sidedeck,Mega Evolution Pitch Black- Booster Bundle Inglés,39990,False,Booster Bundle,Pitch Black,EN,https://sidedeck.cl/products/mega-evolution-pitch-black-booster-bundle-ingles
 Sidedeck,Chaos Rising Booster Bundle Inglés,39990,False,Booster Bundle,Chaos Rising,EN,https://sidedeck.cl/products/chaos-rising-booster-bundle-ingles
 Sidedeck,Ascended Heroes Booster Bundle Español,39990,False,Booster Bundle,Ascended Heroes,ES,https://sidedeck.cl/products/ascended-heroes-booster-bundle-espanol
@@ -2841,7 +2806,7 @@ Sidedeck,(Preventa 1 - 04/12/26) 30th Celebration Ex Tin Day Inglés,34990,False
 Sidedeck,30th Celebration Sylveon Ex Box Español,34990,False,Collection,30th Celebration,ES,https://sidedeck.cl/products/30th-celebration-sylveon-ex-box-espanol
 Sidedeck,Mega Latias Ex Box Inglés,34990,False,Collection,Mega Evolution,EN,https://sidedeck.cl/products/mega-latias-ex-box-ingles
 Sidedeck,Iono`s Bellibolt Ex Premium Collection Inglés,34990,False,Premium Collection,,EN,https://sidedeck.cl/products/iono-s-bellibolt-ex-premium-collection-ingles
-Sidedeck,30th Celebration Poster Collection Inglés,32990,False,Collection,30th Celebration,EN,https://sidedeck.cl/products/preventa-2-16-09-26-30th-celebration-poster-collection-ingles
+Sidedeck,30th Celebration Poster Collection Inglés,32990,True,Collection,30th Celebration,EN,https://sidedeck.cl/products/preventa-2-16-09-26-30th-celebration-poster-collection-ingles
 Sidedeck,Mega Evolution Pitch Black- Booster Bundle Español,32990,False,Booster Bundle,Pitch Black,ES,https://sidedeck.cl/products/mega-evolution-pitch-black-booster-bundle-espanol
 Sidedeck,Perfect Order - Build & Battle Box Español,32990,False,Build & Battle,Perfect Order,ES,https://sidedeck.cl/products/perfect-order-build-battle-box-espanol
 Sidedeck,Chaos Rising Booster Bundle Español,32990,False,Booster Bundle,Chaos Rising,ES,https://sidedeck.cl/products/chaos-rising-booster-bundle-espanol
@@ -2850,7 +2815,7 @@ Sidedeck,Armarouge Ex Premium Collection Inglés,32990,False,Premium Collection,
 Sidedeck,Ascended Heroes First Partners Deluxe Pin Collection Español,31990,False,Collection,Ascended Heroes,ES,https://sidedeck.cl/products/ascended-heroes-first-partners-deluxe-pin-collection-espanol
 Sidedeck,Surging Sparks Booster Bundle Inglés,31990,False,Booster Bundle,Surging Sparks,EN,https://sidedeck.cl/products/surging-sparks-booster-bundle-ingles
 Sidedeck,Team Rocket's Mewtwo ex Box Inglés,31990,False,Collection,,EN,https://sidedeck.cl/products/team-rockets-mewtwo-ex-box-ingles
-Sidedeck,Mega Forces Tin Mega-Dragonite ex Inglés,29990,True,Tin,Mega Evolution,EN,https://sidedeck.cl/products/mega-forces-tin-mega-dragonite-ex-ingles
+Sidedeck,Mega Forces Tin Mega-Dragonite ex Inglés,29990,False,Tin,Mega Evolution,EN,https://sidedeck.cl/products/mega-forces-tin-mega-dragonite-ex-ingles
 Sidedeck,First Partner Illustration Collection Español,29990,True,Collection,,ES,https://sidedeck.cl/products/first-partner-illustration-collection-espanol
 Sidedeck,Mabosstiff Ex Box Inglés,29990,True,Collection,,EN,https://sidedeck.cl/products/mabosstiff-ex-box-ingles
 Sidedeck,Mega Greninja ex League Battle Deck Español,29990,True,Battle Deck,Mega Evolution,ES,https://sidedeck.cl/products/mega-greninja-ex-league-battle-deck-espanol
@@ -2877,7 +2842,6 @@ Sidedeck,Slashing Legends Tin Zacian Español,25990,False,Tin,,ES,https://sidede
 Sidedeck,Slashing Legends Tin Koraidon Español,25990,False,Tin,,ES,https://sidedeck.cl/products/slashing-legends-tin-koraidon-espanol
 Sidedeck,Mega Kangaskhan Ex Box Español,25990,False,Collection,Mega Evolution,ES,https://sidedeck.cl/products/mega-kangaskhan-ex-box-espanol
 Sidedeck,Victini Illustration Collection Inglés,25990,False,Collection,,EN,https://sidedeck.cl/products/victini-illustration-collection-ingles
-Sidedeck,Delta Reign Build and Battle Español,24990,True,Build & Battle,Delta Reign,ES,https://sidedeck.cl/products/delta-reign-build-and-battle-espanol
 Sidedeck,30th Celebration Mini Tin Night Inglés — Greninja,24990,False,Mini Tin,30th Celebration,EN,https://sidedeck.cl/products/preventa-1-02-10-26-30th-celebration-mini-tin-night-ingles?variant=52659644498231
 Sidedeck,30th Celebration Mini Tin Night Inglés — Mewtwo,24990,False,Mini Tin,30th Celebration,EN,https://sidedeck.cl/products/preventa-1-02-10-26-30th-celebration-mini-tin-night-ingles?variant=52659644530999
 Sidedeck,30th Celebration Mini Tin Night Inglés — Pikachu,24990,False,Mini Tin,30th Celebration,EN,https://sidedeck.cl/products/preventa-1-02-10-26-30th-celebration-mini-tin-night-ingles?variant=52659644563767
@@ -2898,15 +2862,16 @@ Sidedeck,Team Rocket Tin Nidoking Ex Inglés,24990,False,Tin,,EN,https://sidedec
 Sidedeck,Team Rocket Tin Persian Ex Inglés,24990,False,Tin,,EN,https://sidedeck.cl/products/team-rocket-tin-persian-ex-ingles
 Sidedeck,Team Rocket Tin Mewtwo Ex Inglés,24990,False,Tin,,EN,https://sidedeck.cl/products/team-rocket-tin-mewtwo-ex-ingles
 Sidedeck,Mini Tin 151 Inglés,24990,False,Mini Tin,Pokémon 151,EN,https://sidedeck.cl/products/mini-tin-151-ingles
-Sidedeck,Mega Forces Tin Mega-Zeraora ex Inglés,22990,True,Tin,Mega Evolution,EN,https://sidedeck.cl/products/mega-forces-tin-mega-zeraora-ex-ingles
-Sidedeck,Mega Forces Tin Mega-Darkrai ex Inglés,22990,True,Tin,Mega Evolution,EN,https://sidedeck.cl/products/mega-forces-tin-mega-darkrai-ex-ingles
+Sidedeck,Mega Forces Tin Mega-Zeraora ex Inglés,22990,False,Tin,Mega Evolution,EN,https://sidedeck.cl/products/mega-forces-tin-mega-zeraora-ex-ingles
+Sidedeck,Mega Forces Tin Mega-Darkrai ex Inglés,22990,False,Tin,Mega Evolution,EN,https://sidedeck.cl/products/mega-forces-tin-mega-darkrai-ex-ingles
 Sidedeck,Ascended Heroes - Tech Sticker Collection Charmander Inglés,22990,False,Collection,Ascended Heroes,EN,https://sidedeck.cl/products/preventa-30-01-2026-ascended-heroes-tech-sticker-collection-charmander-ingles
 Sidedeck,Ascended Heroes - Tech Sticker Collection Gastly Inglés,22990,False,Collection,Ascended Heroes,EN,https://sidedeck.cl/products/preventa-30-01-2026-ascended-heroes-tech-sticker-collection-gastly-ingles
 Sidedeck,Mega Evolution - Blister Psyduck (Inglés),22990,False,Blister,Mega Evolution,EN,https://sidedeck.cl/products/mega-evolution-blister-psyduck-ingles
 Sidedeck,Chaos Rising Blister Pack Inglés,21990,False,Blister,Chaos Rising,EN,https://sidedeck.cl/products/chaos-rising-blister-pack-ingles
 Sidedeck,Mega Evolution - Blister Golduck (Inglés),21990,False,Blister,Mega Evolution,EN,https://sidedeck.cl/products/pokemon-tcg-mega-evolution-3-pack-blister-english
 Sidedeck,Mega Evolution Pitch Black- Blister Inglés,20990,False,Blister,Pitch Black,EN,https://sidedeck.cl/products/mega-evolution-pitch-black-blister-ingles
-Sidedeck,Mega Battle Deck - Mega Diancie ex Inglés,19990,True,Battle Deck,Mega Evolution,EN,https://sidedeck.cl/products/pokemon-tcg-october-deluxe-battle-decks-espanol-mega-diancie-ex
+Sidedeck,Mega Battle Deck - Mega Diancie ex Inglés,19990,False,Battle Deck,Mega Evolution,EN,https://sidedeck.cl/products/pokemon-tcg-october-deluxe-battle-decks-espanol-mega-diancie-ex
+Sidedeck,Delta Reign Build and Battle Español,19990,True,Build & Battle,Delta Reign,ES,https://sidedeck.cl/products/delta-reign-build-and-battle-espanol
 Sidedeck,Destined Rivals Build and Battle Español,19990,False,Build & Battle,Destined Rivals,ES,https://sidedeck.cl/products/destined-rivals-build-and-battle-espanol
 Sidedeck,Pokemon TCG Pokemon Day 2026 Collection Inglés,19990,False,Collection,,EN,https://sidedeck.cl/products/preventa-30-1-26-pokemon-tcg-pokemon-day-2026-collection-ingles
 Sidedeck,Mini Tin Black Bolt & White Flare Inglés,19990,False,Mini Tin,Black Bolt,EN,https://sidedeck.cl/products/preventa-mini-tin-black-bolt-white-flare-ingles
@@ -2955,7 +2920,7 @@ Sidedeck,Ascended Heroes Collection - Erika Español Blister,11990,False,Blister
 Sidedeck,Blister Enhanced 2-Pack (Oct 2025) Inglés,11990,False,Blister,,EN,https://sidedeck.cl/products/blister-enhanced-2-pack-blister-oct-2025-english
 Sidedeck,Paldean Fates Booster Pack Inglés,11990,False,Booster Pack,Paldean Fates,EN,https://sidedeck.cl/products/paldean-fates-booster-pack-ingles
 Sidedeck,Paradox Rift Booster Pack Inglés,9990,True,Booster Pack,Paradox Rift,EN,https://sidedeck.cl/products/paradox-rift-booster-pack-ingles
-Sidedeck,Scarlet & Violet Booster Pack Inglés,9990,False,Booster Pack,Scarlet & Violet,EN,https://sidedeck.cl/products/scarlet-violet-booster-pack-ingles
+Sidedeck,Scarlet & Violet Booster Pack Inglés,9990,True,Booster Pack,Scarlet & Violet,EN,https://sidedeck.cl/products/scarlet-violet-booster-pack-ingles
 Sidedeck,Prismatic Evolutions Booster Pack Inglés,9990,True,Booster Pack,Prismatic Evolutions,EN,https://sidedeck.cl/products/prismatic-evolutions-booster-pack-ingles
 Sidedeck,30th Celebration Booster Pack Español,9990,True,Booster Pack,30th Celebration,ES,https://sidedeck.cl/products/30th-celebration-booster-pack-espanol
 Sidedeck,Enhanced 2-Pack Blister (Q4 2026) Inglés,9990,False,Blister,,EN,https://sidedeck.cl/products/enhancced-2-pack-blister-q4-2026-ingles
@@ -2968,7 +2933,7 @@ Sidedeck,Llama Blanca (White Flare) Booster Pack Español,8990,False,Booster Pac
 Sidedeck,Fulgor Negro (Black Bolt) Booster Pack Español,8990,False,Booster Pack,Black Bolt,ES,https://sidedeck.cl/products/fulgor-negro-black-bolt-booster-pack-espanol
 Sidedeck,Shrouded Fable Booster Pack Inglés,8990,False,Booster Pack,Shrouded Fable,EN,https://sidedeck.cl/products/shrouded-fable-booster-pack-ingles
 Sidedeck,Origen Perdido (Lost Origin) Booster Pack Español,7990,True,Booster Pack,Lost Origin,ES,https://sidedeck.cl/products/origen-perdido-booster-pack-espanol
-Sidedeck,Mega Evolution Phantasmal Flames Booster Pack Inglés,7990,True,Booster Pack,Phantasmal Flames,EN,https://sidedeck.cl/products/mega-evolution-phantasmal-flames-booster-pack-ingles
+Sidedeck,Mega Evolution Phantasmal Flames Booster Pack Inglés,7990,False,Booster Pack,Phantasmal Flames,EN,https://sidedeck.cl/products/mega-evolution-phantasmal-flames-booster-pack-ingles
 Sidedeck,Prismatic Evolutions Premium Figure Collection Espeon & Umbreon Figura,7990,False,Premium Collection,Prismatic Evolutions,?,https://sidedeck.cl/products/prismatic-evolutions-premium-figure-collection-espeon-umbreon-figura
 Sidedeck,Destined Rivals Booster Pack Inglés,7990,True,Booster Pack,Destined Rivals,EN,https://sidedeck.cl/products/destined-rivals-booster-pack-ingles
 Sidedeck,Perfect Order Booster Pack Inglés,6990,True,Booster Pack,Perfect Order,EN,https://sidedeck.cl/products/perfect-order-booster-pack-ingles
@@ -2976,19 +2941,19 @@ Sidedeck,Ascended Heroes Booster Pack Español,6990,False,Booster Pack,Ascended 
 Sidedeck,Tempestad Plateada Booster Pack Español,6990,False,Booster Pack,Silver Tempest,ES,https://sidedeck.cl/products/tempestad-plateada-booster-pack-espanol
 Sidedeck,Evoluciones Prismáticas (Prismatic Evolutions) Booster Pack Español,6990,False,Booster Pack,Prismatic Evolutions,ES,https://sidedeck.cl/products/evoluciones-prismaticas-booster-pack
 Sidedeck,Mega Evolution Booster Pack Inglés,6490,True,Booster Pack,Mega Evolution,EN,https://sidedeck.cl/products/mega-evolution-booster-pack-ingles
-Sidedeck,Pitch Black Booster Pack Inglés,5990,True,Booster Pack,Pitch Black,EN,https://sidedeck.cl/products/pitch-black-booster-pack-ingles
 Sidedeck,Evoluciones en Paldea Booster Pack Español,5990,True,Booster Pack,Paldea Evolved,ES,https://sidedeck.cl/products/evoluciones-en-paldea-booster-pack-espanol
-Sidedeck,Chaos Rising Booster Pack Inglés,5990,True,Booster Pack,Chaos Rising,EN,https://sidedeck.cl/products/chaos-rising-booster-pack-ingles
 Sidedeck,Mega Evolution Pitch Black- Sleeved Booster Pack Español,5990,False,Booster Pack,Pitch Black,ES,https://sidedeck.cl/products/mega-evolution-pitch-black-sleeved-booster-pack-espanol
 Sidedeck,Corona Astral (Stellar Crown) Booster Pack Español,5990,False,Booster Pack,Stellar Crown,ES,https://sidedeck.cl/products/corona-astral-stellar-crown-booster-pack-espanol
 Sidedeck,Aventuras Compartidas (Journey Together) Booster Pack Español,5990,False,Booster Pack,Journey Together,ES,https://sidedeck.cl/products/journey-together-booster-pack-espanol
 Sidedeck,Stellar Crown Booster Pack Inglés,5990,False,Booster Pack,Stellar Crown,EN,https://sidedeck.cl/products/stellar-crown-booster-pack-ingles
 Sidedeck,Journey Together Booster Pack Inglés,5990,True,Booster Pack,Journey Together,EN,https://sidedeck.cl/products/journey-together-booster-pack-ingles
+Sidedeck,Pitch Black Booster Pack Inglés,4990,True,Booster Pack,Pitch Black,EN,https://sidedeck.cl/products/pitch-black-booster-pack-ingles
 Sidedeck,Escarlata y Púrpura Booster Pack Español,4990,False,Booster Pack,Scarlet & Violet,ES,https://sidedeck.cl/products/escarlata-y-purpura-booster-pack-espanol
 Sidedeck,Brecha Paradojica Booster Pack Español,4990,True,Booster Pack,Paradox Rift,ES,https://sidedeck.cl/products/brecha-paradojica-booster-pack-espanol
 Sidedeck,Mega Evolution Booster Pack Español,4990,False,Booster Pack,Mega Evolution,ES,https://sidedeck.cl/products/mega-evolution-booster-pack-espanol
 Sidedeck,Temporal Forces Booster Pack Español,4990,True,Booster Pack,Temporal Forces,ES,https://sidedeck.cl/products/temporal-forces-booster-pack-espanol
 Sidedeck,Delta Reign - Sleeved Booster Pack Español,4990,False,Booster Pack,Delta Reign,ES,https://sidedeck.cl/products/delta-reign-sleeved-booster-pack-espanol
+Sidedeck,Chaos Rising Booster Pack Inglés,4990,True,Booster Pack,Chaos Rising,EN,https://sidedeck.cl/products/chaos-rising-booster-pack-ingles
 Sidedeck,Chaos Rising Booster Pack Español,4990,False,Booster Pack,Chaos Rising,ES,https://sidedeck.cl/products/chaos-rising-booster-pack-espanol
 Sidedeck,Prismatic Evolutions Premium Figure Collection Espeon & Umbreon Sleeves (65),4990,False,Premium Collection,Prismatic Evolutions,?,https://sidedeck.cl/products/prismatic-evolutions-premium-figure-collection-espeon-umbreon-sleeves-65
 Sidedeck,Perfect Order Booster Pack Español,4990,False,Booster Pack,Perfect Order,ES,https://sidedeck.cl/products/perfect-order-sleeved-booster-pack-espanol-1
@@ -2999,7 +2964,7 @@ Sidedeck,Rivales Predestinados (Destined Rivals) Booster Pack Español,4990,Fals
 Sidedeck,Delta Reign Booster Pack Inglés,4490,True,Booster Pack,Delta Reign,EN,https://sidedeck.cl/products/delta-reign-booster-pack-ingles
 Sidedeck,Mazo Pre-Release Rivales Predestinados Español — Team Rocket's Typhlosion,3990,False,Battle Deck,Destined Rivals,ES,https://sidedeck.cl/products/mazo-pre-release-rivales-predestinados-espanol?variant=53102027309367
 Sidedeck,Chispas Fulgurantes (Surging Sparks) Booster Pack Español,3990,False,Booster Pack,Surging Sparks,ES,https://sidedeck.cl/products/chispas-fulgurantes-surging-sparks-booster-pack-espanol
-Sidedeck,Delta Reign Booster Pack Español,3490,True,Booster Pack,Delta Reign,ES,https://sidedeck.cl/products/delta-reign-booster-pack-espanol
+Sidedeck,Delta Reign Booster Pack Español,3290,True,Booster Pack,Delta Reign,ES,https://sidedeck.cl/products/delta-reign-booster-pack-espanol
 Sidedeck,Mazo Pre-Release Rivales Predestinados Español — Team Rocket's Tyranitar,2990,False,Battle Deck,Destined Rivals,ES,https://sidedeck.cl/products/mazo-pre-release-rivales-predestinados-espanol?variant=53102027211063
 Sidedeck,Mazo Pre-Release Rivales Predestinados Español — Team Rocket's Mimikyu,2990,False,Battle Deck,Destined Rivals,ES,https://sidedeck.cl/products/mazo-pre-release-rivales-predestinados-espanol?variant=53102027243831
 Sidedeck,Mazo Pre-Release Rivales Predestinados Español — Team Rocket's Gyarados,2990,False,Battle Deck,Destined Rivals,ES,https://sidedeck.cl/products/mazo-pre-release-rivales-predestinados-espanol?variant=53102027276599
@@ -3319,7 +3284,6 @@ Table Cat Games,Pokemon TCG: Scarlet & Violet - Black Bolt / White Flare- Elite 
 Table Cat Games,Pokémon TCG: Shrouded Fable - Elite Trainer Box — Ingles,59990,False,Elite Trainer Box,Shrouded Fable,EN,https://tablecatgames.cl/products/pokemon-tcg-shrouded-fable-elite-trainer-box?variant=43885874315317
 Table Cat Games,Pokémon TCG: Shrouded Fable - Elite Trainer Box — Español,54990,False,Elite Trainer Box,Shrouded Fable,ES,https://tablecatgames.cl/products/pokemon-tcg-shrouded-fable-elite-trainer-box?variant=43885874282549
 Table Cat Games,Pokemon TCG: Prismatic Evolutions Booster Bundle,49990,True,Booster Bundle,Prismatic Evolutions,?,https://tablecatgames.cl/products/pokemon-tcg-prismatic-evolutions-booster-bundle
-Table Cat Games,Pokemon TCG: 30th Celebration ex Tin,39990,False,Tin,30th Celebration,?,https://tablecatgames.cl/products/pokemon-tcg-30th-celebration-ex-tin
 Table Cat Games,Pokemon TCG: Scarlet & Violet White Flare & Black Bolt Binder Collection — Pokemon TCG: Scarlet & Violet 10.5 White Flare- Binder Collection (Ingés),39990,False,Collection,Black Bolt,?,https://tablecatgames.cl/products/pokemon-tcg-scarlet-violet-white-flare-black-bolt-binder-collection?variant=44607021875253
 Table Cat Games,Pokemon TCG: Scarlet & Violet White Flare & Black Bolt Binder Collection — Pokemon TCG: Scarlet & Violet 10.5 Black Bolt- Binder Collection (Ingés),39990,False,Collection,Black Bolt,?,https://tablecatgames.cl/products/pokemon-tcg-scarlet-violet-white-flare-black-bolt-binder-collection?variant=44607021908021
 Table Cat Games,Team Rocket's Mewtwo EX - League Battle Deck,37990,False,Battle Deck,,?,https://tablecatgames.cl/products/team-rockets-mewtwo-ex-league-battle-deck
@@ -3447,7 +3411,6 @@ TCG Forge,Pokémon 30th Celebration Sylveon ex Tin Inglés,36990,False,Tin,30th 
 TCG Forge,Pokémon 30th Celebration Greninja ex Tin Inglés,36990,False,Tin,30th Celebration,EN,https://tcgforge.cl/producto/pokemon-30th-celebration-greninja-ex-tin-ingles/
 TCG Forge,Pokémon TCG: Mega Lucario ex League Battle Deck INGLES,36990,True,Battle Deck,Mega Evolution,EN,https://tcgforge.cl/producto/pokemon-tcg-mega-lucario-ex-league-battle-deck-ingles/
 TCG Forge,Pokémon TCG: Mega Lucario ex League Battle Deck ESPAÑOL,34990,True,Battle Deck,Mega Evolution,ES,https://tcgforge.cl/producto/pokemon-tcg-mega-lucario-ex-league-battle-deck-espanol/
-TCG Forge,Starter Deck 3D2Y ST14,23990,True,Battle Deck,,?,https://tcgforge.cl/producto/starter-deck-3d2y-st14/
 Tecitogames,Pokemon TCG 30th celebration- Ultra Premium Collection ENGLISH ESPEON,399990,True,Ultra Premium Collection,30th Celebration,EN,https://tecitogames.com/products/preventa-pokemon-tcg-30th-celebration-ultra-premium-collection-english-espeon
 Tecitogames,PREVENTA: Pokemon TCG 30th celebration- Ultra Premium Collection ENGLISH UMBREON,399990,True,Ultra Premium Collection,30th Celebration,EN,https://tecitogames.com/products/pokemon-tcg-30th-celebration-ultra-premium-collection-english
 Tecitogames,BOOSTER BOX DESTINED RIVALS - Caja de sobres (36) (ingles),299990,True,Booster Box,Destined Rivals,EN,https://tecitogames.com/products/preventa-booster-box-destined-rivals-caja-de-sobres-36-ingles
@@ -3466,13 +3429,11 @@ Tecitogames,Pokemon TCG 30th celebration- Ditto Premium Collection English,99990
 Tecitogames,Pokémon TCG: Blaziken ex and Volcanion ex Premium Collection,94990,True,Premium Collection,,EN,https://tecitogames.com/products/premium-poster-collection-ascended-heroes-ingles-megalucario-o-megagardevoir-copia
 Tecitogames,Booster Bundle – Prismatic Evolutions (Ingles),89990,False,Booster Bundle,Prismatic Evolutions,EN,https://tecitogames.com/products/booster-bundle-prismatic-evolutions-ingles
 Tecitogames,Pokemon TCG 30th Celebration- Booster Bundle English,79990,True,Booster Bundle,30th Celebration,EN,https://tecitogames.com/products/pokemon-tcg-30th-celebration-booster-bundle-english
-Tecitogames,Pokémon TCG: Mega Evolution – Chaos Rising Elite Trainer Box (ETB) – Inglés,74990,False,Elite Trainer Box,Chaos Rising,EN,https://tecitogames.com/products/pokemon-tcg-mega-evolution-chaos-rising-elite-trainer-box-etb-ingles
 Tecitogames,Pokemon TCG Mega Evolution-Delta Reign- Elite Trainer Box INGLES,72990,True,Elite Trainer Box,Delta Reign,EN,https://tecitogames.com/products/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box-ingles
 Tecitogames,Pokémon TCG: Mega Evolution – Pitch Black Elite Trainer Box (Inglés) ETB,72990,True,Elite Trainer Box,Pitch Black,EN,https://tecitogames.com/products/pokemon-tcg-mega-evolution-pitch-black-elite-trainer-box-ingles
 Tecitogames,ETB Elite Trainer Box - Perfect Order - INGLES,69990,True,Elite Trainer Box,Perfect Order,EN,https://tecitogames.com/products/etb-elite-trainer-box-perfect-order-ingles
 Tecitogames,Pokémon TCG: 30th Celebration Figure Collection – Mew (Ingles),69990,True,Collection,30th Celebration,EN,https://tecitogames.com/products/pokemon-tcg-30th-celebration-figure-collection-mew-ingles
 Tecitogames,Pokémon TCG: 30th Celebration Figure Collection – Mewtwo (Ingles),69990,True,Collection,30th Celebration,EN,https://tecitogames.com/products/pokemon-tcg-30th-celebration-figure-collection-mewtwo-ingles
-Tecitogames,First Partner Illustration Collection Series 1 – Ingles,59990,False,Collection,,EN,https://tecitogames.com/products/first-partner-illustration-collection-q1-2026-english
 Tecitogames,PREVENTA: Pokemon TCG 30th celebration- Ditto Premium Collection Español,57990,False,Premium Collection,30th Celebration,ES,https://tecitogames.com/products/pokemon-tcg-30th-celebration-ditto-premium-collection-espanol
 Tecitogames,Pokemon TCG 30th Celebration- Binder Collection English,54990,True,Collection,30th Celebration,EN,https://tecitogames.com/products/pokemon-tcg-30th-celebration-binder-collection-english
 Tecitogames,Pokémon TCG: 30th Celebration – Binder Collection Español,54990,True,Collection,30th Celebration,ES,https://tecitogames.com/products/preventa-pokemon-tcg-30th-celebration-binder-collection-espanol
@@ -3481,7 +3442,7 @@ Tecitogames,Pokemon TCG 30th Celebration- Greninja ex Box (Ingles),49990,True,Co
 Tecitogames,First Partner Serie 2 Illustration Collection (Q2 2026) – INGLES,44990,True,Collection,,EN,https://tecitogames.com/products/first-partner-serie-2-illustration-collection-q2-2026-ingles
 Tecitogames,First Partner Serie 3 Illustration Collection- INGLES,44990,True,Collection,,EN,https://tecitogames.com/products/first-partner-serie-3-illustration-collection-ingles
 Tecitogames,Pokémon TCG: Mega Lucario ex League Battle Deck (Ingles),44990,True,Battle Deck,Mega Evolution,EN,https://tecitogames.com/products/pokemon-tcg-mega-lucario-ex-league-battle-deck
-Tecitogames,Pokémon TCG: Mega Lucario ex League Battle Deck (Español),41990,False,Battle Deck,Mega Evolution,ES,https://tecitogames.com/products/pokemon-tcg-mega-lucario-ex-league-battle-deck-espanol
+Tecitogames,Pokémon TCG: Mega Lucario ex League Battle Deck (Español),41990,True,Battle Deck,Mega Evolution,ES,https://tecitogames.com/products/pokemon-tcg-mega-lucario-ex-league-battle-deck-espanol
 Tecitogames,Pokemon TCG 30th Celebration- Poster Collection ENGLISH,39990,True,Collection,30th Celebration,EN,https://tecitogames.com/products/pokemon-tcg-30th-celebration-poster-collection-english
 Tecitogames,Pokemon TCG Mega Evolution-Delta Reign- Booster Bundle INGLES,39990,True,Booster Bundle,Delta Reign,EN,https://tecitogames.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-bundle-ingles
 Tecitogames,Pokemon TCG Mega Evolution-Delta Reign- Booster Bundle INGLES (en festigame),39990,True,Booster Bundle,Delta Reign,EN,https://tecitogames.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-bundle-ingles-en-festigame
@@ -3497,7 +3458,6 @@ Tecitogames,Pokemon TCG 30th Celebration- Sylveon ex Box (Español),34990,False,
 Tecitogames,Pokemon TCG 30th Celebration- Tech Sticker Collection Alolan Exeggutor (Ingles),34990,True,Collection,30th Celebration,EN,https://tecitogames.com/products/pokemon-tcg-30th-celebration-tech-sticker-collection-english-copia
 Tecitogames,Pokemon TCG 30th Celebration- Tech Sticker Collection Lucario (Ingles),34990,True,Collection,30th Celebration,EN,https://tecitogames.com/products/pokemon-tcg-30th-celebration-tech-sticker-collection-lucario-ingles
 Tecitogames,Hop’s Zacian ex Box - (INGLES),31990,True,Collection,,EN,https://tecitogames.com/products/preventa-hop-s-zacian-ex-box-ingles
-Tecitogames,Pokémon TCG: Mega Evolution – Ascended Heroes | Mega Emboar ex Box (Español),31990,True,Collection,Ascended Heroes,ES,https://tecitogames.com/products/pokemon-tcg-mega-evolution-ascended-heroes-mega-emboar-ex-box-espanol
 Tecitogames,Pokémon TCG: Mega Evolution – Ascended Heroes | Mega Meganium ex Box (Español),31990,True,Collection,Ascended Heroes,ES,https://tecitogames.com/products/pokemon-tcg-mega-evolution-ascended-heroes-mega-meganium-ex-box-espanol
 Tecitogames,Pokemon TCG 30th Celebration- Poster Collection Español,29990,True,Collection,30th Celebration,ES,https://tecitogames.com/products/pokemon-tcg-30th-celebration-poster-collection-espanol
 Tecitogames,Pokemon TCG 30th Celebration- Tech Sticker Collection Exeggutor de Alola (Español),29990,True,Collection,30th Celebration,ES,https://tecitogames.com/products/pokemon-tcg-30th-celebration-tech-sticker-collection-exeggutor-de-alola-espanol
@@ -3508,7 +3468,7 @@ Tecitogames,Pokemon TCG: Caos Creciente Combina y Combate - Español,27990,True,
 Tecitogames,Pokemon TCG: Tinieblas Umbrias Combina y Combate - Español,27990,True,Build & Battle,,ES,https://tecitogames.com/products/pokemon-tcg-tinieblas-umbrias-combina-y-combate-espanol
 Tecitogames,Pokemon TCG: Tinieblas Umbrias Combina y Combate - Ingles,27990,True,Build & Battle,,EN,https://tecitogames.com/products/pokemon-tcg-tinieblas-umbrias-combina-y-combate-ingles
 Tecitogames,Deck Mega Battle Deck – Mega Diancie ex ingles,24990,True,Battle Deck,Mega Evolution,EN,https://tecitogames.com/products/preventa-mega-battle-deck-mega-diancie-ex
-Tecitogames,Trainer’s Toolkit (2025) – English,24990,False,Toolkit,,EN,https://tecitogames.com/products/preventa-trainer-s-toolkit-2025-english
+Tecitogames,Trainer’s Toolkit (2025) – English,24990,True,Toolkit,,EN,https://tecitogames.com/products/preventa-trainer-s-toolkit-2025-english
 Tecitogames,Blister Mega Evolution (Español) golduck,20990,True,Blister,Mega Evolution,ES,https://tecitogames.com/products/preventa-3-blister-mega-evolution-ingles-psyduck-copia
 Tecitogames,Pokemon TCG Mega Evolution-Delta Reign- 3-Pack Blister INGLES,20990,True,Blister,Delta Reign,EN,https://tecitogames.com/products/pokemon-tcg-mega-evolution-delta-reign-3-pack-blister-ingles
 Tecitogames,Pokémon TCG: Mega Evolution – Pitch Black 3-Pack Blister (Inglés),20990,True,Blister,Pitch Black,EN,https://tecitogames.com/products/pokemon-tcg-mega-evolution-pitch-black-3-pack-blister-ingles
@@ -3549,7 +3509,7 @@ Terra TCG,Pokémon TCG - Booster Bundle Ascended Heroes (6 sobres) - Inglés,649
 Terra TCG,Pokémon TCG - Premium Poster Collection Ascended Heroes - Mega-Lucario - Español,62990,True,Collection,Ascended Heroes,ES,https://terratcg.cl/products/pokemon-tcg-premium-poster-collection-ascended-heroes-mega-lucario-espanol
 Terra TCG,Pokémon TCG - Premium Poster Collection Ascended Heroes - Mega-Gardevoir - Español,62990,False,Collection,Ascended Heroes,ES,https://terratcg.cl/products/pokemon-tcg-premium-poster-collection-ascended-heroes-mega-gardevoir-espanol
 Terra TCG,Pokémon TCG - Booster Bundle 30th Celebration (6 sobres) - Inglés,59990,False,Booster Bundle,30th Celebration,EN,https://terratcg.cl/products/pokemon-tcg-booster-bundle-30th-celebration-ingles-1
-Terra TCG,Pokémon TCG - Elite Trainer Box Shrouded Fable - Español,59990,True,Elite Trainer Box,Shrouded Fable,ES,https://terratcg.cl/products/pokemon-tcg-elite-trainer-box-fabulas-sombrias-espanol
+Terra TCG,Pokémon TCG - Elite Trainer Box Shrouded Fable - Español,59990,False,Elite Trainer Box,Shrouded Fable,ES,https://terratcg.cl/products/pokemon-tcg-elite-trainer-box-fabulas-sombrias-espanol
 Terra TCG,Pokémon TCG - Binder Collection 30th Celebration - Inglés,59990,True,Collection,30th Celebration,EN,https://terratcg.cl/products/pokemon-tcg-binder-collection-30th-celebration-ingles
 Terra TCG,Pokémon TCG - Premium Collection Mega Venusaur ex - Inglés,59990,True,Premium Collection,Mega Evolution,EN,https://terratcg.cl/products/pokemon-tcg-mega-venusaur-ex-premium-collection-ingles
 Terra TCG,Pokémon TCG - Elite Trainer Box Phantasmal Flames - Español,56990,False,Elite Trainer Box,Phantasmal Flames,ES,https://terratcg.cl/products/pokemon-tcg-elite-trainer-box-phantasmal-flames-espanol
@@ -3623,7 +3583,7 @@ Terra TCG,Pokémon TCG - Mini Tin Ascended Heroes - Clefairy - Español,12990,Fa
 Terra TCG,Pokémon TCG - Mini Tin Ascended Heroes - Zorua - Español,12990,False,Mini Tin,Ascended Heroes,ES,https://terratcg.cl/products/pokemon-tcg-mini-tin-ascended-heroes-zorua-espanol
 Terra TCG,Pokémon TCG - Mini Tin Ascended Heroes - Riolu - Español,12990,False,Mini Tin,Ascended Heroes,ES,https://terratcg.cl/products/pokemon-tcg-mini-tin-ascended-heroes-riolu-espanol
 Terra TCG,Pokémon TCG - Booster Pack Journey Together (10 cartas) - Inglés,6990,True,Booster Pack,Journey Together,EN,https://terratcg.cl/products/pokemon-tcg-booster-pack-journey-together-10-cartas-ingles
-Terra TCG,Pokémon TCG - Booster Pack White Flare (10 cartas) - Inglés,6990,True,Booster Pack,White Flare,EN,https://terratcg.cl/products/pokemon-tcg-booster-pack-white-flare-ingles-10-cartas
+Terra TCG,Pokémon TCG - Booster Pack White Flare (10 cartas) - Inglés,6990,False,Booster Pack,White Flare,EN,https://terratcg.cl/products/pokemon-tcg-booster-pack-white-flare-ingles-10-cartas
 Terra TCG,Pokémon TCG - Booster Pack Pitch Black (10 cartas) - Inglés,6990,True,Booster Pack,Pitch Black,EN,https://terratcg.cl/products/pokemon-tcg-booster-pack-pitch-black-10-cartas-ingles
 Terra TCG,Pokémon TCG - Sleeved Booster Pitch Black - Inglés,6990,True,Booster Pack,Pitch Black,EN,https://terratcg.cl/products/pokemon-tcg-sleeved-booster-pitch-black-ingles
 Terra TCG,Pokémon TCG - Booster Pack Black Bolt (10 cartas) - Inglés,6990,False,Booster Pack,Black Bolt,EN,https://terratcg.cl/products/pokemon-tcg-booster-pack-black-bolt-ingles-10-cartas
@@ -3648,8 +3608,8 @@ The Mulligan,Pokemon TCG: Chaos Rising - Booster Box English,215990,True,Booster
 The Mulligan,(PREVENTA) (20 ENE) Pokemon TCG: Journey Together - Booster Box - Ingles (re-stock),200000,False,Booster Box,Journey Together,EN,https://themulligan.cl/products/preventa-20-ene-pokemon-tcg-journey-together-booster-box-ingles-re-stock
 The Mulligan,(PREVENTA) (20 ENE) Pokemon TCG: Mega Evolution - Delta Reign - Booster Box (re-stock),184990,False,Booster Box,Delta Reign,?,https://themulligan.cl/products/preventa-20-ene-pokemon-tcg-mega-evolution-delta-reign-booster-box-re-stock
 The Mulligan,Pokemon TCG: Black Bolt - ETB — Ingles,129990,True,Elite Trainer Box,Black Bolt,EN,https://themulligan.cl/products/pokemon-tcg-black-bolt-etb?variant=46572519588084
+The Mulligan,Pokemon TCG: White Flare - ETB — Ingles,129990,False,Elite Trainer Box,White Flare,EN,https://themulligan.cl/products/pokemon-tcg-white-flare-etb?variant=46572519063796
 The Mulligan,(PREVENTA) (20 ENE) Pokemon TCG: Destined Rivals - Elite Trainer Box (re-stock),74990,True,Elite Trainer Box,Destined Rivals,?,https://themulligan.cl/products/preventa-20-ene-pokemon-tcg-destined-rivals-elite-trainer-box-re-stock
-The Mulligan,Pokemon TCG: White Flare - ETB — Ingles,69990,False,Elite Trainer Box,White Flare,EN,https://themulligan.cl/products/pokemon-tcg-white-flare-etb?variant=46572519063796
 The Mulligan,Pokemon TCG: Pitch Black - ETB (Elite Trainer Box) English,67000,True,Elite Trainer Box,Pitch Black,EN,https://themulligan.cl/products/pokemon-tcg-pitch-black-etb-elite-trainer-box-english
 The Mulligan,Pokemon TCG: Perfect Order - Elite Trainer Box (ETB) ING,64990,True,Elite Trainer Box,Perfect Order,EN,https://themulligan.cl/products/preventa-pokemon-tcg-perfect-order-elite-trainer-box-etb-ing
 The Mulligan,Pokemon TCG: 30th Celebration - Booster Bundle English,60000,True,Booster Bundle,30th Celebration,EN,https://themulligan.cl/products/pokemon-tcg-30th-celebration-booster-bundle-english
@@ -3688,7 +3648,7 @@ The Mulligan,Pokemon TCG: 30th Celebration - Booster English,9990,True,Booster P
 The Mulligan,(PREVENTA) (20 ENE) Pokemon TCG: Pitch Black - Sleeved Booster English (re-stock),6990,False,Booster Pack,Pitch Black,EN,https://themulligan.cl/products/preventa-20-ene-pokemon-tcg-pitch-black-sleeved-booster-english-re-stock
 The Mulligan,(PREVENTA) (20 ENE) Pokemon TCG: Mega Evolution - Delta Reign - Sleeved Booster English (re-stock),6990,False,Booster Pack,Delta Reign,EN,https://themulligan.cl/products/preventa-20-ene-pokemon-tcg-mega-evolution-delta-reign-sleeved-booster-english-re-stock
 The Mulligan,Pokemon TCG: Mega Evolution - Delta Reign - Booster English,6500,False,Booster Pack,Delta Reign,EN,https://themulligan.cl/products/preventa-pokemon-tcg-mega-evolution-delta-reign-booster-english
-The Way,(4 unidades) UPC Mega Charizard X Ex en Inglés,730000,True,Ultra Premium Collection,Mega Evolution,EN,https://www.theway.cl/case-sellado-4-unidades-upc-mega-charizard-x-ex-en-ingles
+The Way,(4 unidades) UPC Mega Charizard X Ex en Inglés,730000,True,Case,Mega Evolution,EN,https://www.theway.cl/case-sellado-4-unidades-upc-mega-charizard-x-ex-en-ingles
 The Way,Pokemon TCG Scarlet & Violet - Destined Rivals Booster Box English,339990,True,Booster Box,Destined Rivals,EN,https://www.theway.cl/pokemon-tcg-scarlet-violet-destined-rivals-booster-box-english
 The Way,Pokemon TCG 30th Celebration - Ultra Premium Collection Ingles,299990,False,Ultra Premium Collection,30th Celebration,EN,https://www.theway.cl/preventa-16092026-pokemon-tcg-30th-celebration-ultra-premium-collection-ingles
 The Way,ESPAÑOL Pokemon TCG 30th Celebration - Ultra Premium Collection Esp...,219990,False,Ultra Premium Collection,30th Celebration,ES,https://www.theway.cl/espanol-pokemon-tcg-30th-celebration-ultra-premium-collection-espanol
@@ -4064,7 +4024,7 @@ Tiendareymago,Mega Evolution Pitch Black- Booster Box Inglés,269990,False,Boost
 Tiendareymago,Pokémon TCG: Flowing Fists Booster Box (INGLES),209990,True,Booster Box,Flowing Fists,EN,https://tiendareymago.cl/products/pokemon-tcg-flowing-fists-booster-box-ingles
 Tiendareymago,RESTOCK ETB DESTINED RIVALS ingles,89990,True,Elite Trainer Box,Destined Rivals,EN,https://tiendareymago.cl/products/restock-etb-destined-rivals
 Tiendareymago,Pokémon TCG: Mega Evolution – Ascended Heroes Elite Trainer Box ESPAÑOL,79990,False,Elite Trainer Box,Ascended Heroes,ES,https://tiendareymago.cl/products/pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box-espanol
-Tiendareymago,Pokémon TCG: Mega Rayquaza ex Premium Tournament Collection (INGLÉS),74990,True,Premium Collection,Mega Evolution,EN,https://tiendareymago.cl/products/pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection-ingles
+Tiendareymago,Pokémon TCG: Mega Rayquaza ex Premium Tournament Collection (INGLÉS),74990,False,Premium Collection,Mega Evolution,EN,https://tiendareymago.cl/products/pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection-ingles
 Tiendareymago,Mega Evolution — Pitch Black Elite Trainer Box INGLÉS,70990,False,Elite Trainer Box,Pitch Black,EN,https://tiendareymago.cl/products/preventa-17-julio-mega-evolution-pitch-black-elite-trainer-box-ingles
 Tiendareymago,[PRIMERA PREVENTA 6/11/2026] Pokémon TCG: Mega Evolution—Delta Reign Elite Trainer Box – Inglés,69990,False,Elite Trainer Box,Delta Reign,EN,https://tiendareymago.cl/products/primera-preventa-6-11-2026-pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box-ingles
 Tiendareymago,[PRIMERA PREVENTA 6/11/2026] Pokémon TCG: Mega Evolution—Delta Reign Elite Trainer Box – Español,69990,False,Elite Trainer Box,Delta Reign,ES,https://tiendareymago.cl/products/primera-preventa-6-11-2026-pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box-ingles-copia
@@ -4088,7 +4048,7 @@ Tokyo x Waves,Pokemon TCG 30th Celebration UPC Ultra Premium Collection Espeon D
 Tokyo x Waves,Pokémon TCG 30th Celebration Collection Box Espeon ex & Umbreon ex Chinese Simplified (PREVENTA),269990,False,Collection,30th Celebration,ZH,https://www.tokyoxwaves.com/pokemon-tcg-30th-celebration-collection-box-espeon-ex-umbreon-ex-chinese-simplified-preventa
 Tokyo x Waves,Pokémon TCG Mega Evolution Delta Reign Sobre Booster Box Inglés,195990,True,Booster Box,Delta Reign,EN,https://www.tokyoxwaves.com/pokemon-tcg-mega-evolution-delta-reign-sobre-booster-box-ingles
 Tokyo x Waves,Pokemon Tcg Mega Evolution Pitch Black Booster Box English (PREVENTA),195990,False,Booster Box,Pitch Black,EN,https://www.tokyoxwaves.com/pokemon-tcg-mega-evolution-pitch-black-booster-box-english-preventa
-Tokyo x Waves,Pokémon TCG Megaevolución Dominio Booster Box Español,179990,True,Booster Box,Mega Evolution,ES,https://www.tokyoxwaves.com/pokemon-tcg-megaevolucion-dominio-booster-box-espanol
+Tokyo x Waves,Pokémon TCG Megaevolución Dominio Booster Box Español,179990,True,Booster Box,Delta Reign,ES,https://www.tokyoxwaves.com/pokemon-tcg-megaevolucion-dominio-booster-box-espanol
 Tokyo x Waves,Pokemon MEGA TCG Expansion Pack Moon Kizero Munikis Zero Booster Box (PREVENTA),119990,False,Booster Box,,?,https://www.tokyoxwaves.com/pokemon-mega-tcg-expansion-pack-moon-kizero-munikis-zero-booster-box-preventa
 Tokyo x Waves,Pokemon Chinese Simplified Crystal Gathering Booster Box CSV 9.5C (PREVENTA),99990,True,Booster Box,,ZH,https://www.tokyoxwaves.com/pokemon-chinese-simplified-crystal-gathering-booster-box-csv95c
 Tokyo x Waves,Pokémon TCG 151 Collect Surprise Edition Chinese Slim Booster Box (PREVENTA),79990,False,Booster Box,Pokémon 151,ZH,https://www.tokyoxwaves.com/pokemon-tcg-151-collect-surprise-edition-slim-booster-box-chinese
@@ -4108,7 +4068,7 @@ Tokyo x Waves,Pokemon TCG Mega Evolution Ascended Heroes First Partners Deluxe P
 Tokyo x Waves,Pokémon TCG Megaevolución Dominio Delta Booster Bundle Español,26990,True,Booster Bundle,Delta Reign,ES,https://www.tokyoxwaves.com/pokemon-tcg-megaevolucion-dominio-delta-booster-bundle-espanol
 Tokyo x Waves,POKEMON TCG FIRST PARTNER ILLUSTRATION COLLECTION Q3 2026 ESPAÑOL (PREVENTA),24990,False,Collection,,ES,https://www.tokyoxwaves.com/pokemon-tcg-first-partner-illustration-collection-q3-2026-espanol-preventa
 Tokyo x Waves,Pokémon TCG Megaevolución Dominio Delta Build & Battle Box Español,24990,True,Build & Battle,Delta Reign,ES,https://www.tokyoxwaves.com/pokemon-tcg-megaevolucion-dominio-delta-build-battle-box-espanol
-Tokyo x Waves,Pokemon Mega Dream Ex Sobre Booster Japan (PREVENTA),15990,False,Booster Pack,Mega Dream ex,?,https://www.tokyoxwaves.com/pokemon-mega-dream-ex-sobre-sleeve-japan
+Tokyo x Waves,Pokemon Mega Dream Ex Sobre Booster Japan (PREVENTA),15990,False,Booster Pack,Mega Dream ex,JP,https://www.tokyoxwaves.com/pokemon-mega-dream-ex-sobre-sleeve-japan
 Tokyo x Waves,Pokemon TCG Luminose City Mini Tin Inglés,13990,True,Mini Tin,,EN,https://www.tokyoxwaves.com/pokemon-tcg-luminose-city-mini-tin-ingles
 Top 8 Game Center,CASE Build And Battle Box Pokémon TCG: Destined Rivals,449990,True,Case,Destined Rivals,?,https://www.top8.cl/product/case-build-and-battle-box-pokemon-tcg-destined-rivals
 Top 8 Game Center,Caja de Sobres Pokémon TCG: Phantasmal Flame,349990,True,Booster Box,Phantasmal Flames,?,https://www.top8.cl/product/caja-de-sobres-pokemon-tcg-phantasmal-flame
@@ -4993,7 +4953,7 @@ Wargaming,POKEMON TCG:SPANISH FIRST PARTNER- ILLUSTRATION COLLECTION (SERIES 2) 
 Wargaming,POKEMON TCG: 2025 WORLD CHAMPIONSHIP DECK - JOSE CRUZ GALINDO RESENDIZ (USA) — no,27990,True,Battle Deck,,?,https://www.wargaming.cl/product/pokemon-tcg-2025-world-championship-deck-jose-cruz-galindo-resendiz-usa
 Wargaming,POKEMON TCG: 2025 WORLD CHAMPIONSHIP DECK - LIAO FU GUAN (CHINA) — no,27990,True,Battle Deck,,?,https://www.wargaming.cl/product/pokemon-tcg-2025-world-championship-deck-liao-fu-guan-china
 Wargaming,POKEMON TCG: 2025 WORLD CHAMPIONSHIP DECK - RILEY MCKAY (CANADA) — no,27990,True,Battle Deck,,?,https://www.wargaming.cl/product/pokemon-tcg-2025-world-championship-deck-riley-mckay-canada
-Wargaming,POKEMON TCG: 2025 WORLD CHAMPIONSHIP DECK - YUYA OKITA (JAPAN) — no,27990,True,Battle Deck,,?,https://www.wargaming.cl/product/pokemon-tcg-2025-world-championship-deck-yuya-okita-japan
+Wargaming,POKEMON TCG: 2025 WORLD CHAMPIONSHIP DECK - YUYA OKITA (JAPAN) — no,27990,True,Battle Deck,,JP,https://www.wargaming.cl/product/pokemon-tcg-2025-world-championship-deck-yuya-okita-japan
 Wargaming,POKEMON TCG: SPANISH MEGA EVOLUTION 02.5 ASCENDED HEROES- EX BOX (MEGA EMBOAR),27990,True,Collection,Ascended Heroes,ES,https://www.wargaming.cl/product/pokemon-tcg-spanish-mega-evolution-02-5-ascended-heroes-ex-box-mega-emboar
 Wargaming,POKEMON TCG: SPANISH MEGA EVOLUTION 02.5 ASCENDED HEROES- EX BOX (MEGA MEGANIUM),27990,True,Collection,Ascended Heroes,ES,https://www.wargaming.cl/product/pokemon-tcg-spanish-mega-evolution-02-5-ascended-heroes-ex-box-mega-meganium
 Wargaming,Pokemon TCG: Spanish Houndstone ex Box,25990,True,Collection,,ES,https://www.wargaming.cl/product/pokemon-tcg-spanish-houndstone-ex-box

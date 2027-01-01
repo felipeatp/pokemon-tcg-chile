@@ -1,21 +1,21 @@
 # Pokémon TCG sellado en Chile — qué comprar y a qué precio (01-ene-2027)
 
-763 productos con stock en 60 tiendas. Precios CLP publicados, sin envío.
+767 productos con stock en 60 tiendas. Precios CLP publicados, sin envío.
 
 ## Ofertas destacadas (mejor precio ≥8% bajo la mediana, 3+ tiendas)
 
 - **Pokémon: Llamaradas Fantasmales Caja de Sobres de Refuerzo** — $200.000 en Third Impact (mediana $389.900, -49%, 3 tiendas)
-- **Delta Reign Booster Pack Español** — $3.490 en Sidedeck (mediana $5.990, -42%, 22 tiendas)
+- **Delta Reign Booster Pack Español** — $3.290 en Sidedeck (mediana $5.990, -45%, 22 tiendas)
 - **Pokemon TCG: Delta Reign Build & Battle – Español [REMATE NAVIDEÑO]** — $17.990 en HunterCard TCG (mediana $29.990, -40%, 12 tiendas)
-- **Perfect Order 3-Pack Blister ESPAÑOL** — $11.990 en Bigbang (mediana $19.495, -38%, 4 tiendas)
-- **First Partner Illustration Collection Series 3 (Q3 2026) INGLÉS** — $24.990 en Bigbang (mediana $39.990, -38%, 9 tiendas)
-- **Chaos Rising Build & Battle Box INGLÉS** — $18.990 en Bigbang (mediana $29.990, -37%, 3 tiendas)
-- **Delta Reign Booster Pack Inglés** — $4.490 en Sidedeck (mediana $6.990, -36%, 30 tiendas)
-- **Mega Lucario ex League Battle Deck INGLÉS** — $22.990 en Bigbang (mediana $34.995, -34%, 24 tiendas)
-- **Mega Forces Tin Mega-Darkrai ex Inglés** — $22.990 en Sidedeck (mediana $34.990, -34%, 9 tiendas)
-- **Mega Forces Tin Mega-Zeraora ex Inglés** — $22.990 en Sidedeck (mediana $34.990, -34%, 8 tiendas)
+- **First Partner Illustration Collection Series 3 (Q3 2026) INGLÉS** — $24.990 en Bigbang (mediana $39.990, -38%, 12 tiendas)
+- **Delta Reign Booster Pack Inglés** — $4.490 en Sidedeck (mediana $6.745, -33%, 28 tiendas)
+- **Pokémon First Partner Illustration Collection Q2 2026 Inglés** — $24.990 en Updown (mediana $37.495, -33%, 12 tiendas)
 - **Pokemon TCG Pokemon Day 2026 Collection - Ingles** — $19.990 en Collector Center (mediana $29.990, -33%, 6 tiendas)
-- **Pokemon TCG: First Partner Illustration Collection (Series 2) – Español [REMATE NAVIDEÑO]** — $19.990 en HunterCard TCG (mediana $29.990, -33%, 7 tiendas)
+- **[ESP] Iono's Bellibolt EX Premium Collection** — $32.000 en Playset (mediana $47.490, -33%, 6 tiendas)
+- **Pokémon TCG 30th Celebration Ultra Premium Collection | Cartas Pokémon Originales Chile** — $199.990 en Geekers (mediana $295.441, -32%, 5 tiendas)
+- **Trainer’s Toolkit (2025) – English** — $24.990 en Tecitogames (mediana $36.491, -32%, 10 tiendas)
+- **1x Pokemon TCG Pokeball Tin Q4 2024 – Español (Al azar) [REMATE NAVIDEÑO]** — $13.990 en HunterCard TCG (mediana $19.990, -30%, 3 tiendas)
+- **Pokémon Trainer’s Toolkit 2025 Español** — $27.990 en Updown (mediana $39.990, -30%, 5 tiendas)
 
 ## Valor esperado por serie (EV de hits ÷ precio en Chile)
 
@@ -37,24 +37,23 @@ MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.022. Sobreprecio = precio m
 
 | Tipo | Productos | Mediana vs oficial | Rango típico (p25–p75) |
 |---|---|---|---|
-| Premium Collection | 3 | +62% | +34% a +71% |
-| Booster Pack | 49 | +52% | +20% a +118% |
+| Booster Pack | 50 | +52% | +20% a +118% |
 | Tin | 3 | +51% | +51% a +56% |
 | Collection | 67 | +47% | +33% a +76% |
 | Battle Deck | 8 | +47% | +47% a +96% |
-| Ultra Premium Collection | 10 | +40% | +14% a +52% |
-| Mini Tin | 35 | +37% | +27% a +96% |
+| Ultra Premium Collection | 12 | +47% | +25% a +63% |
+| Mini Tin | 31 | +37% | +18% a +96% |
 | Booster Bundle | 43 | +34% | +13% a +82% |
-| Elite Trainer Box | 44 | +27% | +16% a +96% |
+| Blister | 33 | +33% | +12% a +47% |
+| Elite Trainer Box | 44 | +28% | +16% a +96% |
+| Build & Battle | 26 | +24% | +7% a +33% |
 | Booster Box | 46 | +24% | +9% a +121% |
-| Blister | 32 | +19% | +5% a +54% |
 | Display | 7 | +17% | −16% a +164% |
-| Build & Battle | 26 | +11% | −2% a +33% |
 | Case | 28 | +9% | +1% a +32% |
 
-Mediana de todos los productos con referencia: **+34%** sobre el precio oficial.
+Mediana de todos los productos con referencia: **+33%** sobre el precio oficial.
 
-Tabla completa: 763 productos en informe/productos.html.
+Tabla completa: 767 productos en informe/productos.html.
 
 Fuentes de EV: TCGplayer (tasas de pull), RareTracker (EV por sobre), ThePriceDex/TCGROI (Prismatic Evolutions).
 Se excluye 30th Celebration por su tasa de SIR atípica (1/21).
