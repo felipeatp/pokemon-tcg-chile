@@ -32,7 +32,7 @@ Productos con ≥2 tiendas con stock: **278**; productos sellados con stock: 760
 
 | # | Tienda | Productos comparados | Veces más barata | Tasa |
 |---|---|---:|---:|---:|
-| 1 | TCG Match Sellados | 88 | 50 | 57% |
+| 1 | TCG Match Sellados | 88 | 51 | 58% |
 | 2 | Collector Center | 85 | 42 | 49% |
 | 3 | El Panteón | 55 | 28 | 51% |
 | 4 | Third Impact | 86 | 23 | 27% |
@@ -117,5 +117,5 @@ Productos con ≥2 tiendas con stock: **278**; productos sellados con stock: 760
 ## Metodología
 
 - Scrapeo directo de todas las páginas de catálogo de cada tienda (WooCommerce Store API, Shopify products.json, HTML/JSON-LD), con clasificación por reglas de tipo/set/idioma y agrupación canónica; solo comparaciones con ≥2 tiendas con stock.
-- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 2,956 ofertas cotejadas, 347 precios y 430 estados de stock corregidos con el dato directo.
+- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 2,956 ofertas cotejadas, 350 precios y 430 estados de stock corregidos con el dato directo.
 - Verificación en vivo (2026-12-20): se revisaron los 1,766 links únicos del informe; 231 estaban sin stock y se corrigieron, 2 estaban muertos y se eliminaron, y 365 URLs de tiendas Bsale se reescribieron a la ficha real del producto. 5,296 publicaciones verificadas en vivo.

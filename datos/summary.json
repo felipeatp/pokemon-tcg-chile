@@ -25,7 +25,7 @@
   "products": 1694,
   "offers": 6759,
   "refreshed_offers": 2956,
-  "changed_price": 347,
+  "changed_price": 350,
   "changed_stock": 430,
   "cp_fecha": "2026-12-20",
   "stores": 141,
@@ -170,9 +170,9 @@
  "top_cp": [
   {
    "name": "TCG Match Sellados",
-   "wins": 50,
+   "wins": 51,
    "stock": 88,
-   "rate": 56.81818181818182,
+   "rate": 57.95454545454546,
    "median": 1.0,
    "top3": 81
   },
@@ -254,7 +254,7 @@
    "stock": 28,
    "rate": 35.714285714285715,
    "median": 1.0436288628844381,
-   "top3": 19
+   "top3": 20
   },
   {
    "name": "Sidedeck",
