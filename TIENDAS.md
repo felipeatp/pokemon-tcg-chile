@@ -12,15 +12,15 @@ Productos con ≥2 tiendas con stock: **278**; productos sellados con stock: 760
 
 | # | Tienda | Productos comparados | Veces más barata | Tasa | Mediana vs mejor |
 |---|---|---:|---:|---:|---:|
-| 1 | HunterCard TCG | 91 | 36 | 40% | 1.08 |
-| 2 | Third Impact | 79 | 35 | 44% | 1.04 |
+| 1 | Third Impact | 79 | 35 | 44% | 1.04 |
+| 2 | HunterCard TCG | 90 | 35 | 39% | 1.09 |
 | 3 | Collector Center | 59 | 22 | 37% | 1.05 |
 | 4 | Deck Kingdom | 45 | 18 | 40% | 1.03 |
 | 5 | Metagaming | 44 | 17 | 39% | 1.07 |
 | 6 | Bigbang | 62 | 15 | 24% | 1.18 |
-| 7 | Mesa 1 | 47 | 13 | 28% | 1.11 |
-| 8 | DeckSwap | 63 | 13 | 21% | 1.16 |
-| 9 | Sidedeck | 32 | 12 | 38% | 1.09 |
+| 7 | Sidedeck | 32 | 13 | 41% | 1.08 |
+| 8 | Mesa 1 | 47 | 13 | 28% | 1.11 |
+| 9 | DeckSwap | 63 | 13 | 21% | 1.16 |
 | 10 | Updown | 55 | 11 | 20% | 1.13 |
 | 11 | Moiijuegos | 53 | 10 | 19% | 1.20 |
 | 12 | The Way | 46 | 9 | 20% | 1.13 |
@@ -117,5 +117,5 @@ Productos con ≥2 tiendas con stock: **278**; productos sellados con stock: 760
 ## Metodología
 
 - Scrapeo directo de todas las páginas de catálogo de cada tienda (WooCommerce Store API, Shopify products.json, HTML/JSON-LD), con clasificación por reglas de tipo/set/idioma y agrupación canónica; solo comparaciones con ≥2 tiendas con stock.
-- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 2,956 ofertas cotejadas, 350 precios y 430 estados de stock corregidos con el dato directo.
+- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 2,956 ofertas cotejadas, 350 precios y 431 estados de stock corregidos con el dato directo.
 - Verificación en vivo (2026-12-20): se revisaron los 1,766 links únicos del informe; 231 estaban sin stock y se corrigieron, 2 estaban muertos y se eliminaron, y 365 URLs de tiendas Bsale se reescribieron a la ficha real del producto. 5,296 publicaciones verificadas en vivo.

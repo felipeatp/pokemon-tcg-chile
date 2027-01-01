@@ -26,10 +26,10 @@
   "offers": 6759,
   "refreshed_offers": 2956,
   "changed_price": 350,
-  "changed_stock": 430,
+  "changed_stock": 431,
   "cp_fecha": "2026-12-20",
   "stores": 141,
-  "products_with_stock": 1328,
+  "products_with_stock": 1327,
   "products_multi": 412,
   "cc": {
    "cc_n": 85,
@@ -47,20 +47,20 @@
  },
  "top_direct": [
   {
-   "name": "HunterCard TCG",
-   "wins": 36,
-   "stock": 91,
-   "rate": 39.56043956043956,
-   "median": 1.0834724540901504,
-   "top3": 64
-  },
-  {
    "name": "Third Impact",
    "wins": 35,
    "stock": 79,
    "rate": 44.303797468354425,
    "median": 1.0416666666666667,
    "top3": 56
+  },
+  {
+   "name": "HunterCard TCG",
+   "wins": 35,
+   "stock": 90,
+   "rate": 38.88888888888889,
+   "median": 1.0862816815905298,
+   "top3": 63
   },
   {
    "name": "Collector Center",
@@ -95,6 +95,14 @@
    "top3": 33
   },
   {
+   "name": "Sidedeck",
+   "wins": 13,
+   "stock": 32,
+   "rate": 40.625,
+   "median": 1.078759377344336,
+   "top3": 21
+  },
+  {
    "name": "Mesa 1",
    "wins": 13,
    "stock": 47,
@@ -109,14 +117,6 @@
    "rate": 20.634920634920633,
    "median": 1.1553333333333333,
    "top3": 39
-  },
-  {
-   "name": "Sidedeck",
-   "wins": 12,
-   "stock": 32,
-   "rate": 37.5,
-   "median": 1.0857954545454547,
-   "top3": 21
   },
   {
    "name": "Updown",
