@@ -1,11 +1,11 @@
 {
- "fecha": "2026-12-31",
+ "fecha": "2027-01-01",
  "direct": {
   "stores_catalog": 63,
   "stores_in_stock": 60,
-  "rows_sealed": 5869,
-  "direct_rows_total": 13072,
-  "products_with_stock": 765,
+  "rows_sealed": 5870,
+  "direct_rows_total": 13073,
+  "products_with_stock": 763,
   "products_multi": 283,
   "cc": {
    "cc_n": 71,
@@ -25,7 +25,7 @@
   "products": 1694,
   "offers": 6759,
   "refreshed_offers": 3012,
-  "changed_price": 321,
+  "changed_price": 325,
   "changed_stock": 433,
   "cp_fecha": "2026-12-20",
   "stores": 141,
