@@ -3,10 +3,10 @@
  "direct": {
   "stores_catalog": 62,
   "stores_in_stock": 59,
-  "rows_sealed": 5782,
-  "direct_rows_total": 12928,
-  "products_with_stock": 763,
-  "products_multi": 279,
+  "rows_sealed": 5783,
+  "direct_rows_total": 12929,
+  "products_with_stock": 764,
+  "products_multi": 278,
   "cc": {
    "cc_n": 59,
    "cc_wins": 22,
@@ -26,10 +26,10 @@
   "offers": 6759,
   "refreshed_offers": 2956,
   "changed_price": 331,
-  "changed_stock": 429,
+  "changed_stock": 430,
   "cp_fecha": "2026-12-20",
   "stores": 141,
-  "products_with_stock": 1329,
+  "products_with_stock": 1328,
   "products_multi": 412,
   "cc": {
    "cc_n": 85,
@@ -48,11 +48,11 @@
  "top_direct": [
   {
    "name": "HunterCard TCG",
-   "wins": 37,
-   "stock": 92,
-   "rate": 40.21739130434783,
-   "median": 1.0817522334476362,
-   "top3": 65
+   "wins": 36,
+   "stock": 91,
+   "rate": 39.56043956043956,
+   "median": 1.0834724540901504,
+   "top3": 64
   },
   {
    "name": "Third Impact",
