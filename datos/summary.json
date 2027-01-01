@@ -25,7 +25,7 @@
   "products": 1694,
   "offers": 6759,
   "refreshed_offers": 2956,
-  "changed_price": 331,
+  "changed_price": 347,
   "changed_stock": 430,
   "cp_fecha": "2026-12-20",
   "stores": 141,
@@ -95,6 +95,14 @@
    "top3": 33
   },
   {
+   "name": "Mesa 1",
+   "wins": 13,
+   "stock": 47,
+   "rate": 27.659574468085108,
+   "median": 1.1112347052280311,
+   "top3": 25
+  },
+  {
    "name": "DeckSwap",
    "wins": 13,
    "stock": 63,
@@ -109,14 +117,6 @@
    "rate": 37.5,
    "median": 1.0857954545454547,
    "top3": 21
-  },
-  {
-   "name": "Mesa 1",
-   "wins": 12,
-   "stock": 47,
-   "rate": 25.53191489361702,
-   "median": 1.1112347052280311,
-   "top3": 25
   },
   {
    "name": "Updown",
@@ -143,14 +143,6 @@
    "top3": 28
   },
   {
-   "name": "Geekers",
-   "wins": 8,
-   "stock": 17,
-   "rate": 47.05882352941176,
-   "median": 1.000250062515629,
-   "top3": 15
-  },
-  {
    "name": "Terra TCG",
    "wins": 8,
    "stock": 40,
@@ -165,6 +157,14 @@
    "rate": 31.818181818181817,
    "median": 1.0964647596557686,
    "top3": 14
+  },
+  {
+   "name": "Drawn",
+   "wins": 7,
+   "stock": 42,
+   "rate": 16.666666666666664,
+   "median": 1.1111934919248716,
+   "top3": 22
   }
  ],
  "top_cp": [
@@ -265,14 +265,6 @@
    "top3": 17
   },
   {
-   "name": "Geekers",
-   "wins": 9,
-   "stock": 30,
-   "rate": 30.0,
-   "median": 1.09105724772555,
-   "top3": 21
-  },
-  {
    "name": "Moiijuegos",
    "wins": 9,
    "stock": 44,
@@ -287,6 +279,14 @@
    "rate": 20.0,
    "median": 1.175043760940235,
    "top3": 23
+  },
+  {
+   "name": "Updown",
+   "wins": 9,
+   "stock": 53,
+   "rate": 16.9811320754717,
+   "median": 1.1250390747108472,
+   "top3": 31
   }
  ]
 }

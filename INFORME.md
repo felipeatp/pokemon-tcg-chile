@@ -5,8 +5,8 @@
 ## Ofertas destacadas (mejor precio ≥8% bajo la mediana, 3+ tiendas)
 
 - **Pokémon: Llamaradas Fantasmales Caja de Sobres de Refuerzo** — $200.000 en Third Impact (mediana $389.900, -49%, 3 tiendas)
-- **Pokémon TCG 30th Celebration Ultra Premium Collection | Cartas Pokémon Originales Chile** — $199.990 en Geekers (mediana $383.428, -48%, 4 tiendas)
 - **Delta Reign Booster Pack Español** — $3.290 en Sidedeck (mediana $5.990, -45%, 21 tiendas)
+- **Pokémon TCG 30th Celebration Ultra Premium Collection | Cartas Pokémon Originales Chile** — $220.990 en Geekers (mediana $383.428, -42%, 4 tiendas)
 - **Pokemon TCG: Delta Reign Build & Battle – Español [REMATE NAVIDEÑO]** — $17.990 en HunterCard TCG (mediana $29.990, -40%, 12 tiendas)
 - **First Partner Illustration Collection Series 3 (Q3 2026) INGLÉS** — $24.990 en Bigbang (mediana $39.990, -38%, 12 tiendas)
 - **Pokémon Trainer’s Toolkit 2025 Español** — $27.990 en Updown (mediana $44.490, -37%, 4 tiendas)
@@ -39,9 +39,9 @@ MSRP oficial en US$ convertido a CLP con US$1 ≈ $1.022. Sobreprecio = precio m
 |---|---|---|---|
 | Booster Pack | 50 | +52% | +20% a +118% |
 | Tin | 3 | +51% | +51% a +56% |
-| Collection | 67 | +47% | +33% a +76% |
+| Collection | 67 | +50% | +33% a +76% |
 | Battle Deck | 8 | +47% | +47% a +96% |
-| Ultra Premium Collection | 11 | +41% | +14% a +52% |
+| Ultra Premium Collection | 11 | +41% | +20% a +52% |
 | Mini Tin | 31 | +37% | +18% a +96% |
 | Booster Bundle | 42 | +34% | +13% a +82% |
 | Blister | 33 | +33% | +12% a +47% |

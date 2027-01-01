@@ -18,15 +18,15 @@ Productos con ≥2 tiendas con stock: **278**; productos sellados con stock: 760
 | 4 | Deck Kingdom | 45 | 18 | 40% | 1.03 |
 | 5 | Metagaming | 44 | 17 | 39% | 1.07 |
 | 6 | Bigbang | 62 | 15 | 24% | 1.18 |
-| 7 | DeckSwap | 63 | 13 | 21% | 1.16 |
-| 8 | Sidedeck | 32 | 12 | 38% | 1.09 |
-| 9 | Mesa 1 | 47 | 12 | 26% | 1.11 |
+| 7 | Mesa 1 | 47 | 13 | 28% | 1.11 |
+| 8 | DeckSwap | 63 | 13 | 21% | 1.16 |
+| 9 | Sidedeck | 32 | 12 | 38% | 1.09 |
 | 10 | Updown | 55 | 11 | 20% | 1.13 |
 | 11 | Moiijuegos | 53 | 10 | 19% | 1.20 |
 | 12 | The Way | 46 | 9 | 20% | 1.13 |
-| 13 | Geekers | 17 | 8 | 47% | 1.00 |
-| 14 | Terra TCG | 40 | 8 | 20% | 1.17 |
-| 15 | Playset | 22 | 7 | 32% | 1.10 |
+| 13 | Terra TCG | 40 | 8 | 20% | 1.17 |
+| 14 | Playset | 22 | 7 | 32% | 1.10 |
+| 15 | Drawn | 42 | 7 | 17% | 1.11 |
 
 ## Tiendas que más veces tienen el precio más bajo (CardPulse, 141 tiendas)
 
@@ -44,9 +44,9 @@ Productos con ≥2 tiendas con stock: **278**; productos sellados con stock: 760
 | 10 | HunterCard TCG | 54 | 12 | 22% |
 | 11 | Aogeekstore | 28 | 10 | 36% |
 | 12 | Sidedeck | 28 | 10 | 36% |
-| 13 | Geekers | 30 | 9 | 30% |
-| 14 | Moiijuegos | 44 | 9 | 20% |
-| 15 | Terra TCG | 45 | 9 | 20% |
+| 13 | Moiijuegos | 44 | 9 | 20% |
+| 14 | Terra TCG | 45 | 9 | 20% |
+| 15 | Updown | 53 | 9 | 17% |
 
 ## Collector Center: por tipo de producto (scrapeo directo)
 
@@ -117,5 +117,5 @@ Productos con ≥2 tiendas con stock: **278**; productos sellados con stock: 760
 ## Metodología
 
 - Scrapeo directo de todas las páginas de catálogo de cada tienda (WooCommerce Store API, Shopify products.json, HTML/JSON-LD), con clasificación por reglas de tipo/set/idioma y agrupación canónica; solo comparaciones con ≥2 tiendas con stock.
-- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 2,956 ofertas cotejadas, 331 precios y 430 estados de stock corregidos con el dato directo.
+- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 2,956 ofertas cotejadas, 347 precios y 430 estados de stock corregidos con el dato directo.
 - Verificación en vivo (2026-12-20): se revisaron los 1,766 links únicos del informe; 231 estaban sin stock y se corrigieron, 2 estaban muertos y se eliminaron, y 365 URLs de tiendas Bsale se reescribieron a la ficha real del producto. 5,296 publicaciones verificadas en vivo.
