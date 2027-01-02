@@ -1,4 +1,4 @@
-# Pokémon TCG sellado en Chile — informe de precios (01-ene-2027)
+# Pokémon TCG sellado en Chile — informe de precios (02-ene-2027)
 
 - Scrapeo directo: **72 tiendas chilenas**, 5,800 publicaciones selladas clasificadas, **282 productos con ≥2 tiendas con stock**.
 - Comparador CardPulse: 1,694 productos unificados, 141 tiendas (base del 2026-12-20), 3,012 ofertas refrescadas con scrapeo directo.
@@ -6,7 +6,7 @@
 
 ## Resumen
 
-Productos con ≥2 tiendas con stock: **282**; productos sellados con stock: 800; tiendas activas: 67.
+Productos con ≥2 tiendas con stock: **282**; productos sellados con stock: 798; tiendas activas: 67.
 
 ## Tiendas que más veces tienen el precio más bajo (scrapeo directo)
 
@@ -117,5 +117,5 @@ Productos con ≥2 tiendas con stock: **282**; productos sellados con stock: 800
 ## Metodología
 
 - Scrapeo directo de todas las páginas de catálogo de cada tienda (WooCommerce Store API, Shopify products.json, HTML/JSON-LD), con clasificación por reglas de tipo/set/idioma y agrupación canónica; solo comparaciones con ≥2 tiendas con stock.
-- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,012 ofertas cotejadas, 360 precios y 436 estados de stock corregidos con el dato directo.
+- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 3,012 ofertas cotejadas, 360 precios y 437 estados de stock corregidos con el dato directo.
 - Verificación en vivo (2026-12-20): se revisaron los 1,766 links únicos del informe; 231 estaban sin stock y se corrigieron, 2 estaban muertos y se eliminaron, y 365 URLs de tiendas Bsale se reescribieron a la ficha real del producto. 5,296 publicaciones verificadas en vivo.
