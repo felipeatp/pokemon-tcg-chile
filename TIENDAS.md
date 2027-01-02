@@ -1,19 +1,19 @@
 # Pokémon TCG sellado en Chile — informe de precios (01-ene-2027)
 
-- Scrapeo directo: **62 tiendas chilenas**, 5,782 publicaciones selladas clasificadas, **275 productos con ≥2 tiendas con stock**.
-- Comparador CardPulse: 1,694 productos unificados, 141 tiendas (base del 2026-12-20), 2,956 ofertas refrescadas con scrapeo directo.
+- Scrapeo directo: **70 tiendas chilenas**, 5,765 publicaciones selladas clasificadas, **282 productos con ≥2 tiendas con stock**.
+- Comparador CardPulse: 1,694 productos unificados, 141 tiendas (base del 2026-12-20), 2,985 ofertas refrescadas con scrapeo directo.
 - Precios en CLP, con stock, sin envío. Preventas incluidas (~1–2%). Excluidas tiendas no chilenas: Pokemillon, OnlyChases (EUR); KantoCards, ScorpionShop (MXN).
 
 ## Resumen
 
-Productos con ≥2 tiendas con stock: **275**; productos sellados con stock: 760; tiendas activas: 59.
+Productos con ≥2 tiendas con stock: **282**; productos sellados con stock: 794; tiendas activas: 66.
 
 ## Tiendas que más veces tienen el precio más bajo (scrapeo directo)
 
 | # | Tienda | Productos comparados | Veces más barata | Tasa | Mediana vs mejor |
 |---|---|---:|---:|---:|---:|
 | 1 | Third Impact | 79 | 35 | 44% | 1.04 |
-| 2 | HunterCard TCG | 88 | 33 | 38% | 1.09 |
+| 2 | HunterCard TCG | 90 | 34 | 38% | 1.09 |
 | 3 | Collector Center | 59 | 22 | 37% | 1.05 |
 | 4 | Deck Kingdom | 45 | 18 | 40% | 1.03 |
 | 5 | Metagaming | 44 | 17 | 39% | 1.07 |
@@ -21,12 +21,12 @@ Productos con ≥2 tiendas con stock: **275**; productos sellados con stock: 760
 | 7 | Sidedeck | 32 | 13 | 41% | 1.08 |
 | 8 | Mesa 1 | 47 | 13 | 28% | 1.11 |
 | 9 | DeckSwap | 63 | 13 | 21% | 1.16 |
-| 10 | Updown | 55 | 11 | 20% | 1.13 |
-| 11 | Moiijuegos | 53 | 10 | 19% | 1.20 |
+| 10 | Moiijuegos | 54 | 11 | 20% | 1.20 |
+| 11 | Updown | 55 | 11 | 20% | 1.13 |
 | 12 | The Way | 46 | 9 | 20% | 1.13 |
-| 13 | Terra TCG | 40 | 8 | 20% | 1.17 |
-| 14 | Playset | 22 | 7 | 32% | 1.09 |
-| 15 | Drawn | 42 | 7 | 17% | 1.11 |
+| 13 | Terra TCG | 41 | 8 | 20% | 1.18 |
+| 14 | Drawn | 42 | 7 | 17% | 1.11 |
+| 15 | TCG Family | 74 | 7 | 9% | 1.18 |
 
 ## Tiendas que más veces tienen el precio más bajo (CardPulse, 141 tiendas)
 
@@ -117,5 +117,5 @@ Productos con ≥2 tiendas con stock: **275**; productos sellados con stock: 760
 ## Metodología
 
 - Scrapeo directo de todas las páginas de catálogo de cada tienda (WooCommerce Store API, Shopify products.json, HTML/JSON-LD), con clasificación por reglas de tipo/set/idioma y agrupación canónica; solo comparaciones con ≥2 tiendas con stock.
-- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 2,956 ofertas cotejadas, 350 precios y 432 estados de stock corregidos con el dato directo.
+- CardPulse Chile como fuente complementaria (141 tiendas) y validación cruzada: 2,985 ofertas cotejadas, 350 precios y 431 estados de stock corregidos con el dato directo.
 - Verificación en vivo (2026-12-20): se revisaron los 1,766 links únicos del informe; 231 estaban sin stock y se corrigieron, 2 estaban muertos y se eliminaron, y 365 URLs de tiendas Bsale se reescribieron a la ficha real del producto. 5,296 publicaciones verificadas en vivo.

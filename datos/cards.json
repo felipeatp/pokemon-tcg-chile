@@ -1,5 +1,24 @@
 [
  {
+  "key": "001/43|?|Normal",
+  "name": "AOSHIMA BACK TO THE FUTURE III DELOREAN AND RAILROAD WHEELS PULL-BACK ",
+  "num": "001/43",
+  "lang": "?",
+  "var": "Normal",
+  "best": 11990,
+  "best_store": "Irion",
+  "n": 1,
+  "offers": [
+   {
+    "store": "irion.cl",
+    "store_name": "Irion",
+    "price": 11990,
+    "url": "https://irion.cl/products/aoshima-back-to-the-future-iii-delorean-railroad-wheels-pull-back-1-43",
+    "title": "AOSHIMA BACK TO THE FUTURE III DELOREAN AND RAILROAD WHEELS PULL-BACK (1/43)"
+   }
+  ]
+ },
+ {
   "key": "024/165|?|Normal",
   "name": "Arbok ex",
   "num": "024/165",
@@ -21,6 +40,82 @@
   "ref_clp": 1359,
   "ref_name": "Arbok ex - 024/165",
   "vs_ref": 17.7
+ },
+ {
+  "key": "001/144|?|Normal",
+  "name": "BANDAI GD123 GUNDAM DECAL MOBILE SUIT GUNDAM THE ORIGIN 4",
+  "num": "001/144",
+  "lang": "?",
+  "var": "Normal",
+  "best": 6490,
+  "best_store": "Irion",
+  "n": 1,
+  "offers": [
+   {
+    "store": "irion.cl",
+    "store_name": "Irion",
+    "price": 6490,
+    "url": "https://irion.cl/products/bandai-gd123-gundam-decal-mobile-suit-gundam-the-origin-4-1-144",
+    "title": "BANDAI GD123 GUNDAM DECAL MOBILE SUIT GUNDAM THE ORIGIN 4 1/144"
+   }
+  ]
+ },
+ {
+  "key": "001/100|?|Normal",
+  "name": "BANDAI GD34 GUNDAM DECAL GAT-X105E STRIKE NOIR GUNDAM MG",
+  "num": "001/100",
+  "lang": "?",
+  "var": "Normal",
+  "best": 6490,
+  "best_store": "Irion",
+  "n": 1,
+  "offers": [
+   {
+    "store": "irion.cl",
+    "store_name": "Irion",
+    "price": 6490,
+    "url": "https://irion.cl/products/bandai-gundam-decal-gat-x105e-strike-noir-gundam-mg-1-100",
+    "title": "BANDAI GD34 GUNDAM DECAL GAT-X105E STRIKE NOIR GUNDAM MG 1/100"
+   }
+  ]
+ },
+ {
+  "key": "038/236|ES|Normal",
+  "name": "Blastoise & Piplup Tag Team GX",
+  "num": "038/236",
+  "lang": "ES",
+  "var": "Normal",
+  "best": 36990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 36990,
+    "url": "https://nihongotcg.cl/product/blastoise-piplup-tag-team-gx-38-236-ultra-rare-espanol/",
+    "title": "Blastoise & Piplup Tag Team GX – 38/236 – Ultra Rare (Español)"
+   }
+  ]
+ },
+ {
+  "key": "215/236|ES|Alt Art",
+  "name": "Blastoise & Piplup Tag Team GX (Alternate Art)",
+  "num": "215/236",
+  "lang": "ES",
+  "var": "Alt Art",
+  "best": 199990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 199990,
+    "url": "https://nihongotcg.cl/product/blastoise-piplup-tag-team-gx-alternate-art-215-236-full-art-espanol/",
+    "title": "Blastoise & Piplup Tag Team GX (Alternate Art) – 215/236 – Full Art (Español)"
+   }
+  ]
  },
  {
   "key": "141/167|?|Normal",
@@ -76,6 +171,25 @@
     "price": 4990,
     "url": "https://www.tiendaslevelup.cl/producto/tcg-ceruledge-040-091-holo-pokemon-day-2024-promo/",
     "title": "(TCG) – Ceruledge – 040/091 – Holo Pokemon Day 2024 Promo"
+   }
+  ]
+ },
+ {
+  "key": "019/113|?|Reverse Holo",
+  "name": "Charizard",
+  "num": "019/113",
+  "lang": "?",
+  "var": "Reverse Holo",
+  "best": 49990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 49990,
+    "url": "https://nihongotcg.cl/product/charizard-19-113-holo-rare-reverse-holo-ingles/",
+    "title": "Charizard – 19/113 – Holo Rare – Reverse Holo (Inglés)"
    }
   ]
  },
@@ -156,6 +270,25 @@
   ]
  },
  {
+  "key": "110/163|ES|Normal",
+  "name": "Corviknight VMAX",
+  "num": "110/163",
+  "lang": "ES",
+  "var": "Normal",
+  "best": 59990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 59990,
+    "url": "https://nihongotcg.cl/product/corviknight-vmax-110-163-ultra-rare-espanol/",
+    "title": "Corviknight VMAX – 110/163 – Ultra Rare (Español)"
+   }
+  ]
+ },
+ {
   "key": "118/122|?|Normal",
   "name": "Darkrai EX (Full Art) XY BREAKpoint",
   "num": "118/122",
@@ -171,6 +304,25 @@
     "price": 54990,
     "url": "https://racoontoys.com/producto/darkrai-ex-full-art-xy-breakpoint-118-122/",
     "title": "Darkrai EX (Full Art) XY BREAKpoint 118/122"
+   }
+  ]
+ },
+ {
+  "key": "130/131|ES|Normal",
+  "name": "Diantha",
+  "num": "130/131",
+  "lang": "ES",
+  "var": "Normal",
+  "best": 38990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 38990,
+    "url": "https://nihongotcg.cl/product/diantha-130-131-full-art-ultra-rare-espanol/",
+    "title": "Diantha – 130/131 – Full Art Ultra Rare (Español)"
    }
   ]
  },
@@ -198,6 +350,67 @@
   "vs_ref": 205.8
  },
  {
+  "key": "106/108|?|Normal",
+  "name": "Dragonite-EX",
+  "num": "106/108",
+  "lang": "?",
+  "var": "Normal",
+  "best": 34990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 34990,
+    "url": "https://nihongotcg.cl/product/dragonite-ex-106-108-full-art-ultra-rare-ingles/",
+    "title": "Dragonite-EX – 106/108 – Full Art Ultra Rare (Inglés)"
+   }
+  ]
+ },
+ {
+  "key": "080/131|?|Reverse Holo",
+  "name": "Dudunsparce (Poke Ball Pattern)",
+  "num": "080/131",
+  "lang": "?",
+  "var": "Reverse Holo",
+  "best": 4990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 4990,
+    "url": "https://nihongotcg.cl/product/dudunsparce-poke-ball-pattern-080-131-rare-reverse-holo-ingles/",
+    "title": "Dudunsparce (Poke Ball Pattern) – 080/131 – Rare – Reverse Holo (Inglés)"
+   }
+  ],
+  "ref_usd": 0.83,
+  "ref_clp": 848,
+  "ref_name": "Dudunsparce (Poke Ball Pattern)",
+  "vs_ref": 488.4
+ },
+ {
+  "key": "106/131|ES|Reverse Holo",
+  "name": "Earthen Vessel (Poke Ball Pattern)",
+  "num": "106/131",
+  "lang": "ES",
+  "var": "Reverse Holo",
+  "best": 3990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 3990,
+    "url": "https://nihongotcg.cl/product/earthen-vessel-poke-ball-pattern-106-131-uncommon-reverse-holo-espanol/",
+    "title": "Earthen Vessel (Poke Ball Pattern) – 106/131 – Uncommon – Reverse Holo (Español)"
+   }
+  ]
+ },
+ {
   "key": "070/94|?|Normal",
   "name": "Empoleon ex",
   "num": "070/94",
@@ -217,6 +430,67 @@
   ]
  },
  {
+  "key": "174/181|ES|Normal",
+  "name": "Erika’s Hospitality",
+  "num": "174/181",
+  "lang": "ES",
+  "var": "Normal",
+  "best": 80990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 80990,
+    "url": "https://nihongotcg.cl/product/erikas-hospitality-174-181-full-art-ultra-rare-espanol/",
+    "title": "Erika’s Hospitality – 174/181 – Full Art Ultra Rare (Español)"
+   }
+  ]
+ },
+ {
+  "key": "061/149|ES|Normal",
+  "name": "Espeon GX",
+  "num": "061/149",
+  "lang": "ES",
+  "var": "Normal",
+  "best": 8990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 8990,
+    "url": "https://nihongotcg.cl/product/espeon-gx-61-149-ultra-rare-espanol/",
+    "title": "Espeon GX – 61/149 – Ultra Rare (Español)"
+   }
+  ]
+ },
+ {
+  "key": "001/131|?|Reverse Holo",
+  "name": "Exeggcute (Master Ball Pattern)",
+  "num": "001/131",
+  "lang": "?",
+  "var": "Reverse Holo",
+  "best": 1990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 1990,
+    "url": "https://nihongotcg.cl/product/exeggcute-master-ball-pattern-001-131-common-reverse-holo-ingles/",
+    "title": "Exeggcute (Master Ball Pattern) – 001/131 – Common – Reverse Holo (Inglés)"
+   }
+  ],
+  "ref_usd": 1.03,
+  "ref_clp": 1053,
+  "ref_name": "Exeggcute (Master Ball Pattern)",
+  "vs_ref": 89.0
+ },
+ {
   "key": "002/91|?|Normal",
   "name": "Forretress ex",
   "num": "002/91",
@@ -232,6 +506,25 @@
     "price": 1000,
     "url": "https://metagame.cl/products/forretress-ex-002-091-paf-002-091-holofoil-534133",
     "title": "Forretress ex - 002/091"
+   }
+  ]
+ },
+ {
+  "key": "177/198|?|Normal",
+  "name": "Galarian Moltres V",
+  "num": "177/198",
+  "lang": "?",
+  "var": "Normal",
+  "best": 184990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 184990,
+    "url": "https://nihongotcg.cl/product/galarian-moltres-v-177-198-full-art-ultra-rare-ingles/",
+    "title": "Galarian Moltres V – 177/198 – Full Art Ultra Rare (Inglés)"
    }
   ]
  },
@@ -274,6 +567,63 @@
   ]
  },
  {
+  "key": "001/32|?|Normal",
+  "name": "HASEGAWA",
+  "num": "001/32",
+  "lang": "?",
+  "var": "Normal",
+  "best": 31990,
+  "best_store": "Irion",
+  "n": 1,
+  "offers": [
+   {
+    "store": "irion.cl",
+    "store_name": "Irion",
+    "price": 31990,
+    "url": "https://irion.cl/products/hasegawa-1-32-p-51d-mustang",
+    "title": "HASEGAWA 1/32 P-51D MUSTANG HASEGAWA"
+   }
+  ]
+ },
+ {
+  "key": "001/48|?|Normal",
+  "name": "HASEGAWA",
+  "num": "001/48",
+  "lang": "?",
+  "var": "Normal",
+  "best": 23990,
+  "best_store": "Irion",
+  "n": 1,
+  "offers": [
+   {
+    "store": "irion.cl",
+    "store_name": "Irion",
+    "price": 23990,
+    "url": "https://irion.cl/products/hasegawa-1-48-f4u-5n-corsair",
+    "title": "HASEGAWA 1/48 F4U-5N CORSAIR"
+   }
+  ]
+ },
+ {
+  "key": "001/72|?|Normal",
+  "name": "HASEGAWA",
+  "num": "001/72",
+  "lang": "?",
+  "var": "Normal",
+  "best": 8990,
+  "best_store": "Irion",
+  "n": 1,
+  "offers": [
+   {
+    "store": "irion.cl",
+    "store_name": "Irion",
+    "price": 8990,
+    "url": "https://irion.cl/products/hasegawa-1-72-f6f-3-5-hellcat",
+    "title": "HASEGAWA 1/72 F6F-3/5 HELLCAT"
+   }
+  ]
+ },
+ {
   "key": "040/167|?|Normal",
   "name": "Hearthflame Mask Ogerpon ex",
   "num": "040/167",
@@ -295,6 +645,48 @@
   "ref_clp": 593,
   "ref_name": "Hearthflame Mask Ogerpon ex - 040/167",
   "vs_ref": 68.6
+ },
+ {
+  "key": "075/86|?|Holo",
+  "name": "Herdier (Poke Ball Pattern)",
+  "num": "075/86",
+  "lang": "?",
+  "var": "Holo",
+  "best": 990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 990,
+    "url": "https://nihongotcg.cl/product/herdier-poke-ball-pattern-075-086-common-holo-ingles/",
+    "title": "Herdier (Poke Ball Pattern) – 075/086 – Common – Holo (Inglés)"
+   }
+  ]
+ },
+ {
+  "key": "046/131|ES|Reverse Holo",
+  "name": "Iron Boulder (Master Ball Pattern)",
+  "num": "046/131",
+  "lang": "ES",
+  "var": "Reverse Holo",
+  "best": 3990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 3990,
+    "url": "https://nihongotcg.cl/product/iron-boulder-master-ball-pattern-046-131-rare-reverse-holo-espanol/",
+    "title": "Iron Boulder (Master Ball Pattern) – 046/131 – Rare – Reverse Holo (Español)"
+   }
+  ],
+  "ref_usd": 6.38,
+  "ref_clp": 6520,
+  "ref_name": "Iron Boulder (Master Ball Pattern)",
+  "vs_ref": -38.8
  },
  {
   "key": "028/182|ES|Normal",
@@ -358,6 +750,44 @@
   ]
  },
  {
+  "key": "001/400|?|Normal",
+  "name": "KOTOBUKIYA EVANGELION UNIT-01 WITH SPEAR OF CASSIUS",
+  "num": "001/400",
+  "lang": "?",
+  "var": "Normal",
+  "best": 79990,
+  "best_store": "Irion",
+  "n": 1,
+  "offers": [
+   {
+    "store": "irion.cl",
+    "store_name": "Irion",
+    "price": 79990,
+    "url": "https://irion.cl/products/kotobukiya-1-400-evangelion-unit-01-with-spear-of-cassius",
+    "title": "KOTOBUKIYA EVANGELION UNIT-01 WITH SPEAR OF CASSIUS 1/400"
+   }
+  ]
+ },
+ {
+  "key": "120/214|ES|Normal",
+  "name": "Lucario & MelmetalTag Team GX",
+  "num": "120/214",
+  "lang": "ES",
+  "var": "Normal",
+  "best": 20990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 20990,
+    "url": "https://nihongotcg.cl/product/lucario-melmetaltag-team-gx-120-214-ultra-rare-espanol/",
+    "title": "Lucario & MelmetalTag Team GX – 120/214 – Ultra Rare (Español)"
+   }
+  ]
+ },
+ {
   "key": "138/195|?|Normal",
   "name": "Lugia V - Silver Tempest (",
   "num": "138/195",
@@ -373,6 +803,25 @@
     "price": 14000,
     "url": "https://shinkodo.cl/products/lugia-v-silver-tempest-138-195",
     "title": "Lugia V - Silver Tempest (138/195)"
+   }
+  ]
+ },
+ {
+  "key": "001/60|?|Normal",
+  "name": "MAQUETA MODEROID AV-98 INGRAM",
+  "num": "001/60",
+  "lang": "?",
+  "var": "Normal",
+  "best": 44990,
+  "best_store": "Irion",
+  "n": 1,
+  "offers": [
+   {
+    "store": "irion.cl",
+    "store_name": "Irion",
+    "price": 44990,
+    "url": "https://irion.cl/products/maqueta-moderoid-av-98-ingram-1-60",
+    "title": "MAQUETA MODEROID AV-98 INGRAM 1/60"
    }
   ]
  },
@@ -948,6 +1397,44 @@
   ]
  },
  {
+  "key": "151/165|ES|Normal",
+  "name": "Mew ex",
+  "num": "151/165",
+  "lang": "ES",
+  "var": "Normal",
+  "best": 6990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 6990,
+    "url": "https://nihongotcg.cl/product/mew-ex-151-165-double-rare-espanol/",
+    "title": "Mew ex – 151/165 – Double Rare (Español)"
+   }
+  ]
+ },
+ {
+  "key": "051/108|ES|Normal",
+  "name": "Mewtwo",
+  "num": "051/108",
+  "lang": "ES",
+  "var": "Normal",
+  "best": 3990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 3990,
+    "url": "https://nihongotcg.cl/product/mewtwo-51-108-rare-espanol/",
+    "title": "Mewtwo – 51/108 – Rare (Español)"
+   }
+  ]
+ },
+ {
   "key": "036/94|?|Normal",
   "name": "Mismagius ex",
   "num": "036/94",
@@ -1020,6 +1507,25 @@
     "price": 1000,
     "url": "https://metagame.cl/products/munkidori-ex-037-064-sfa-037-064-holofoil-560347",
     "title": "Munkidori ex - 037/064"
+   }
+  ]
+ },
+ {
+  "key": "158/236|?|Normal",
+  "name": "Naganadel & Guzzlord Tag Team GX",
+  "num": "158/236",
+  "lang": "?",
+  "var": "Normal",
+  "best": 5990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 5990,
+    "url": "https://nihongotcg.cl/product/naganadel-guzzlord-tag-team-gx-158-236-ultra-rare-ingles/",
+    "title": "Naganadel & Guzzlord Tag Team GX – 158/236 – Ultra Rare (Inglés)"
    }
   ]
  },
@@ -1559,6 +2065,48 @@
   ]
  },
  {
+  "key": "194/203|ES|Normal",
+  "name": "Rayquaza V",
+  "num": "194/203",
+  "lang": "ES",
+  "var": "Normal",
+  "best": 160990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 160990,
+    "url": "https://nihongotcg.cl/product/rayquaza-v-194-203-full-art-ultra-rare-espanol/",
+    "title": "Rayquaza V – 194/203 – Full Art Ultra Rare (Español)"
+   }
+  ]
+ },
+ {
+  "key": "086/131|?|Reverse Holo",
+  "name": "Regigigas (Master Ball Pattern)",
+  "num": "086/131",
+  "lang": "?",
+  "var": "Reverse Holo",
+  "best": 6990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 6990,
+    "url": "https://nihongotcg.cl/product/regigigas-master-ball-pattern-086-131-uncommon-reverse-holo-ingles/",
+    "title": "Regigigas (Master Ball Pattern) – 086/131 – Uncommon – Reverse Holo (Inglés)"
+   }
+  ],
+  "ref_usd": 1.44,
+  "ref_clp": 1472,
+  "ref_name": "Regigigas (Master Ball Pattern)",
+  "vs_ref": 374.9
+ },
+ {
   "key": "029/94|?|Normal",
   "name": "Rotom ex",
   "num": "029/94",
@@ -1658,6 +2206,25 @@
   "vs_ref": 71.5
  },
  {
+  "key": "058/86|?|Holo",
+  "name": "Scrafty (Poke Ball Pattern)",
+  "num": "058/86",
+  "lang": "?",
+  "var": "Holo",
+  "best": 990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 990,
+    "url": "https://nihongotcg.cl/product/scrafty-poke-ball-pattern-058-086-uncommon-holo-ingles/",
+    "title": "Scrafty (Poke Ball Pattern) – 058/086 – Uncommon – Holo (Inglés)"
+   }
+  ]
+ },
+ {
   "key": "023/167|?|Normal",
   "name": "Sinistcha ex",
   "num": "023/167",
@@ -1679,6 +2246,48 @@
   "ref_clp": 613,
   "ref_name": "Sinistcha ex - 023/167",
   "vs_ref": 63.1
+ },
+ {
+  "key": "218/236|ES|Normal",
+  "name": "Slowpoke & Psyduck Tag Team GX",
+  "num": "218/236",
+  "lang": "ES",
+  "var": "Normal",
+  "best": 159990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 159990,
+    "url": "https://nihongotcg.cl/product/slowpoke-psyduck-tag-team-gx-218-236-full-art-ultra-rare-espanol/",
+    "title": "Slowpoke & Psyduck Tag Team GX – 218/236 – Full Art Ultra Rare (Español)"
+   }
+  ]
+ },
+ {
+  "key": "061/131|ES|Reverse Holo",
+  "name": "Sneasel (Master Ball Pattern)",
+  "num": "061/131",
+  "lang": "ES",
+  "var": "Reverse Holo",
+  "best": 1990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 1990,
+    "url": "https://nihongotcg.cl/product/sneasel-master-ball-pattern-061-131-common-reverse-holo-espanol/",
+    "title": "Sneasel (Master Ball Pattern) – 061/131 – Common – Reverse Holo (Español)"
+   }
+  ],
+  "ref_usd": 1.14,
+  "ref_clp": 1165,
+  "ref_name": "Sneasel (Master Ball Pattern)",
+  "vs_ref": 70.8
  },
  {
   "key": "188/193|?|Normal",
@@ -1734,6 +2343,25 @@
     "price": 3100,
     "url": "https://metagame.cl/products/sylveon-ex-041-131-pre-041-131-holofoil-610396",
     "title": "Sylveon ex - 041/131"
+   }
+  ]
+ },
+ {
+  "key": "031/34|?|Normal",
+  "name": "Team Magma’s Great Ball",
+  "num": "031/34",
+  "lang": "?",
+  "var": "Normal",
+  "best": 8990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 8990,
+    "url": "https://nihongotcg.cl/product/team-magmas-great-ball-31-34-uncommon-ingles/",
+    "title": "Team Magma’s Great Ball – 31/34 – Uncommon (Inglés)"
    }
   ]
  },
@@ -1818,6 +2446,29 @@
   ]
  },
  {
+  "key": "059/131|ES|Reverse Holo",
+  "name": "Umbreon (Master Ball Pattern)",
+  "num": "059/131",
+  "lang": "ES",
+  "var": "Reverse Holo",
+  "best": 62990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 62990,
+    "url": "https://nihongotcg.cl/product/umbreon-master-ball-pattern-059-131-rare-reverse-holo-espanol/",
+    "title": "Umbreon (Master Ball Pattern) – 059/131 – Rare – Reverse Holo (Español)"
+   }
+  ],
+  "ref_usd": 60.06,
+  "ref_clp": 61378,
+  "ref_name": "Umbreon (Master Ball Pattern)",
+  "vs_ref": 2.6
+ },
+ {
   "key": "060/131|ES|Normal",
   "name": "Umbreon ex PRE ES",
   "num": "060/131",
@@ -1833,6 +2484,44 @@
     "price": 15000,
     "url": "https://racoontoys.com/producto/umbreon-ex-pre-es-060-131-estampa-evoluciones-prismaticas/",
     "title": "Umbreon ex PRE ES 060/131 (Estampa Evoluciones Prismaticas)"
+   }
+  ]
+ },
+ {
+  "key": "142/149|ES|Normal",
+  "name": "Umbreon GX",
+  "num": "142/149",
+  "lang": "ES",
+  "var": "Normal",
+  "best": 42990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 42990,
+    "url": "https://nihongotcg.cl/product/umbreon-gx-142-149-full-art-ultra-rare-espanol/",
+    "title": "Umbreon GX – 142/149 – Full Art Ultra Rare (Español)"
+   }
+  ]
+ },
+ {
+  "key": "027/86|?|Holo",
+  "name": "Vanillite (Poke Ball Pattern)",
+  "num": "027/86",
+  "lang": "?",
+  "var": "Holo",
+  "best": 990,
+  "best_store": "Nihongotcg",
+  "n": 1,
+  "offers": [
+   {
+    "store": "nihongotcg.cl",
+    "store_name": "Nihongotcg",
+    "price": 990,
+    "url": "https://nihongotcg.cl/product/vanillite-poke-ball-pattern-027-086-common-holo-ingles/",
+    "title": "Vanillite (Poke Ball Pattern) – 027/086 – Common – Holo (Inglés)"
    }
   ]
  },

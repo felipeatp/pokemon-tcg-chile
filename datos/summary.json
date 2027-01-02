@@ -1,16 +1,16 @@
 {
  "fecha": "2027-01-01",
  "direct": {
-  "stores_catalog": 62,
-  "stores_in_stock": 59,
-  "rows_sealed": 5782,
-  "direct_rows_total": 12928,
-  "products_with_stock": 760,
-  "products_multi": 275,
+  "stores_catalog": 70,
+  "stores_in_stock": 66,
+  "rows_sealed": 5765,
+  "direct_rows_total": 17662,
+  "products_with_stock": 794,
+  "products_multi": 282,
   "cc": {
    "cc_n": 59,
    "cc_wins": 22,
-   "cc_top3": 45,
+   "cc_top3": 44,
    "cc_over10": 21,
    "cc_over20": 9,
    "cc_mean": 11.257831638912071,
@@ -24,12 +24,12 @@
  "cardpulse": {
   "products": 1694,
   "offers": 6759,
-  "refreshed_offers": 2956,
+  "refreshed_offers": 2985,
   "changed_price": 350,
-  "changed_stock": 432,
+  "changed_stock": 431,
   "cp_fecha": "2026-12-20",
   "stores": 141,
-  "products_with_stock": 1326,
+  "products_with_stock": 1327,
   "products_multi": 411,
   "cc": {
    "cc_n": 85,
@@ -56,11 +56,11 @@
   },
   {
    "name": "HunterCard TCG",
-   "wins": 33,
-   "stock": 88,
-   "rate": 37.5,
+   "wins": 34,
+   "stock": 90,
+   "rate": 37.77777777777778,
    "median": 1.0895454545454546,
-   "top3": 61
+   "top3": 63
   },
   {
    "name": "Collector Center",
@@ -68,7 +68,7 @@
    "stock": 59,
    "rate": 37.28813559322034,
    "median": 1.0500125031257814,
-   "top3": 45
+   "top3": 44
   },
   {
    "name": "Deck Kingdom",
@@ -119,20 +119,20 @@
    "top3": 39
   },
   {
+   "name": "Moiijuegos",
+   "wins": 11,
+   "stock": 54,
+   "rate": 20.37037037037037,
+   "median": 1.2000592340064786,
+   "top3": 26
+  },
+  {
    "name": "Updown",
    "wins": 11,
    "stock": 55,
    "rate": 20.0,
    "median": 1.1250312578144537,
    "top3": 33
-  },
-  {
-   "name": "Moiijuegos",
-   "wins": 10,
-   "stock": 53,
-   "rate": 18.867924528301888,
-   "median": 1.202074458233006,
-   "top3": 25
   },
   {
    "name": "The Way",
@@ -145,18 +145,10 @@
   {
    "name": "Terra TCG",
    "wins": 8,
-   "stock": 40,
-   "rate": 20.0,
-   "median": 1.1727479613779468,
-   "top3": 18
-  },
-  {
-   "name": "Playset",
-   "wins": 7,
-   "stock": 22,
-   "rate": 31.818181818181817,
-   "median": 1.086464093834255,
-   "top3": 14
+   "stock": 41,
+   "rate": 19.51219512195122,
+   "median": 1.178551014575593,
+   "top3": 19
   },
   {
    "name": "Drawn",
@@ -165,6 +157,14 @@
    "rate": 16.666666666666664,
    "median": 1.1111934919248716,
    "top3": 22
+  },
+  {
+   "name": "TCG Family",
+   "wins": 7,
+   "stock": 74,
+   "rate": 9.45945945945946,
+   "median": 1.1768744205222246,
+   "top3": 29
   }
  ],
  "top_cp": [
