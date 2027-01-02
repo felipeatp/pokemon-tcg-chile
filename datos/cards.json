@@ -1,5 +1,62 @@
 [
  {
+  "key": "005/78|?|Normal",
+  "name": "Alolan Exeggutor V (",
+  "num": "005/78",
+  "lang": "?",
+  "var": "Normal",
+  "best": 21,
+  "best_store": "Roarix.Store",
+  "n": 1,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 21,
+    "url": "https://roarix.store/products/alolan-exeggutor-v-005-078-pokemon-go",
+    "title": "Alolan Exeggutor V (005/078) [Pokémon GO]"
+   }
+  ]
+ },
+ {
+  "key": "134/191|?|Normal",
+  "name": "Altaria [SSP",
+  "num": "134/191",
+  "lang": "?",
+  "var": "Normal",
+  "best": 700,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 700,
+    "url": "https://tiendalacomarca.cl/products/altaria-ssp-134-191",
+    "title": "Altaria [SSP - 134/191]"
+   }
+  ]
+ },
+ {
+  "key": "029/86|?|Normal",
+  "name": "Ampharos",
+  "num": "029/86",
+  "lang": "?",
+  "var": "Normal",
+  "best": 1500,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 1500,
+    "url": "https://tiendalacomarca.cl/products/ampharos-029-086-me04-chaos-rising-693445",
+    "title": "Ampharos - 029/086 [CRI - 029/086]"
+   }
+  ]
+ },
+ {
   "key": "001/43|?|Normal",
   "name": "AOSHIMA BACK TO THE FUTURE III DELOREAN AND RAILROAD WHEELS PULL-BACK ",
   "num": "001/43",
@@ -42,6 +99,25 @@
   "vs_ref": 17.7
  },
  {
+  "key": "159/182|?|Normal",
+  "name": "Arven's Greedent",
+  "num": "159/182",
+  "lang": "?",
+  "var": "Normal",
+  "best": 1500,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 1500,
+    "url": "https://tiendalacomarca.cl/products/arven-s-greedent-159-182-sv10-destined-rivals-632961",
+    "title": "Arven's Greedent - 159/182 [DRI - 159/182]"
+   }
+  ]
+ },
+ {
   "key": "001/144|?|Normal",
   "name": "BANDAI GD123 GUNDAM DECAL MOBILE SUIT GUNDAM THE ORIGIN 4",
   "num": "001/144",
@@ -76,6 +152,63 @@
     "price": 6490,
     "url": "https://irion.cl/products/bandai-gundam-decal-gat-x105e-strike-noir-gundam-mg-1-100",
     "title": "BANDAI GD34 GUNDAM DECAL GAT-X105E STRIKE NOIR GUNDAM MG 1/100"
+   }
+  ]
+ },
+ {
+  "key": "074/162|?|Normal",
+  "name": "Beheeyem [TEF",
+  "num": "074/162",
+  "lang": "?",
+  "var": "Normal",
+  "best": 700,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 700,
+    "url": "https://tiendalacomarca.cl/products/beheeyem-tef-074-162",
+    "title": "Beheeyem [TEF - 074/162]"
+   }
+  ]
+ },
+ {
+  "key": "023/86|?|Normal",
+  "name": "Bergmite [CRI",
+  "num": "023/86",
+  "lang": "?",
+  "var": "Normal",
+  "best": 400,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 400,
+    "url": "https://tiendalacomarca.cl/products/bergmite-me04-chaos-rising-693456",
+    "title": "Bergmite [CRI - 023/086]"
+   }
+  ]
+ },
+ {
+  "key": "042/88|?|Normal",
+  "name": "Binacle [POR",
+  "num": "042/88",
+  "lang": "?",
+  "var": "Normal",
+  "best": 400,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 400,
+    "url": "https://tiendalacomarca.cl/products/binacle-me03-perfect-order-684334",
+    "title": "Binacle [POR - 042/088]"
    }
   ]
  },
@@ -118,6 +251,48 @@
   ]
  },
  {
+  "key": "062/191|?|Normal",
+  "name": "Blitzle [SSP",
+  "num": "062/191",
+  "lang": "?",
+  "var": "Normal",
+  "best": 400,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 400,
+    "url": "https://tiendalacomarca.cl/products/blitzle-ssp-062-191",
+    "title": "Blitzle [SSP - 062/191]"
+   }
+  ],
+  "ref_usd": 0.17,
+  "ref_clp": 174,
+  "ref_name": "Blitzle",
+  "vs_ref": 129.9
+ },
+ {
+  "key": "031/86|?|Normal",
+  "name": "Blitzle [WHT",
+  "num": "031/86",
+  "lang": "?",
+  "var": "Normal",
+  "best": 400,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 400,
+    "url": "https://tiendalacomarca.cl/products/blitzle-sv-white-flare-642143",
+    "title": "Blitzle [WHT - 031/086]"
+   }
+  ]
+ },
+ {
   "key": "141/167|?|Normal",
   "name": "Bloodmoon Ursaluna ex",
   "num": "141/167",
@@ -156,6 +331,29 @@
   ]
  },
  {
+  "key": "007/198|?|Normal",
+  "name": "Celebi V (",
+  "num": "007/198",
+  "lang": "?",
+  "var": "Normal",
+  "best": 21,
+  "best_store": "Roarix.Store",
+  "n": 1,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 21,
+    "url": "https://roarix.store/products/celebi-v-007-198-sword-shield-chilling-reign",
+    "title": "Celebi V (007/198) [Sword & Shield: Chilling Reign]"
+   }
+  ],
+  "ref_usd": 1.56,
+  "ref_clp": 1594,
+  "ref_name": "Celebi V",
+  "vs_ref": -98.7
+ },
+ {
   "key": "040/91|?|Holo",
   "name": "Ceruledge",
   "num": "040/91",
@@ -171,6 +369,25 @@
     "price": 4990,
     "url": "https://www.tiendaslevelup.cl/producto/tcg-ceruledge-040-091-holo-pokemon-day-2024-promo/",
     "title": "(TCG) – Ceruledge – 040/091 – Holo Pokemon Day 2024 Promo"
+   }
+  ]
+ },
+ {
+  "key": "065/182|?|Normal",
+  "name": "Cetitan ex",
+  "num": "065/182",
+  "lang": "?",
+  "var": "Normal",
+  "best": 5000,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 5000,
+    "url": "https://tiendalacomarca.cl/products/cetitan-ex-065-182-sv10-destined-rivals-632878",
+    "title": "Cetitan ex - 065/182 [DRI - 065/182]"
    }
   ]
  },
@@ -232,6 +449,25 @@
   ]
  },
  {
+  "key": "028/132|?|Normal",
+  "name": "Cinderace [MEG",
+  "num": "028/132",
+  "lang": "?",
+  "var": "Normal",
+  "best": 1500,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 1500,
+    "url": "https://tiendalacomarca.cl/products/cinderace-me01-mega-evolution-654367",
+    "title": "Cinderace [MEG - 028/132]"
+   }
+  ]
+ },
+ {
   "key": "107/124|ES|Normal",
   "name": "Club de Fans de Pokémon",
   "num": "107/124",
@@ -289,6 +525,52 @@
   ]
  },
  {
+  "key": "079/128|?|Normal",
+  "name": "Cosmoem [30C",
+  "num": "079/128",
+  "lang": "?",
+  "var": "Normal",
+  "best": 500,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 500,
+    "url": "https://tiendalacomarca.cl/products/cosmoem-me-30th-celebration-716475",
+    "title": "Cosmoem [30C - 079/128]"
+   }
+  ],
+  "ref_usd": 0.17,
+  "ref_clp": 174,
+  "ref_name": "Cosmoem",
+  "vs_ref": 187.4
+ },
+ {
+  "key": "078/128|?|Normal",
+  "name": "Cosmog [30C",
+  "num": "078/128",
+  "lang": "?",
+  "var": "Normal",
+  "best": 500,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 500,
+    "url": "https://tiendalacomarca.cl/products/cosmog-me-30th-celebration-716474",
+    "title": "Cosmog [30C - 078/128]"
+   }
+  ],
+  "ref_usd": 0.19,
+  "ref_clp": 194,
+  "ref_name": "Cosmog",
+  "vs_ref": 157.7
+ },
+ {
   "key": "118/122|?|Normal",
   "name": "Darkrai EX (Full Art) XY BREAKpoint",
   "num": "118/122",
@@ -308,6 +590,25 @@
   ]
  },
  {
+  "key": "095/132|?|Normal",
+  "name": "Dialga [MEG",
+  "num": "095/132",
+  "lang": "?",
+  "var": "Normal",
+  "best": 1500,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 1500,
+    "url": "https://tiendalacomarca.cl/products/dialga-me01-mega-evolution-654434",
+    "title": "Dialga [MEG - 095/132]"
+   }
+  ]
+ },
+ {
   "key": "130/131|ES|Normal",
   "name": "Diantha",
   "num": "130/131",
@@ -323,6 +624,90 @@
     "price": 38990,
     "url": "https://nihongotcg.cl/product/diantha-130-131-full-art-ultra-rare-espanol/",
     "title": "Diantha – 130/131 – Full Art Ultra Rare (Español)"
+   }
+  ]
+ },
+ {
+  "key": "115/128|?|Normal",
+  "name": "Ditto [30C",
+  "num": "115/128",
+  "lang": "?",
+  "var": "Normal",
+  "best": 500,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 500,
+    "url": "https://tiendalacomarca.cl/products/ditto-me-30th-celebration-716507",
+    "title": "Ditto [30C - 115/128]"
+   }
+  ]
+ },
+ {
+  "key": "058/203|?|Normal",
+  "name": "Dracozolt V (",
+  "num": "058/203",
+  "lang": "?",
+  "var": "Normal",
+  "best": 21,
+  "best_store": "Roarix.Store",
+  "n": 1,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 21,
+    "url": "https://roarix.store/products/dracozolt-v-058-203-sword-shield-evolving-skies",
+    "title": "Dracozolt V (058/203) [Sword & Shield: Evolving Skies]"
+   }
+  ],
+  "ref_usd": 1.14,
+  "ref_clp": 1165,
+  "ref_name": "Dracozolt V",
+  "vs_ref": -98.2
+ },
+ {
+  "key": "059/203|?|Normal",
+  "name": "Dracozolt VMAX (",
+  "num": "059/203",
+  "lang": "?",
+  "var": "Normal",
+  "best": 21,
+  "best_store": "Roarix.Store",
+  "n": 1,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 21,
+    "url": "https://roarix.store/products/dracozolt-vmax-059-203-sword-shield-evolving-skies",
+    "title": "Dracozolt VMAX (059/203) [Sword & Shield: Evolving Skies]"
+   }
+  ],
+  "ref_usd": 1.65,
+  "ref_clp": 1686,
+  "ref_name": "Dracozolt VMAX",
+  "vs_ref": -98.8
+ },
+ {
+  "key": "160/217|?|Normal",
+  "name": "Dragapult ex [ASC",
+  "num": "160/217",
+  "lang": "?",
+  "var": "Normal",
+  "best": 5000,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 5000,
+    "url": "https://tiendalacomarca.cl/products/dragapult-ex-me-ascended-heroes-675972",
+    "title": "Dragapult ex [ASC - 160/217]"
    }
   ]
  },
@@ -411,6 +796,48 @@
   ]
  },
  {
+  "key": "068/182|?|Normal",
+  "name": "Electabuzz [DRI",
+  "num": "068/182",
+  "lang": "?",
+  "var": "Normal",
+  "best": 400,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 400,
+    "url": "https://tiendalacomarca.cl/products/electabuzz-sv10-destined-rivals-632881",
+    "title": "Electabuzz [DRI - 068/182]"
+   }
+  ],
+  "ref_usd": 0.18,
+  "ref_clp": 184,
+  "ref_name": "Electabuzz",
+  "vs_ref": 117.4
+ },
+ {
+  "key": "030/86|?|Normal",
+  "name": "Emolga [CRI",
+  "num": "030/86",
+  "lang": "?",
+  "var": "Normal",
+  "best": 400,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 400,
+    "url": "https://tiendalacomarca.cl/products/emolga-me04-chaos-rising-693481",
+    "title": "Emolga [CRI - 030/086]"
+   }
+  ]
+ },
+ {
   "key": "070/94|?|Normal",
   "name": "Empoleon ex",
   "num": "070/94",
@@ -449,6 +876,29 @@
   ]
  },
  {
+  "key": "069/128|?|Normal",
+  "name": "Espeon [30C",
+  "num": "069/128",
+  "lang": "?",
+  "var": "Normal",
+  "best": 1000,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 1000,
+    "url": "https://tiendalacomarca.cl/products/espeon-me-30th-celebration-696678",
+    "title": "Espeon [30C - 069/128]"
+   }
+  ],
+  "ref_usd": 0.19,
+  "ref_clp": 194,
+  "ref_name": "Espeon",
+  "vs_ref": 415.5
+ },
+ {
   "key": "061/149|ES|Normal",
   "name": "Espeon GX",
   "num": "061/149",
@@ -464,6 +914,44 @@
     "price": 8990,
     "url": "https://nihongotcg.cl/product/espeon-gx-61-149-ultra-rare-espanol/",
     "title": "Espeon GX – 61/149 – Ultra Rare (Español)"
+   }
+  ]
+ },
+ {
+  "key": "036/182|?|Normal",
+  "name": "Ethan's Magcargo [DRI",
+  "num": "036/182",
+  "lang": "?",
+  "var": "Normal",
+  "best": 1500,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 1500,
+    "url": "https://tiendalacomarca.cl/products/ethan-s-magcargo-sv10-destined-rivals-630811",
+    "title": "Ethan's Magcargo [DRI - 036/182]"
+   }
+  ]
+ },
+ {
+  "key": "046/86|?|Normal",
+  "name": "Excadrill ex [BLK",
+  "num": "046/86",
+  "lang": "?",
+  "var": "Normal",
+  "best": 5000,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 5000,
+    "url": "https://tiendalacomarca.cl/products/excadrill-ex-sv-black-bolt-642498",
+    "title": "Excadrill ex [BLK - 046/086]"
    }
   ]
  },
@@ -491,6 +979,29 @@
   "vs_ref": 89.0
  },
  {
+  "key": "018/163|?|Normal",
+  "name": "Flapple V (",
+  "num": "018/163",
+  "lang": "?",
+  "var": "Normal",
+  "best": 21,
+  "best_store": "Roarix.Store",
+  "n": 1,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 21,
+    "url": "https://roarix.store/products/flapple-v-018-163-sword-shield-battle-styles",
+    "title": "Flapple V (018/163) [Sword & Shield: Battle Styles]"
+   }
+  ],
+  "ref_usd": 0.82,
+  "ref_clp": 838,
+  "ref_name": "Flapple V",
+  "vs_ref": -97.5
+ },
+ {
   "key": "002/91|?|Normal",
   "name": "Forretress ex",
   "num": "002/91",
@@ -506,6 +1017,44 @@
     "price": 1000,
     "url": "https://metagame.cl/products/forretress-ex-002-091-paf-002-091-holofoil-534133",
     "title": "Forretress ex - 002/091"
+   }
+  ]
+ },
+ {
+  "key": "036/198|?|Normal",
+  "name": "Fuecoco (",
+  "num": "036/198",
+  "lang": "?",
+  "var": "Normal",
+  "best": 21,
+  "best_store": "Roarix.Store",
+  "n": 1,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 21,
+    "url": "https://roarix.store/products/fuecoco-036-198-paldea-collection-scarlet-violet-base-set",
+    "title": "Fuecoco (036/198) (Paldea Collection) [Scarlet & Violet: Base Set]"
+   }
+  ]
+ },
+ {
+  "key": "015/128|?|Normal",
+  "name": "Fuecoco ex",
+  "num": "015/128",
+  "lang": "?",
+  "var": "Normal",
+  "best": 5000,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 5000,
+    "url": "https://tiendalacomarca.cl/products/fuecoco-ex-015-128-me-30th-celebration-716448",
+    "title": "Fuecoco ex - 015/128 [30C - 015/128]"
    }
   ]
  },
@@ -529,6 +1078,44 @@
   ]
  },
  {
+  "key": "101/203|?|Normal",
+  "name": "Garbodor VMAX (",
+  "num": "101/203",
+  "lang": "?",
+  "var": "Normal",
+  "best": 39,
+  "best_store": "Roarix.Store",
+  "n": 1,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 39,
+    "url": "https://roarix.store/products/garbodor-vmax-101-203-sword-shield-evolving-skies",
+    "title": "Garbodor VMAX (101/203) [Sword & Shield: Evolving Skies]"
+   }
+  ]
+ },
+ {
+  "key": "026/86|?|Normal",
+  "name": "Golisopod [CRI",
+  "num": "026/86",
+  "lang": "?",
+  "var": "Normal",
+  "best": 700,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 700,
+    "url": "https://tiendalacomarca.cl/products/golisopod-me04-chaos-rising-693494",
+    "title": "Golisopod [CRI - 026/086]"
+   }
+  ]
+ },
+ {
   "key": "182/203|?|Normal",
   "name": "Golurk V (Alternate Full Art) [SWSH07",
   "num": "182/203",
@@ -548,6 +1135,25 @@
   ]
  },
  {
+  "key": "068/86|?|Normal",
+  "name": "Goodra [CRI",
+  "num": "068/86",
+  "lang": "?",
+  "var": "Normal",
+  "best": 1500,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 1500,
+    "url": "https://tiendalacomarca.cl/products/goodra-me04-chaos-rising-693495",
+    "title": "Goodra [CRI - 068/086]"
+   }
+  ]
+ },
+ {
   "key": "021/98|?|Holo",
   "name": "Gyarados",
   "num": "021/98",
@@ -563,6 +1169,25 @@
     "price": 69990,
     "url": "https://racoontoys.com/producto/gyarados-21-98-cosmos-holo/",
     "title": "Gyarados – 21/98 (Cosmos Holo)"
+   }
+  ]
+ },
+ {
+  "key": "158/195|?|Normal",
+  "name": "Gym Trainer (",
+  "num": "158/195",
+  "lang": "?",
+  "var": "Normal",
+  "best": 4,
+  "best_store": "Roarix.Store",
+  "n": 1,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 4,
+    "url": "https://roarix.store/products/gym-trainer-158-195-sword-shield-silver-tempest",
+    "title": "Gym Trainer (158/195) [Sword & Shield: Silver Tempest]"
    }
   ]
  },
@@ -750,6 +1375,44 @@
   ]
  },
  {
+  "key": "002/86|?|Normal",
+  "name": "Kakuna [CRI",
+  "num": "002/86",
+  "lang": "?",
+  "var": "Normal",
+  "best": 400,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 400,
+    "url": "https://tiendalacomarca.cl/products/kakuna-me04-chaos-rising-693502",
+    "title": "Kakuna [CRI - 002/086]"
+   }
+  ]
+ },
+ {
+  "key": "019/86|?|Normal",
+  "name": "Keldeo [CRI",
+  "num": "019/86",
+  "lang": "?",
+  "var": "Normal",
+  "best": 1500,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 1500,
+    "url": "https://tiendalacomarca.cl/products/keldeo-me04-chaos-rising-693503",
+    "title": "Keldeo [CRI - 019/086]"
+   }
+  ]
+ },
+ {
   "key": "001/400|?|Normal",
   "name": "KOTOBUKIYA EVANGELION UNIT-01 WITH SPEAR OF CASSIUS",
   "num": "001/400",
@@ -765,6 +1428,25 @@
     "price": 79990,
     "url": "https://irion.cl/products/kotobukiya-1-400-evangelion-unit-01-with-spear-of-cassius",
     "title": "KOTOBUKIYA EVANGELION UNIT-01 WITH SPEAR OF CASSIUS 1/400"
+   }
+  ]
+ },
+ {
+  "key": "055/86|?|Normal",
+  "name": "Krookodile ex [CRI",
+  "num": "055/86",
+  "lang": "?",
+  "var": "Normal",
+  "best": 5000,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 5000,
+    "url": "https://tiendalacomarca.cl/products/krookodile-ex-me04-chaos-rising-693504",
+    "title": "Krookodile ex [CRI - 055/086]"
    }
   ]
  },
@@ -807,6 +1489,151 @@
   ]
  },
  {
+  "key": "080/128|?|Normal",
+  "name": "Lunala [30C",
+  "num": "080/128",
+  "lang": "?",
+  "var": "Normal",
+  "best": 2000,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 2000,
+    "url": "https://tiendalacomarca.cl/products/lunala-me-30th-celebration-716476",
+    "title": "Lunala [30C - 080/128]"
+   }
+  ]
+ },
+ {
+  "key": "004/84|?|Normal",
+  "name": "Lurantis ex",
+  "num": "004/84",
+  "lang": "?",
+  "var": "Normal",
+  "best": 5000,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 5000,
+    "url": "https://tiendalacomarca.cl/products/lurantis-ex-004-084-me05-pitch-black-704761",
+    "title": "Lurantis ex - 004/084 [PBL - 004/084]"
+   }
+  ]
+ },
+ {
+  "key": "091/203|?|Normal",
+  "name": "Lycanroc V (",
+  "num": "091/203",
+  "lang": "?",
+  "var": "Normal",
+  "best": 21,
+  "best_store": "Roarix.Store",
+  "n": 1,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 21,
+    "url": "https://roarix.store/products/lycanroc-v-091-203-sword-shield-evolving-skies",
+    "title": "Lycanroc V (091/203) [Sword & Shield: Evolving Skies]"
+   }
+  ],
+  "ref_usd": 0.97,
+  "ref_clp": 991,
+  "ref_name": "Lycanroc V",
+  "vs_ref": -97.9
+ },
+ {
+  "key": "021/103|?|Normal",
+  "name": "Magmortar [DLR",
+  "num": "021/103",
+  "lang": "?",
+  "var": "Normal",
+  "best": 1500,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 1500,
+    "url": "https://tiendalacomarca.cl/products/magmortar-dlr-021-103",
+    "title": "Magmortar [DLR - 021/103]"
+   }
+  ]
+ },
+ {
+  "key": "085/86|?|Normal",
+  "name": "Magnetic Metal Energy [CRI",
+  "num": "085/86",
+  "lang": "?",
+  "var": "Normal",
+  "best": 1500,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 1500,
+    "url": "https://tiendalacomarca.cl/products/magnetic-metal-energy-me04-chaos-rising-693506",
+    "title": "Magnetic Metal Energy [CRI - 085/086]"
+   }
+  ]
+ },
+ {
+  "key": "065/198|?|Normal",
+  "name": "Magnezone ex (",
+  "num": "065/198",
+  "lang": "?",
+  "var": "Normal",
+  "best": 21,
+  "best_store": "Roarix.Store",
+  "n": 1,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 21,
+    "url": "https://roarix.store/products/magnezone-ex-065-198-scarlet-violet-base-set",
+    "title": "Magnezone ex (065/198) [Scarlet & Violet: Base Set]"
+   }
+  ],
+  "ref_usd": 0.62,
+  "ref_clp": 634,
+  "ref_name": "Magnezone ex - 065/198",
+  "vs_ref": -96.7
+ },
+ {
+  "key": "057/196|?|Normal",
+  "name": "Magnezone VSTAR (",
+  "num": "057/196",
+  "lang": "?",
+  "var": "Normal",
+  "best": 21,
+  "best_store": "Roarix.Store",
+  "n": 1,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 21,
+    "url": "https://roarix.store/products/magnezone-vstar-057-196-sword-shield-lost-origin",
+    "title": "Magnezone VSTAR (057/196) [Sword & Shield: Lost Origin]"
+   }
+  ],
+  "ref_usd": 1.05,
+  "ref_clp": 1073,
+  "ref_name": "Magnezone VSTAR",
+  "vs_ref": -98.0
+ },
+ {
   "key": "001/60|?|Normal",
   "name": "MAQUETA MODEROID AV-98 INGRAM",
   "num": "001/60",
@@ -822,6 +1649,25 @@
     "price": 44990,
     "url": "https://irion.cl/products/maqueta-moderoid-av-98-ingram-1-60",
     "title": "MAQUETA MODEROID AV-98 INGRAM 1/60"
+   }
+  ]
+ },
+ {
+  "key": "155/182|?|Normal",
+  "name": "Maushold ex (",
+  "num": "155/182",
+  "lang": "?",
+  "var": "Normal",
+  "best": 23,
+  "best_store": "Roarix.Store",
+  "n": 1,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 23,
+    "url": "https://roarix.store/products/maushold-ex-155-182-scarlet-violet-paradox-rift",
+    "title": "Maushold ex (155/182) [Scarlet & Violet: Paradox Rift]"
    }
   ]
  },
@@ -856,7 +1702,7 @@
   "var": "Normal",
   "best": 1000,
   "best_store": "Metagame",
-  "n": 2,
+  "n": 3,
   "offers": [
    {
     "store": "metagame.cl",
@@ -871,6 +1717,13 @@
     "price": 2990,
     "url": "https://racoontoys.com/producto/mega-abomasnow-ex-036-132-me01-mega-evolution-meg/",
     "title": "Mega Abomasnow ex – 036/132 – ME01: Mega Evolution (MEG)"
+   },
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 5000,
+    "url": "https://tiendalacomarca.cl/products/mega-abomasnow-ex-036-132-me01-mega-evolution-654375",
+    "title": "Mega Abomasnow ex - 036/132 [MEG - 036/132]"
    }
   ],
   "ref_usd": 0.55,
@@ -974,7 +1827,7 @@
   "var": "Normal",
   "best": 1000,
   "best_store": "Metagame",
-  "n": 1,
+  "n": 2,
   "offers": [
    {
     "store": "metagame.cl",
@@ -982,6 +1835,32 @@
     "price": 1000,
     "url": "https://metagame.cl/products/mega-darkrai-ex-048-084-pbl-048-084-holofoil-704805",
     "title": "Mega Darkrai ex - 048/084"
+   },
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 5000,
+    "url": "https://tiendalacomarca.cl/products/mega-darkrai-ex-048-084-me05-pitch-black-704805",
+    "title": "Mega Darkrai ex - 048/084 [PBL - 048/084]"
+   }
+  ]
+ },
+ {
+  "key": "008/84|?|Normal",
+  "name": "Mega Delphox ex [PBL",
+  "num": "008/84",
+  "lang": "?",
+  "var": "Normal",
+  "best": 5000,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 5000,
+    "url": "https://tiendalacomarca.cl/products/mega-delphox-ex-me05-pitch-black-704765",
+    "title": "Mega Delphox ex [PBL - 008/084]"
    }
   ]
  },
@@ -1031,7 +1910,7 @@
   "var": "Normal",
   "best": 1000,
   "best_store": "Metagame",
-  "n": 1,
+  "n": 2,
   "offers": [
    {
     "store": "metagame.cl",
@@ -1039,6 +1918,13 @@
     "price": 1000,
     "url": "https://metagame.cl/products/mega-emboar-ex-031-217-asc-031-217-holofoil-675843",
     "title": "Mega Emboar ex - 031/217"
+   },
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 5000,
+    "url": "https://tiendalacomarca.cl/products/mega-emboar-ex-031-217-me-ascended-heroes-675843",
+    "title": "Mega Emboar ex - 031/217 [ASC - 031/217]"
    }
   ],
   "ref_usd": 0.71,
@@ -1112,6 +1998,25 @@
   "vs_ref": 209.0
  },
  {
+  "key": "047/103|?|Normal",
+  "name": "Mega Golurk ex",
+  "num": "047/103",
+  "lang": "?",
+  "var": "Normal",
+  "best": 5000,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 5000,
+    "url": "https://tiendalacomarca.cl/products/mega-golurk-ex-047-103-dlr-047-103",
+    "title": "Mega Golurk ex - 047/103 [DLR]"
+   }
+  ]
+ },
+ {
   "key": "004/94|ES|Normal",
   "name": "Mega Heracross ex",
   "num": "004/94",
@@ -1138,7 +2043,7 @@
   "var": "Normal",
   "best": 1000,
   "best_store": "Metagame",
-  "n": 2,
+  "n": 3,
   "offers": [
    {
     "store": "metagame.cl",
@@ -1153,6 +2058,13 @@
     "price": 1000,
     "url": "https://racoontoys.com/producto/mega-latias-ex-meg-la-100-132/",
     "title": "Mega Latias ex – 100/132 – ME01: Mega Evolution (MEG) LA"
+   },
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 5000,
+    "url": "https://tiendalacomarca.cl/products/mega-latias-ex-100-132-me01-mega-evolution-654439",
+    "title": "Mega Latias ex - 100/132 [MEG - 100/132]"
    }
   ]
  },
@@ -1197,6 +2109,25 @@
   "ref_clp": 664,
   "ref_name": "Mega Lucario ex - 077/132",
   "vs_ref": 50.6
+ },
+ {
+  "key": "069/103|?|Normal",
+  "name": "Mega Malamar ex",
+  "num": "069/103",
+  "lang": "?",
+  "var": "Normal",
+  "best": 5000,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 5000,
+    "url": "https://tiendalacomarca.cl/products/mega-malamar-ex-069-103-dlr-069-103",
+    "title": "Mega Malamar ex - 069/103 [DLR]"
+   }
+  ]
  },
  {
   "key": "050/132|EN|Normal",
@@ -1378,6 +2309,63 @@
   ]
  },
  {
+  "key": "075/78|?|Normal",
+  "name": "Melmetal V (",
+  "num": "075/78",
+  "lang": "?",
+  "var": "Normal",
+  "best": 21,
+  "best_store": "Roarix.Store",
+  "n": 1,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 21,
+    "url": "https://roarix.store/products/melmetal-v-075-078-pokemon-go",
+    "title": "Melmetal V (075/078) [Pokémon GO]"
+   }
+  ]
+ },
+ {
+  "key": "048/78|?|Normal",
+  "name": "Melmetal VMAX (",
+  "num": "048/78",
+  "lang": "?",
+  "var": "Normal",
+  "best": 32,
+  "best_store": "Roarix.Store",
+  "n": 1,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 32,
+    "url": "https://roarix.store/products/melmetal-vmax-048-078-pokemon-go",
+    "title": "Melmetal VMAX (048/078) [Pokémon GO]"
+   }
+  ]
+ },
+ {
+  "key": "062/88|?|Normal",
+  "name": "Meowth ex",
+  "num": "062/88",
+  "lang": "?",
+  "var": "Normal",
+  "best": 10000,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 10000,
+    "url": "https://tiendalacomarca.cl/products/meowth-ex-062-088-me03-perfect-order-684340",
+    "title": "Meowth ex - 062/088 [POR - 062/088]"
+   }
+  ]
+ },
+ {
   "key": "032/68|?|Normal",
   "name": "Mew - Hidden Fates (",
   "num": "032/68",
@@ -1435,6 +2423,63 @@
   ]
  },
  {
+  "key": "063/128|?|Normal",
+  "name": "Mewtwo [30C",
+  "num": "063/128",
+  "lang": "?",
+  "var": "Normal",
+  "best": 3000,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 3000,
+    "url": "https://tiendalacomarca.cl/products/mewtwo-me-30th-celebration-716462",
+    "title": "Mewtwo [30C - 063/128]"
+   }
+  ]
+ },
+ {
+  "key": "028/84|?|Normal",
+  "name": "Miraidon [PBL",
+  "num": "028/84",
+  "lang": "?",
+  "var": "Normal",
+  "best": 1500,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 1500,
+    "url": "https://tiendalacomarca.cl/products/miraidon-me05-pitch-black-704785",
+    "title": "Miraidon [PBL - 028/084]"
+   }
+  ]
+ },
+ {
+  "key": "121/162|?|Normal",
+  "name": "Miraidon [TEF",
+  "num": "121/162",
+  "lang": "?",
+  "var": "Normal",
+  "best": 1500,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 1500,
+    "url": "https://tiendalacomarca.cl/products/miraidon-tef-121-162",
+    "title": "Miraidon [TEF - 121/162]"
+   }
+  ]
+ },
+ {
   "key": "036/94|?|Normal",
   "name": "Mismagius ex",
   "num": "036/94",
@@ -1454,6 +2499,29 @@
   ]
  },
  {
+  "key": "046/182|?|Normal",
+  "name": "Misty's Staryu [DRI",
+  "num": "046/182",
+  "lang": "?",
+  "var": "Normal",
+  "best": 400,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 400,
+    "url": "https://tiendalacomarca.cl/products/misty-s-staryu-sv10-destined-rivals-630813",
+    "title": "Misty's Staryu [DRI - 046/182]"
+   }
+  ],
+  "ref_usd": 0.17,
+  "ref_clp": 174,
+  "ref_name": "Misty's Staryu",
+  "vs_ref": 129.9
+ },
+ {
   "key": "055/84|?|Normal",
   "name": "Morpeko ex",
   "num": "055/84",
@@ -1461,7 +2529,7 @@
   "var": "Normal",
   "best": 1000,
   "best_store": "Metagame",
-  "n": 1,
+  "n": 2,
   "offers": [
    {
     "store": "metagame.cl",
@@ -1469,6 +2537,13 @@
     "price": 1000,
     "url": "https://metagame.cl/products/morpeko-ex-055-084-pbl-055-084-holofoil-704812",
     "title": "Morpeko ex - 055/084"
+   },
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 5000,
+    "url": "https://tiendalacomarca.cl/products/morpeko-ex-055-084-me05-pitch-black-704812",
+    "title": "Morpeko ex - 055/084 [PBL - 055/084]"
    }
   ]
  },
@@ -1530,6 +2605,29 @@
   ]
  },
  {
+  "key": "063/163|?|Normal",
+  "name": "Necrozma V (",
+  "num": "063/163",
+  "lang": "?",
+  "var": "Normal",
+  "best": 21,
+  "best_store": "Roarix.Store",
+  "n": 1,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 21,
+    "url": "https://roarix.store/products/necrozma-v-063-163-sword-shield-battle-styles",
+    "title": "Necrozma V (063/163) [Sword & Shield: Battle Styles]"
+   }
+  ],
+  "ref_usd": 1.4,
+  "ref_clp": 1431,
+  "ref_name": "Necrozma V",
+  "vs_ref": -98.5
+ },
+ {
   "key": "110/142|?|Normal",
   "name": "Orthworm ex",
   "num": "110/142",
@@ -1547,6 +2645,48 @@
     "title": "Orthworm ex - 110/142"
    }
   ]
+ },
+ {
+  "key": "164/197|?|Normal",
+  "name": "Pidgeot ex (",
+  "num": "164/197",
+  "lang": "?",
+  "var": "Normal",
+  "best": 24,
+  "best_store": "Roarix.Store",
+  "n": 1,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 24,
+    "url": "https://roarix.store/products/pidgeot-ex-164-197-scarlet-violet-obsidian-flames",
+    "title": "Pidgeot ex (164/197) [Scarlet & Violet: Obsidian Flames]"
+   }
+  ]
+ },
+ {
+  "key": "024/128|?|Normal",
+  "name": "Pikachu",
+  "num": "024/128",
+  "lang": "?",
+  "var": "Normal",
+  "best": 2000,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 2000,
+    "url": "https://tiendalacomarca.cl/products/pikachu-024-128-30c-024-128",
+    "title": "Pikachu - 024/128 [30C]"
+   }
+  ],
+  "ref_usd": 0.48,
+  "ref_clp": 491,
+  "ref_name": "Pikachu - 024/128",
+  "vs_ref": 307.3
  },
  {
   "key": "051/162|?|Normal",
@@ -1754,25 +2894,6 @@
   ]
  },
  {
-  "key": "094/106|?|Normal",
-  "name": "Pokemon Fan Club",
-  "num": "094/106",
-  "lang": "?",
-  "var": "Normal",
-  "best": 990,
-  "best_store": "Tiendaslevelup",
-  "n": 1,
-  "offers": [
-   {
-    "store": "www.tiendaslevelup.cl",
-    "store_name": "Tiendaslevelup",
-    "price": 990,
-    "url": "https://www.tiendaslevelup.cl/producto/tcg-pokemon-fan-club-94-106-2/",
-    "title": "(TCG) – Pokemon Fan Club – 94/106"
-   }
-  ]
- },
- {
   "key": "107/124|?|Normal",
   "name": "Pokemon Fan Club",
   "num": "107/124",
@@ -1807,6 +2928,32 @@
     "price": 990,
     "url": "https://www.tiendaslevelup.cl/producto/tcg-pokemon-fan-club-133-156/",
     "title": "(TCG) – Pokemon Fan Club – 133/156"
+   }
+  ]
+ },
+ {
+  "key": "094/106|?|Normal",
+  "name": "Pokemon Fan Club (",
+  "num": "094/106",
+  "lang": "?",
+  "var": "Normal",
+  "best": 7,
+  "best_store": "Roarix.Store",
+  "n": 2,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 7,
+    "url": "https://roarix.store/products/pokemon-fan-club-94-106-xy-flashfire",
+    "title": "Pokemon Fan Club (94/106) [XY: Flashfire]"
+   },
+   {
+    "store": "www.tiendaslevelup.cl",
+    "store_name": "Tiendaslevelup",
+    "price": 990,
+    "url": "https://www.tiendaslevelup.cl/producto/tcg-pokemon-fan-club-94-106-2/",
+    "title": "(TCG) – Pokemon Fan Club – 94/106"
    }
   ]
  },
@@ -1989,6 +3136,44 @@
   ]
  },
  {
+  "key": "052/198|?|Normal",
+  "name": "Quaxly (",
+  "num": "052/198",
+  "lang": "?",
+  "var": "Normal",
+  "best": 21,
+  "best_store": "Roarix.Store",
+  "n": 1,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 21,
+    "url": "https://roarix.store/products/quaxly-052-198-paldea-collection-scarlet-violet-base-set",
+    "title": "Quaxly (052/198) (Paldea Collection) [Scarlet & Violet: Base Set]"
+   }
+  ]
+ },
+ {
+  "key": "025/182|?|Normal",
+  "name": "Rabsca ex [DRI",
+  "num": "025/182",
+  "lang": "?",
+  "var": "Normal",
+  "best": 5000,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 5000,
+    "url": "https://tiendalacomarca.cl/products/rabsca-ex-sv10-destined-rivals-632848",
+    "title": "Rabsca ex [DRI - 025/182]"
+   }
+  ]
+ },
+ {
   "key": "123/162|?|Normal",
   "name": "Raging Bolt ex",
   "num": "123/162",
@@ -2008,6 +3193,63 @@
   ]
  },
  {
+  "key": "043/146|?|Normal",
+  "name": "Raichu (",
+  "num": "043/146",
+  "lang": "?",
+  "var": "Normal",
+  "best": 63,
+  "best_store": "Roarix.Store",
+  "n": 1,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 63,
+    "url": "https://roarix.store/products/raichu-43-146-xy-base-set",
+    "title": "Raichu (43/146) [XY: Base Set]"
+   }
+  ]
+ },
+ {
+  "key": "048/132|?|Normal",
+  "name": "Raikou [MEG",
+  "num": "048/132",
+  "lang": "?",
+  "var": "Normal",
+  "best": 1500,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 1500,
+    "url": "https://tiendalacomarca.cl/products/raikou-me01-mega-evolution-654387",
+    "title": "Raikou [MEG - 048/132]"
+   }
+  ]
+ },
+ {
+  "key": "033/103|?|Normal",
+  "name": "Raikou ex",
+  "num": "033/103",
+  "lang": "?",
+  "var": "Normal",
+  "best": 5000,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 5000,
+    "url": "https://tiendalacomarca.cl/products/raikou-ex-033-103-dlr-033-103",
+    "title": "Raikou ex - 033/103 [DLR]"
+   }
+  ]
+ },
+ {
   "key": "045/84|?|Normal",
   "name": "Rampardos ex",
   "num": "045/84",
@@ -2015,7 +3257,7 @@
   "var": "Normal",
   "best": 1990,
   "best_store": "Racoon Toys",
-  "n": 1,
+  "n": 2,
   "offers": [
    {
     "store": "racoontoys.com",
@@ -2023,6 +3265,32 @@
     "price": 1990,
     "url": "https://racoontoys.com/producto/rampardos-ex-045-084-me05-pitch-black-pbl/",
     "title": "Rampardos ex – 045/084 – ME05: Pitch Black (PBL)"
+   },
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 5000,
+    "url": "https://tiendalacomarca.cl/products/rampardos-ex-045-084-me05-pitch-black-704802",
+    "title": "Rampardos ex - 045/084 [PBL - 045/084]"
+   }
+  ]
+ },
+ {
+  "key": "088/163|?|Normal",
+  "name": "Rapid Strike Urshifu VMAX (",
+  "num": "088/163",
+  "lang": "?",
+  "var": "Normal",
+  "best": 21,
+  "best_store": "Roarix.Store",
+  "n": 1,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 21,
+    "url": "https://roarix.store/products/rapid-strike-urshifu-vmax-088-163-sword-shield-battle-styles",
+    "title": "Rapid Strike Urshifu VMAX (088/163) [Sword & Shield: Battle Styles]"
    }
   ]
  },
@@ -2105,6 +3373,44 @@
   "ref_clp": 1472,
   "ref_name": "Regigigas (Master Ball Pattern)",
   "vs_ref": 374.9
+ },
+ {
+  "key": "014/128|?|Normal",
+  "name": "Reshiram [30C",
+  "num": "014/128",
+  "lang": "?",
+  "var": "Normal",
+  "best": 2000,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 2000,
+    "url": "https://tiendalacomarca.cl/products/reshiram-me-30th-celebration-716447",
+    "title": "Reshiram [30C - 014/128]"
+   }
+  ]
+ },
+ {
+  "key": "086/109|?|Normal",
+  "name": "Rocket's Admin. (",
+  "num": "086/109",
+  "lang": "?",
+  "var": "Normal",
+  "best": 7,
+  "best_store": "Roarix.Store",
+  "n": 1,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 7,
+    "url": "https://roarix.store/products/rockets-admin-86-109-celebrations-25th-anniversary-classic-collection",
+    "title": "Rocket's Admin. (86/109) [Celebrations: 25th Anniversary - Classic Collection]"
+   }
+  ]
  },
  {
   "key": "029/94|?|Normal",
@@ -2225,6 +3531,25 @@
   ]
  },
  {
+  "key": "003/86|?|Normal",
+  "name": "Serperior ex [BLK",
+  "num": "003/86",
+  "lang": "?",
+  "var": "Normal",
+  "best": 5000,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 5000,
+    "url": "https://tiendalacomarca.cl/products/serperior-ex-sv-black-bolt-642452",
+    "title": "Serperior ex [BLK - 003/086]"
+   }
+  ]
+ },
+ {
   "key": "023/167|?|Normal",
   "name": "Sinistcha ex",
   "num": "023/167",
@@ -2290,6 +3615,63 @@
   "vs_ref": 70.8
  },
  {
+  "key": "075/132|?|Normal",
+  "name": "Solrock [MEG",
+  "num": "075/132",
+  "lang": "?",
+  "var": "Normal",
+  "best": 700,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 700,
+    "url": "https://tiendalacomarca.cl/products/solrock-me01-mega-evolution-654414",
+    "title": "Solrock [MEG - 075/132]"
+   }
+  ]
+ },
+ {
+  "key": "035/84|?|Normal",
+  "name": "Spiritomb [PBL",
+  "num": "035/84",
+  "lang": "?",
+  "var": "Normal",
+  "best": 1500,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 1500,
+    "url": "https://tiendalacomarca.cl/products/spiritomb-me05-pitch-black-704792",
+    "title": "Spiritomb [PBL - 035/084]"
+   }
+  ]
+ },
+ {
+  "key": "013/198|?|Normal",
+  "name": "Sprigatito (",
+  "num": "013/198",
+  "lang": "?",
+  "var": "Normal",
+  "best": 21,
+  "best_store": "Roarix.Store",
+  "n": 1,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 21,
+    "url": "https://roarix.store/products/sprigatito-013-198-paldea-collection-scarlet-violet-base-set",
+    "title": "Sprigatito (013/198) (Paldea Collection) [Scarlet & Violet: Base Set]"
+   }
+  ]
+ },
+ {
   "key": "188/193|?|Normal",
   "name": "Super Rod",
   "num": "188/193",
@@ -2347,6 +3729,25 @@
   ]
  },
  {
+  "key": "152/182|?|Normal",
+  "name": "Tauros [DRI",
+  "num": "152/182",
+  "lang": "?",
+  "var": "Normal",
+  "best": 400,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 400,
+    "url": "https://tiendalacomarca.cl/products/tauros-sv10-destined-rivals-632957",
+    "title": "Tauros [DRI - 152/182]"
+   }
+  ]
+ },
+ {
   "key": "031/34|?|Normal",
   "name": "Team Magma’s Great Ball",
   "num": "031/34",
@@ -2362,6 +3763,44 @@
     "price": 8990,
     "url": "https://nihongotcg.cl/product/team-magmas-great-ball-31-34-uncommon-ingles/",
     "title": "Team Magma’s Great Ball – 31/34 – Uncommon (Inglés)"
+   }
+  ]
+ },
+ {
+  "key": "096/182|?|Normal",
+  "name": "Team Rocket's Tyranitar [DRI",
+  "num": "096/182",
+  "lang": "?",
+  "var": "Normal",
+  "best": 1500,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 1500,
+    "url": "https://tiendalacomarca.cl/products/team-rocket-s-tyranitar-sv10-destined-rivals-630822",
+    "title": "Team Rocket's Tyranitar [DRI - 096/182]"
+   }
+  ]
+ },
+ {
+  "key": "082/182|?|Normal",
+  "name": "Team Rocket's Wobbuffet [DRI",
+  "num": "082/182",
+  "lang": "?",
+  "var": "Normal",
+  "best": 1500,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 1500,
+    "url": "https://tiendalacomarca.cl/products/team-rocket-s-wobbuffet-sv10-destined-rivals-632892",
+    "title": "Team Rocket's Wobbuffet [DRI - 082/182]"
    }
   ]
  },
@@ -2385,27 +3824,23 @@
   ]
  },
  {
-  "key": "092/131|?|Normal",
-  "name": "Terapagos ex",
-  "num": "092/131",
+  "key": "178/217|?|Normal",
+  "name": "Terapagos (Love Ball) [ASC",
+  "num": "178/217",
   "lang": "?",
   "var": "Normal",
-  "best": 1000,
-  "best_store": "Metagame",
+  "best": 1500,
+  "best_store": "Tienda La Comarca",
   "n": 1,
   "offers": [
    {
-    "store": "metagame.cl",
-    "store_name": "Metagame",
-    "price": 1000,
-    "url": "https://metagame.cl/products/terapagos-ex-092-131-pre-092-131-holofoil-610447",
-    "title": "Terapagos ex - 092/131"
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 1500,
+    "url": "https://tiendalacomarca.cl/products/terapagos-love-ball-me-ascended-heroes-676991",
+    "title": "Terapagos (Love Ball) [ASC - 178/217]"
    }
-  ],
-  "ref_usd": 0.76,
-  "ref_clp": 777,
-  "ref_name": "Terapagos ex - 092/131",
-  "vs_ref": 28.7
+  ]
  },
  {
   "key": "128/142|?|Normal",
@@ -2427,21 +3862,96 @@
   ]
  },
  {
+  "key": "092/131|?|Normal",
+  "name": "Terapagos ex (",
+  "num": "092/131",
+  "lang": "?",
+  "var": "Normal",
+  "best": 10,
+  "best_store": "Roarix.Store",
+  "n": 2,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 10,
+    "url": "https://roarix.store/products/terapagos-ex-092-131-scarlet-violet-prismatic-evolutions",
+    "title": "Terapagos ex (092/131) [Scarlet & Violet: Prismatic Evolutions]"
+   },
+   {
+    "store": "metagame.cl",
+    "store_name": "Metagame",
+    "price": 1000,
+    "url": "https://metagame.cl/products/terapagos-ex-092-131-pre-092-131-holofoil-610447",
+    "title": "Terapagos ex - 092/131"
+   }
+  ],
+  "ref_usd": 0.76,
+  "ref_clp": 777,
+  "ref_name": "Terapagos ex - 092/131",
+  "vs_ref": -98.7
+ },
+ {
+  "key": "179/217|?|Normal",
+  "name": "Terapagos ex [ASC",
+  "num": "179/217",
+  "lang": "?",
+  "var": "Normal",
+  "best": 5000,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 5000,
+    "url": "https://tiendalacomarca.cl/products/terapagos-ex-me-ascended-heroes-675991",
+    "title": "Terapagos ex [ASC - 179/217]"
+   }
+  ]
+ },
+ {
   "key": "131/198|?|Normal",
-  "name": "Toxicroak ex",
+  "name": "Toxicroak ex (",
   "num": "131/198",
   "lang": "?",
   "var": "Normal",
-  "best": 1000,
-  "best_store": "Metagame",
-  "n": 1,
+  "best": 10,
+  "best_store": "Roarix.Store",
+  "n": 2,
   "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 10,
+    "url": "https://roarix.store/products/toxicroak-ex-131-198-scarlet-violet-base-set",
+    "title": "Toxicroak ex (131/198) [Scarlet & Violet: Base Set]"
+   },
    {
     "store": "metagame.cl",
     "store_name": "Metagame",
     "price": 1000,
     "url": "https://metagame.cl/products/toxicroak-ex-131-198-svi-131-198-holofoil-488019",
     "title": "Toxicroak ex - 131/198"
+   }
+  ]
+ },
+ {
+  "key": "092/108|?|Normal",
+  "name": "Trainers' Mail (",
+  "num": "092/108",
+  "lang": "?",
+  "var": "Normal",
+  "best": 32,
+  "best_store": "Roarix.Store",
+  "n": 1,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 32,
+    "url": "https://roarix.store/products/trainers-mail-92-108-xy-roaring-skies",
+    "title": "Trainers' Mail (92/108) [XY: Roaring Skies]"
    }
   ]
  },
@@ -2507,6 +4017,25 @@
   ]
  },
  {
+  "key": "102/195|?|Normal",
+  "name": "Ursaluna V (",
+  "num": "102/195",
+  "lang": "?",
+  "var": "Normal",
+  "best": 21,
+  "best_store": "Roarix.Store",
+  "n": 1,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 21,
+    "url": "https://roarix.store/products/ursaluna-v-102-195-sword-shield-silver-tempest",
+    "title": "Ursaluna V (102/195) [Sword & Shield: Silver Tempest]"
+   }
+  ]
+ },
+ {
   "key": "027/86|?|Holo",
   "name": "Vanillite (Poke Ball Pattern)",
   "num": "027/86",
@@ -2549,6 +4078,25 @@
   "vs_ref": 255.9
  },
  {
+  "key": "016/86|?|Normal",
+  "name": "Volcarona [BLK",
+  "num": "016/86",
+  "lang": "?",
+  "var": "Normal",
+  "best": 1500,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 1500,
+    "url": "https://tiendalacomarca.cl/products/volcarona-sv-black-bolt-642468",
+    "title": "Volcarona [BLK - 016/086]"
+   }
+  ]
+ },
+ {
   "key": "027/131|?|Normal",
   "name": "Wellspring Mask Ogerpon ex",
   "num": "027/131",
@@ -2572,6 +4120,44 @@
   "vs_ref": 41.8
  },
  {
+  "key": "076/128|?|Normal",
+  "name": "Xerneas [30C",
+  "num": "076/128",
+  "lang": "?",
+  "var": "Normal",
+  "best": 2000,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 2000,
+    "url": "https://tiendalacomarca.cl/products/xerneas-me-30th-celebration-716472",
+    "title": "Xerneas [30C - 076/128]"
+   }
+  ]
+ },
+ {
+  "key": "064/132|?|Normal",
+  "name": "Xerneas [MEG",
+  "num": "064/132",
+  "lang": "?",
+  "var": "Normal",
+  "best": 1500,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 1500,
+    "url": "https://tiendalacomarca.cl/products/xerneas-me01-mega-evolution-654403",
+    "title": "Xerneas [MEG - 064/132]"
+   }
+  ]
+ },
+ {
   "key": "003/182|?|Normal",
   "name": "Yanmega ex",
   "num": "003/182",
@@ -2593,5 +4179,62 @@
   "ref_clp": 552,
   "ref_name": "Yanmega ex - 003/182",
   "vs_ref": 81.2
+ },
+ {
+  "key": "078/146|?|Normal",
+  "name": "Yveltal (",
+  "num": "078/146",
+  "lang": "?",
+  "var": "Normal",
+  "best": 10,
+  "best_store": "Roarix.Store",
+  "n": 1,
+  "offers": [
+   {
+    "store": "roarix.store",
+    "store_name": "Roarix.Store",
+    "price": 10,
+    "url": "https://roarix.store/products/yveltal-78-146-xy-base-set",
+    "title": "Yveltal (78/146) [XY: Base Set]"
+   }
+  ]
+ },
+ {
+  "key": "100/128|?|Normal",
+  "name": "Yveltal [30C",
+  "num": "100/128",
+  "lang": "?",
+  "var": "Normal",
+  "best": 2000,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 2000,
+    "url": "https://tiendalacomarca.cl/products/yveltal-me-30th-celebration-716493",
+    "title": "Yveltal [30C - 100/128]"
+   }
+  ]
+ },
+ {
+  "key": "049/86|?|Normal",
+  "name": "Zubat [CRI",
+  "num": "049/86",
+  "lang": "?",
+  "var": "Normal",
+  "best": 400,
+  "best_store": "Tienda La Comarca",
+  "n": 1,
+  "offers": [
+   {
+    "store": "tiendalacomarca.cl",
+    "store_name": "Tienda La Comarca",
+    "price": 400,
+    "url": "https://tiendalacomarca.cl/products/zubat-me04-chaos-rising-693565",
+    "title": "Zubat [CRI - 049/086]"
+   }
+  ]
  }
 ]

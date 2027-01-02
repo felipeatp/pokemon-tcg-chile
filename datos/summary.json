@@ -1,32 +1,32 @@
 {
  "fecha": "2027-01-01",
  "direct": {
-  "stores_catalog": 70,
-  "stores_in_stock": 66,
-  "rows_sealed": 5765,
-  "direct_rows_total": 17662,
-  "products_with_stock": 794,
+  "stores_catalog": 72,
+  "stores_in_stock": 67,
+  "rows_sealed": 5800,
+  "direct_rows_total": 17842,
+  "products_with_stock": 801,
   "products_multi": 282,
   "cc": {
    "cc_n": 59,
    "cc_wins": 22,
    "cc_top3": 44,
-   "cc_over10": 21,
-   "cc_over20": 9,
-   "cc_mean": 11.257831638912071,
-   "cc_median": 5.001250312578143,
-   "cc_saving": 523132,
+   "cc_over10": 22,
+   "cc_over20": 10,
+   "cc_mean": 12.249484070286352,
+   "cc_median": 5.035011670556844,
+   "cc_saving": 568132,
    "cc_sum": 3910420,
-   "best_sum": 3387288,
-   "pct_saving": 13.377898026298961
+   "best_sum": 3342288,
+   "pct_saving": 14.528669554676988
   }
  },
  "cardpulse": {
   "products": 1694,
   "offers": 6759,
-  "refreshed_offers": 2985,
-  "changed_price": 350,
-  "changed_stock": 431,
+  "refreshed_offers": 3012,
+  "changed_price": 360,
+  "changed_stock": 434,
   "cp_fecha": "2026-12-20",
   "stores": 141,
   "products_with_stock": 1327,
@@ -34,15 +34,15 @@
   "cc": {
    "cc_n": 85,
    "cc_wins": 42,
-   "cc_top3": 67,
-   "cc_over10": 23,
-   "cc_over20": 11,
-   "cc_mean": 7.79255909059704,
+   "cc_top3": 65,
+   "cc_over10": 25,
+   "cc_over20": 12,
+   "cc_mean": 8.515826396855875,
    "cc_median": 0.6976744186046435,
-   "cc_saving": 469250,
+   "cc_saving": 515260,
    "cc_sum": 4877920,
-   "best_sum": 4408670,
-   "pct_saving": 9.619878964804673
+   "best_sum": 4362660,
+   "pct_saving": 10.563108866074067
   }
  },
  "top_direct": [
@@ -67,7 +67,7 @@
    "wins": 22,
    "stock": 59,
    "rate": 37.28813559322034,
-   "median": 1.0500125031257814,
+   "median": 1.0503501167055684,
    "top3": 44
   },
   {
@@ -151,20 +151,20 @@
    "top3": 19
   },
   {
-   "name": "Drawn",
-   "wins": 7,
-   "stock": 42,
-   "rate": 16.666666666666664,
-   "median": 1.1111934919248716,
-   "top3": 22
-  },
-  {
    "name": "TCG Family",
    "wins": 7,
    "stock": 74,
    "rate": 9.45945945945946,
    "median": 1.1768744205222246,
    "top3": 29
+  },
+  {
+   "name": "Stash",
+   "wins": 7,
+   "stock": 110,
+   "rate": 6.363636363636363,
+   "median": 1.228091893366885,
+   "top3": 47
   }
  ],
  "top_cp": [
@@ -182,14 +182,14 @@
    "stock": 85,
    "rate": 49.411764705882355,
    "median": 1.0069767441860464,
-   "top3": 67
+   "top3": 65
   },
   {
    "name": "El Panteón",
-   "wins": 28,
+   "wins": 27,
    "stock": 55,
-   "rate": 50.90909090909091,
-   "median": 1.0,
+   "rate": 49.09090909090909,
+   "median": 1.0178733031674208,
    "top3": 49
   },
   {
@@ -205,7 +205,7 @@
    "wins": 16,
    "stock": 54,
    "rate": 29.629629629629626,
-   "median": 1.1106011720901032,
+   "median": 1.1216621004667058,
    "top3": 35
   },
   {
